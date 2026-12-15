@@ -1,0 +1,16 @@
+{
+  "substantive_ids_preserved": 232,
+  "duplicate_ids": [],
+  "completed_ids_rescheduled": [],
+  "task_minutes": 6335,
+  "buffer_minutes": 1405,
+  "all_daily_checkboxes_unchecked": true,
+  "dependencies_strictly_earlier_day": true,
+  "first_round_before_second_round": true,
+  "local_links_checked": 994,
+  "broken_links": [],
+  "old_records_unchanged": true,
+  "actual_duration_verified": false,
+  "source_plan_sha256": "c84b59690dac77c1dad2130e0776bd1b39077f170c2d5a673338cc169390e36d",
+  "optional_advance_only_future_input_tasks": true
+}

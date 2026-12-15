@@ -1,0 +1,452 @@
+{
+  "seed": 42,
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "iris": [
+    {
+      "hidden": 4,
+      "lr": 0.1,
+      "parameters": 35,
+      "train_loss": 0.04791193730629318,
+      "train_accuracy": 0.975,
+      "test_loss": 0.06526286659394187,
+      "test_accuracy": 0.9666666666666667
+    },
+    {
+      "hidden": 8,
+      "lr": 0.1,
+      "parameters": 67,
+      "train_loss": 0.0443080464406098,
+      "train_accuracy": 0.9833333333333333,
+      "test_loss": 0.050557238416356697,
+      "test_accuracy": 1.0
+    },
+    {
+      "hidden": 16,
+      "lr": 0.1,
+      "parameters": 131,
+      "train_loss": 0.04097224309395299,
+      "train_accuracy": 0.9833333333333333,
+      "test_loss": 0.07245869559812483,
+      "test_accuracy": 0.9666666666666667
+    },
+    {
+      "hidden": 8,
+      "lr": 0.01,
+      "parameters": 67,
+      "train_loss": 0.1324299798432947,
+      "train_accuracy": 0.9666666666666667,
+      "test_loss": 0.16613321494358033,
+      "test_accuracy": 0.9666666666666667
+    },
+    {
+      "hidden": 8,
+      "lr": 1.0,
+      "parameters": 67,
+      "train_loss": 0.04874219060902664,
+      "train_accuracy": 0.975,
+      "test_loss": 0.03796187579640679,
+      "test_accuracy": 1.0
+    }
+  ],
+  "moons": [
+    {
+      "scenario": "clean",
+      "model": "RBF SVM",
+      "train_accuracy_fit": 0.9725,
+      "train_accuracy_clean": 0.9725,
+      "test_accuracy": 0.99,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901
+    },
+    {
+      "scenario": "clean",
+      "model": "Linear SVM",
+      "train_accuracy_fit": 0.85125,
+      "train_accuracy_clean": 0.85125,
+      "test_accuracy": 0.915,
+      "precision": 0.9368421052631579,
+      "recall": 0.89,
+      "f1": 0.9128205128205128
+    },
+    {
+      "scenario": "clean",
+      "model": "BP MLP",
+      "train_accuracy_fit": 0.97625,
+      "train_accuracy_clean": 0.97625,
+      "test_accuracy": 0.995,
+      "precision": 0.9900990099009901,
+      "recall": 1.0,
+      "f1": 0.9950248756218906
+    },
+    {
+      "scenario": "clean",
+      "model": "Entropy tree",
+      "train_accuracy_fit": 0.9525,
+      "train_accuracy_clean": 0.9525,
+      "test_accuracy": 0.95,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523
+    },
+    {
+      "scenario": "noisy_train",
+      "model": "RBF SVM",
+      "train_accuracy_fit": 0.785,
+      "train_accuracy_clean": 0.965,
+      "test_accuracy": 0.99,
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901
+    },
+    {
+      "scenario": "noisy_train_test",
+      "model": "RBF SVM",
+      "train_accuracy_fit": 0.785,
+      "train_accuracy_clean": 0.965,
+      "test_accuracy": 0.8,
+      "precision": 0.8431372549019608,
+      "recall": 0.7818181818181819,
+      "f1": 0.8113207547169812
+    },
+    {
+      "scenario": "noisy_train",
+      "model": "Linear SVM",
+      "train_accuracy_fit": 0.72,
+      "train_accuracy_clean": 0.8575,
+      "test_accuracy": 0.9,
+      "precision": 0.9347826086956522,
+      "recall": 0.86,
+      "f1": 0.8958333333333334
+    },
+    {
+      "scenario": "noisy_train_test",
+      "model": "Linear SVM",
+      "train_accuracy_fit": 0.72,
+      "train_accuracy_clean": 0.8575,
+      "test_accuracy": 0.73,
+      "precision": 0.8043478260869565,
+      "recall": 0.6727272727272727,
+      "f1": 0.7326732673267327
+    },
+    {
+      "scenario": "noisy_train",
+      "model": "BP MLP",
+      "train_accuracy_fit": 0.7925,
+      "train_accuracy_clean": 0.9575,
+      "test_accuracy": 0.98,
+      "precision": 0.9897959183673469,
+      "recall": 0.97,
+      "f1": 0.9797979797979798
+    },
+    {
+      "scenario": "noisy_train_test",
+      "model": "BP MLP",
+      "train_accuracy_fit": 0.7925,
+      "train_accuracy_clean": 0.9575,
+      "test_accuracy": 0.78,
+      "precision": 0.8367346938775511,
+      "recall": 0.7454545454545455,
+      "f1": 0.7884615384615384
+    },
+    {
+      "scenario": "noisy_train",
+      "model": "Entropy tree",
+      "train_accuracy_fit": 0.805,
+      "train_accuracy_clean": 0.9325,
+      "test_accuracy": 0.965,
+      "precision": 0.979381443298969,
+      "recall": 0.95,
+      "f1": 0.9644670050761421
+    },
+    {
+      "scenario": "noisy_train_test",
+      "model": "Entropy tree",
+      "train_accuracy_fit": 0.805,
+      "train_accuracy_clean": 0.9325,
+      "test_accuracy": 0.775,
+      "precision": 0.8350515463917526,
+      "recall": 0.7363636363636363,
+      "f1": 0.782608695652174
+    }
+  ],
+  "svm_grid": [
+    {
+      "C": 0.1,
+      "gamma": 0.1,
+      "train_accuracy": 0.85625,
+      "test_accuracy": 0.925,
+      "support_vectors": 356
+    },
+    {
+      "C": 0.1,
+      "gamma": 1,
+      "train_accuracy": 0.96625,
+      "test_accuracy": 0.98,
+      "support_vectors": 254
+    },
+    {
+      "C": 0.1,
+      "gamma": 10,
+      "train_accuracy": 0.97125,
+      "test_accuracy": 0.99,
+      "support_vectors": 496
+    },
+    {
+      "C": 1,
+      "gamma": 0.1,
+      "train_accuracy": 0.88375,
+      "test_accuracy": 0.935,
+      "support_vectors": 273
+    },
+    {
+      "C": 1,
+      "gamma": 1,
+      "train_accuracy": 0.9725,
+      "test_accuracy": 0.99,
+      "support_vectors": 115
+    },
+    {
+      "C": 1,
+      "gamma": 10,
+      "train_accuracy": 0.9775,
+      "test_accuracy": 0.99,
+      "support_vectors": 225
+    },
+    {
+      "C": 10,
+      "gamma": 0.1,
+      "train_accuracy": 0.93875,
+      "test_accuracy": 0.97,
+      "support_vectors": 209
+    },
+    {
+      "C": 10,
+      "gamma": 1,
+      "train_accuracy": 0.975,
+      "test_accuracy": 0.99,
+      "support_vectors": 77
+    },
+    {
+      "C": 10,
+      "gamma": 10,
+      "train_accuracy": 0.98125,
+      "test_accuracy": 0.985,
+      "support_vectors": 187
+    },
+    {
+      "C": 100,
+      "gamma": 0.1,
+      "train_accuracy": 0.965,
+      "test_accuracy": 0.98,
+      "support_vectors": 124
+    },
+    {
+      "C": 100,
+      "gamma": 1,
+      "train_accuracy": 0.975,
+      "test_accuracy": 0.985,
+      "support_vectors": 67
+    },
+    {
+      "C": 100,
+      "gamma": 10,
+      "train_accuracy": 0.985,
+      "test_accuracy": 0.975,
+      "support_vectors": 156
+    }
+  ],
+  "model_details": {
+    "clean/RBF SVM": {
+      "parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": 1,
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "support_vectors": 115
+    },
+    "clean/Linear SVM": {
+      "parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "linear",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "support_vectors": 262
+    },
+    "clean/BP MLP": {
+      "parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": "auto",
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+          10,
+          10
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 2000,
+        "momentum": 0.9,
+        "n_iter_no_change": 50,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 1e-06,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+      },
+      "iterations": 2000,
+      "loss": 0.06478789141141583
+    },
+    "clean/Entropy tree": {
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "depth": 5,
+      "leaves": 10
+    },
+    "noisy_train/RBF SVM": {
+      "parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": 1,
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "support_vectors": 420
+    },
+    "noisy_train/Linear SVM": {
+      "parameters": {
+        "C": 1,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "linear",
+        "max_iter": -1,
+        "probability": false,
+        "random_state": null,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "support_vectors": 523
+    },
+    "noisy_train/BP MLP": {
+      "parameters": {
+        "activation": "relu",
+        "alpha": 0.0001,
+        "batch_size": "auto",
+        "beta_1": 0.9,
+        "beta_2": 0.999,
+        "early_stopping": false,
+        "epsilon": 1e-08,
+        "hidden_layer_sizes": [
+          10,
+          10
+        ],
+        "learning_rate": "constant",
+        "learning_rate_init": 0.001,
+        "max_fun": 15000,
+        "max_iter": 2000,
+        "momentum": 0.9,
+        "n_iter_no_change": 50,
+        "nesterovs_momentum": true,
+        "power_t": 0.5,
+        "random_state": 42,
+        "shuffle": true,
+        "solver": "adam",
+        "tol": 1e-06,
+        "validation_fraction": 0.1,
+        "verbose": false,
+        "warm_start": false
+      },
+      "iterations": 2000,
+      "loss": 0.4914954495516642
+    },
+    "noisy_train/Entropy tree": {
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "depth": 5,
+      "leaves": 23
+    }
+  },
+  "warnings": [
+    "clean/BP MLP: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet.",
+    "noisy_train/BP MLP: Stochastic Optimizer: Maximum iterations (2000) reached and the optimization hasn't converged yet."
+  ]
+}

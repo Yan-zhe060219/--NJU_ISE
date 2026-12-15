@@ -1,0 +1,85 @@
+{
+  "session": "05334b0df185498ca6506642103a0071",
+  "scores": {
+    "C17 Listening T1": 23,
+    "C13 Listening T3 Part1": 9,
+    "C20 Listening T4 Part1": 6,
+    "C10 Reading T2 P3 Q27—31": 2,
+    "C17 Reading T1": 32
+  },
+  "questions_checked": 105,
+  "mistake_event_ids": [
+    "a9c0ade6b0e146b083de1290b726d097",
+    "fb7a4ec9746a4db3b4c1f6754cd7010d",
+    "3fe9edda829e45e6909447bc0dbd9e35",
+    "6ef304659e3643de902dddd89830d1fc",
+    "90b50cd1a78446248492c31558c6e0f5",
+    "30bb2db8bb60484eb829ec02983c6a25",
+    "b6ea83cd81d14a8bac6e47bf322f81d5",
+    "2a7496c18f2f4b3bbb08f5bab39c674f",
+    "9bc5771d3b0e485cae89c51c2dc14222",
+    "0128c49df41e4bd2a7b75e54d21a3760",
+    "958f2509175d45808d7b6dca4ccfba43",
+    "2c9b7fee666c446089a8081e0feda756",
+    "e0a78ca9d28c46ac9ff9c922c5e52e34",
+    "81885278dc1f4bb2bd43194fca21c876",
+    "b0bb27894bf64d4eacf9e669a6d1eebd",
+    "68026b1140e044ba90b53777c0c448e0",
+    "bc1e6bf6afe74c908c60877445f9940e",
+    "53f0c4f8eb6c46f29f1f743d324c44f3",
+    "8725b7d514c84301a0f64a4b091d2f3b",
+    "665908dd6a2941f0be396d00696061a9",
+    "1b2796405f684ecfb6c50dd8b569fe02",
+    "a3327a01162146298f65624e7fd45486",
+    "00626c0966ec4fc49c60c55a0489e04e",
+    "173dd2aa5f3f40fab312404e25308567",
+    "41c965793697494fa91d7bda98c159e2",
+    "72c7dd78273d4cef80a943eaf4be27d6",
+    "6414cf26729d47c28ac6f22d9f7b52d4",
+    "3dac8d85a2c44fb0b9357f1bf5b35e40",
+    "1d3194bc1efc4fee840fc7c2894b8dad",
+    "5fb48f5c7a854f86950902f87a3b0d1b",
+    "52e6a56e7f64428da408f3416ae83399"
+  ],
+  "confirmed_task_ids": [
+    "1103-07",
+    "1101-08",
+    "1031-06",
+    "1102-06",
+    "1101-07",
+    "1102-05"
+  ],
+  "listening_review_pending": [
+    "1030-05",
+    "1101-05",
+    "1101-06"
+  ],
+  "original_essays_preserved_sha256": {
+    "D:\\Desktop\\学习\\self-study\\雅思\\materials\\写作\\练习\\C11 T3：Task1.txt": "cde806bf3638e6d1fa1237d9236063f8f8c297afe2cbe9291d3a3a767f2b55aa",
+    "D:\\Desktop\\学习\\self-study\\雅思\\materials\\写作\\练习\\C9 T1：Task1.txt": "7be0aa1c5dab2589b7c3e07a7b05512103029142ef9e8b77d29573b51d4be475"
+  },
+  "remaining_budget_upper_bound": 5449,
+  "actual_minutes": null,
+  "audio_timestamps_verified": false,
+  "saved_notes": [
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\C17听力T1.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\C13听力T3-Part1.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\C20听力T4-Part1.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\C10阅读T2-P3-Q27—31.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\C17阅读T1.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\听读批改\\2026-11-16\\README.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\每日\\2026-11-16.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\README.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\全部每日清单.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\MAP.md"
+  ],
+  "no_new_practice_tasks_added": true,
+  "final_checks": {
+    "original_essays_unchanged": true,
+    "all_105_answers_checked": true,
+    "unreported_statuses_unchanged": true,
+    "no_new_or_rescheduled_tasks": true,
+    "local_links_resolve": true,
+    "audio_timestamps_not_fabricated": true
+  }
+}

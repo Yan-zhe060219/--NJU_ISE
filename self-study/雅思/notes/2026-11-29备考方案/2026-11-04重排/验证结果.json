@@ -1,0 +1,20 @@
+{
+  "task_count": 307,
+  "original_minutes": 10390,
+  "credited_stage_estimate": 40,
+  "remaining_minutes": 10350,
+  "all_task_minutes_conserved": true,
+  "local_links_checked": 825,
+  "broken_links": [],
+  "daily_max": 455,
+  "unscheduled": [],
+  "git_review": "git无法进入外层仓库：Permission denied；未提交。",
+  "limitations": [
+    "实际执行持续性未验证",
+    "外教预约及培训老师反馈未确认",
+    "阶段抵扣分钟是规划估时，不是实际耗时",
+    "非全局共享计划，未修改availability"
+  ],
+  "final_json_matches_day_pages": true,
+  "full_mocks_preserved": true
+}

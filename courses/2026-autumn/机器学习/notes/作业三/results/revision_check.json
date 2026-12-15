@@ -1,0 +1,12 @@
+{
+  "revision": "按28条PDF批注修订",
+  "deleted_text_checks": 28,
+  "replacement_text": "pass",
+  "analysis_structure": "3 models, each covering structure/nonlinear fit, generalization, noise sensitivity",
+  "source_template": "preserved",
+  "experiments": "not rerun; existing metrics and figures reused",
+  "pdf_pages": 18,
+  "pdf_compile": "pass",
+  "pdf_preview": "all pages inspected; final analysis pages rechecked",
+  "date": "2026-11-16"
+}

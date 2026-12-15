@@ -1,0 +1,26 @@
+{
+  "week": "2026-W41",
+  "run_date": "2026-10-08",
+  "timezone": "Asia/Shanghai",
+  "search_range": {"from": "2026-09-28", "to": "2026-10-08", "basis": "W40 台账最后成功检索日 2026-09-28"},
+  "last_successful_search_range": {"from": "2026-09-28", "to": "2026-10-08", "completed": true},
+  "queries": [
+    "site:arxiv.org/abs/2610 agent skill evaluation benchmark",
+    "site:arxiv.org/abs/2609 agent skill retrieval",
+    "site:arxiv.org/abs/2610 tool routing LLM agent",
+    "site:arxiv.org/abs/2610 skill composition agent"
+  ],
+  "sources": "以 arXiv 官方摘要、完整 HTML 与 PDF 为事实核验来源；搜索结果仅用作候选线索。",
+  "deduplication": {"checked_against": ["2026-W38", "2026-W39", "2026-W40"], "keys": ["arXiv ID", "title", "version"], "duplicates_found": []},
+  "selected": [
+    {"id": "arXiv:2610.04832", "version": "v1", "title": "Agent Skill Evolution: How Revisions Affect Coding Agents", "date": "2026-10-04", "status": "预印本，未核实正式录用", "reason": "P0：同题比较 Skill 规则修订、遵循、行动与完成", "fulltext": "官方 PDF 已归档，非空且 %PDF- 文件头已核验；完整 HTML 在线可访问", "reading": "摘要、§1、§3、§5.2、§7.1"},
+    {"id": "arXiv:2609.38822", "version": "v1", "title": "SkillSeek: Revisiting Agent Skill Retrieval at Marketplace Scale", "date": "2026-09-30", "status": "arXiv 作者自报 AACL-IJCNLP 2026 录用；作者评论称 Findings，未独立核实会议名录", "reason": "P1：Skill 检索与路由的同题成本比较", "fulltext": "官方 PDF 已归档，非空且 %PDF- 文件头已核验；完整 HTML 在线可访问", "reading": "摘要、§1、方法、§4、Limitations"},
+    {"id": "arXiv:2610.04008", "version": "v1", "title": "SkillScriptBench: Benchmarking Self-Evolution of Executable Agent Skill Packages Beyond Markdown", "date": "2026-10-02", "status": "预印本，未核实正式录用", "reason": "P0 邻近：Skill 文档与脚本的修复、保持评测", "fulltext": "官方 PDF 已归档，非空且 %PDF- 文件头已核验；完整 HTML 在线可访问", "reading": "摘要、§1、§3、§4 表2、附录 D"}
+  ],
+  "excluded": [
+    {"id": "arXiv:2609.26863", "title": "SkillApt: Learning When to Activate Agent Skills from Counterfactual Evidence", "reason": "提交日期早于本次暂定范围，先留给旧档去重核对"},
+    {"id": "arXiv:2610.01506", "title": "MCRI: A Four-Dimensional Framework for Analyzing and Evaluating Agent Skills", "reason": "官方 arXiv 页面本轮获取失败，未核验全文关键证据"},
+    {"id": "arXiv:2606.32025", "title": "Generative Skill Composition for LLM Agents", "reason": "早于本次暂定检索范围"}
+  ],
+  "usage_tokens": {"input": "未提供", "cached_input": "未提供", "output": "未提供", "reasoning": "未提供"}
+}

@@ -1,0 +1,9 @@
+{
+  "session": "ffebfe4ebae24cb5a0d5ae65d26a84fa",
+  "event_id": "6cde8dc5c75b44b18b709a9da23742cf",
+  "status": "reviewable_current_proposal_not_completion",
+  "source_sha256": "c84b59690dac77c1dad2130e0776bd1b39077f170c2d5a673338cc169390e36d",
+  "task_minutes": 6335,
+  "buffer_minutes": 1405,
+  "new_study_events": 0
+}

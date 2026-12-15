@@ -1,0 +1,107 @@
+{
+  "week": "2026-W48",
+  "automation_id": "agent-skill-tool-2",
+  "run_time": "2026-11-23T09:02:12+08:00",
+  "timezone": "Asia/Shanghai",
+  "search_range": {
+    "from": "2026-11-16T09:00:00+08:00",
+    "to": "2026-11-23T09:02:12+08:00",
+    "basis": "W47 最后成功检索范围截止时刻"
+  },
+  "last_successful_search_range": {
+    "from": "2026-11-16T09:00:00+08:00",
+    "to": "2026-11-23T09:02:12+08:00",
+    "completed": true
+  },
+  "search_exhaustive": false,
+  "queries": [
+    "site:arxiv.org/abs/2611 agent skill selection routing evaluation November 17 2026",
+    "arxiv November 17 2026 agent skills tool use retrieval benchmark",
+    "site:arxiv.org/abs/2611 tool selection retrieval agent November 2026",
+    "site:arxiv.org/abs/2611 skill routing Nov 20"
+  ],
+  "sources_summary": "网页搜索用于线索；入选日期、版本、引言、方法、关键证据与限制由 arXiv 官方摘要及完整 HTML 定向核对；PDF 来源为 arXiv 官方。非数据库穷尽检索。",
+  "deduplication": {
+    "checked_against": [
+      "2026-W38",
+      "2026-W39",
+      "2026-W40",
+      "2026-W41",
+      "2026-W42",
+      "2026-W43",
+      "2026-W44",
+      "2026-W45",
+      "2026-W47"
+    ],
+    "keys": [
+      "DOI",
+      "arXiv ID",
+      "title",
+      "version"
+    ],
+    "selected_duplicates_found": []
+  },
+  "selected": [
+    {
+      "id": "arXiv:2611.25429",
+      "version": "v1",
+      "date": "2026-11-19",
+      "title": "Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills",
+      "directory": "Evolve Where It Matters - Coverage-Guided Self-Evolution of Agent Skills",
+      "priority": "P0；优先读",
+      "reason": "直接区分 Skill 指令被遵循与否，并根据执行反馈修订",
+      "reading": "摘要、§1、§3–4、§5–6、表1–2、§7；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 paper.pdf 已下载，非空且 %PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2611.22525",
+      "version": "v1",
+      "date": "2026-11-17",
+      "title": "When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in Evolving Environments",
+      "directory": "When Agent Skills Go Stale - Runtime Behavior and Selective Maintenance in Evolving Environments",
+      "priority": "P0/P3；备选",
+      "reason": "检验环境变化后旧 Skill 的适用性和执行成本",
+      "reading": "摘要、§1–2、§3 表1、§4 方法与表4、§6 局限；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 paper.pdf 已下载，非空且 %PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2611.22017",
+      "version": "v1",
+      "date": "2026-11-17",
+      "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
+      "directory": "SkillBuffBench - Measuring What Agent Skills Contribute across Harnesses Models Skill Access Modes and Memory",
+      "priority": "P0；了解即可",
+      "reason": "同题比较无 Skill、人工指定与自动调用；当前无结果",
+      "reading": "摘要、§1、§2.1–2.4、§2.9–2.11、§3；当前无结果",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 paper.pdf 已下载，非空且 %PDF- 文件头已核验"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "arXiv:2611.26256",
+      "version": "v1",
+      "title": "SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects in Agent Skills",
+      "reason": "本周新稿主要筛查和修复跨操作系统兼容性；与动态触发、选择及遵循的直接证据较少。ICSE 2027 录用仅见作者在 arXiv 自报，未独立核实"
+    },
+    {
+      "id": "arXiv:2611.12125",
+      "title": "CARE-PO: Controllable Tool-Call Efficiency for LLM Agents",
+      "reason": "11 月 9 日提交，早于本次增量窗口；无重要版本更新线索"
+    },
+    {
+      "id": "arXiv:2611.01446",
+      "title": "I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents",
+      "reason": "11 月 1 日提交，早于本次窗口；本周未发现重要更新"
+    }
+  ],
+  "usage_tokens": {
+    "input": "未提供",
+    "cached_input": "未提供",
+    "output": "未提供",
+    "reasoning": "未提供"
+  }
+}
+

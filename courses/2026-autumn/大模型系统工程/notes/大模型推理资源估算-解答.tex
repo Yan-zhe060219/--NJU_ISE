@@ -1,0 +1,227 @@
+\documentclass[UTF8,a4paper,11pt,fontset=windows]{ctexart}
+\usepackage[margin=21mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,xcolor,enumitem,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{183750}
+\hypersetup{colorlinks=true,urlcolor=navy,linkcolor=navy,pdftitle={大模型推理资源估算：GLM-5.3-Flash},pdfauthor={}}
+\pagestyle{fancy}\fancyhf{}\lhead{大模型系统工程}\rhead{推理资源估算}\cfoot{\thepage}
+\setlength{\parindent}{2em}\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=2em}\renewcommand{\arraystretch}{1.28}
+\newcommand{\refn}[1]{\textsuperscript{[#1]}}
+\newcommand{\link}[2]{\href{#1}{#2}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries 大模型推理资源估算}\\[7pt]
+{\large GLM-5.3-Flash 图像分析服务}\\[5pt]
+资料核实日期：2026年11月6日
+\end{center}
+
+\section*{结论与估算口径}
+本题采用原生 FP8 权重、BF16 注意力缓存、FP32 KDA 递归状态，单实例使用同一 NVSwitch 域内的 \textbf{4 张 H200 SXM}，采用 TP4。按本文的输出长度控制和性能折减假设，\textbf{错峰配置为 1 实例、4 张卡；113 路同步突发配置为 4 实例、16 张卡}。这是有来源支撑的容量规划估算，尚未完成本题图像负载的 H200 实测，不能据此宣称 P95 延迟已经达标。
+
+\begin{center}\begin{tabularx}{\linewidth}{lX}
+\toprule 项目 & 本文取值与性质 \\\midrule
+图像 & 1920$\times$1080；使用默认处理器，不主动降分辨率 \\
+单次输入 & 2691 视觉 token + 200 文本 token + 2 图像边界 token = 2893 \\
+平均输出假设 & 128 思考 + 60 最终回答 = 188 token；仅为规划估计 \\
+输出预算 & 思考不超过 256、最终回答不超过 100，共不超过 356 token \\
+精度与并行 & FP8 权重 + BF16 KV + TP4；不同实例之间数据并行 \\
+服务目标 & 从请求进入服务起，完整结果延迟 P95 $\leq$30 秒 \\
+\bottomrule
+\end{tabularx}\end{center}
+\textbf{输出预算必须落实。}设置 \texttt{reasoning\_effort=low} 可降低思考强度，但它不等价于“思考最多 256 token”的硬约束。服务应限制思考阶段、保留最终回答预算，并检查停止原因；仅设置总生成长度 356 可能截断最终答案。若后端无法分别限制阶段，必须测出实际思考长度分布后重新估算，或采用已验证的阶段切换方案。
+
+\section{建立负载模型}
+每路每天请求 $8\times60/3=160$ 次，运行期间平均到达率为
+\[
+\lambda=\frac{113}{180}=0.62778\ \text{请求/秒}=37.6667\ \text{请求/分钟}.
+\]
+均匀错峰时，全局每 $180/113=1.593$ 秒到达一个请求。同步发送时，每 180 秒同时到达 113 个请求。若用最近秩定义 P95，则每批至少 $\lceil0.95\times113\rceil=108$ 个完整结果应在 30 秒内返回；本文进一步按全部 113 个在预算内完成进行估算。
+
+两者的日/月工作量相同，但同步突发的请求必须共享同一个 30 秒窗口，不能把随后 150 秒的空闲时间用于补偿已经超时的请求。仅看平均 QPS 会漏掉排队和尾延迟，因此所需实例数可能不同。
+
+\newpage
+\section{视觉 token 与日/月消耗}
+\subsection{按实际处理器计算图像长度}
+官方处理器配置为 patch size 14、空间合并 $2\times2$、单图最少16/最多8000视觉 token。处理器源码将空间尺寸向上对齐到 $14\times2=28$ 的倍数，超预算时再缩放；本图没有触及8000上限。\refn{1,2}
+\[
+H'=28\left\lceil\frac{1080}{28}\right\rceil=1092,\qquad
+W'=28\left\lceil\frac{1920}{28}\right\rceil=1932.
+\]
+合并前 patch 数为 $(1092/14)(1932/14)=78\times138=10764$，输入语言模型的视觉 token 数为
+\[
+\boxed{V=\frac{10764}{2^2}=2691}.
+\]
+静态图像在时间维复制以适配 temporal patch size 2，但处理器输出时间网格为1，因此\textbf{不应再把2691乘以2}。模型配置中的 image size 448 也不意味着所有图像都强制变成448正方形。图像边界按2个 token 另计；聊天角色和生成提示等模板 token 记为额外的 $\delta$，下表主值采用 $\delta=0$，不把未知模板开销当作精确测量。
+
+\subsection{请求量及 token 汇总}
+\[
+N_d=113\times160=18080,\qquad N_m=18080\times22=397760.
+\]
+以下为不缓存图像、无历史对话的逻辑 token 数，月度按22个工作日计算。
+\begin{center}\small\begin{tabular}{lrrr}
+\toprule 类别 & 单次 & 每天 & 每月 \\\midrule
+图像视觉输入 &2691&48,653,280&1,070,372,160\\
+任务文本输入 &200&3,616,000&79,552,000\\
+图像边界输入 &2&36,160&795,520\\
+\textbf{输入合计} &\textbf{2893}&\textbf{52,305,440}&\textbf{1,150,719,680}\\\midrule
+思考输出（平均假设） &128&2,314,240&50,913,280\\
+最终输出（平均假设） &60&1,084,800&23,865,600\\
+\textbf{输出合计（平均）} &\textbf{188}&\textbf{3,399,040}&\textbf{74,778,880}\\\midrule
+思考输出（上限预算） &256&4,628,480&101,826,560\\
+最终输出（上限预算） &100&1,808,000&39,776,000\\
+\textbf{输出合计（预算）} &\textbf{356}&\textbf{6,436,480}&\textbf{141,602,560}\\
+\bottomrule
+\end{tabular}\end{center}
+因此，输入加输出的月度总量为\textbf{约12.255亿 token（平均假设）}，或\textbf{约12.923亿 token（输出上限预算）}。实际模板开销还需每天加 $18080\delta$、每月加 $397760\delta$；例如额外20 token使月输入增加7,955,200 token。
+
+这里的视觉 token 是本地模型序列长度口径，\textbf{不是云 API 计费报价}。API 可能使用独立的图片计量、缓存和思考计费规则；未核实相应价格及计量规则时，不直接把该表换算成人民币账单。图像内部视觉编码的算力另计，不能只用2691个语言 token 代表全部图像计算。
+
+\newpage
+\section{模型结构、精度与单实例显存}
+\subsection{总参数与激活参数}
+模型卡给出约320B总参数、18B激活参数；这是混合注意力的多模态 MoE，不能使用其他 GLM 版本的参数代替。\refn{3} 配置文件显示45个文本层，其中34层为线性注意力、11层为稀疏注意力；包含288个路由专家，每个 token 选择8个，另有共享专家，视觉编码器为24层。\refn{4}
+
+\textbf{总参数决定权重常驻显存。}不同 token 选择不同专家，未被当前 token 激活的专家通常仍保留在 GPU 上，不能只按18B装载。\textbf{激活参数影响单 token 主干计算量}：粗估约 $2P_a=36$ GFLOP/token，但该简式未充分包含注意力随上下文增长的开销、视觉编码、通信和运行时调度，不直接当作吞吐实测值。
+
+\subsection{权重与最少卡数}
+统一使用十进制 GB（$10^9$字节），GiB为 $2^{30}$字节。题设单卡141GB，不将其误当作141GiB。
+\begin{center}\begin{tabularx}{\linewidth}{lXX}
+\toprule 权重格式 & 仅按320B参数估算 & 仅权重容量下界 \\\midrule
+BF16 & $320\times10^9\times2=640$ GB & $\lceil640/141\rceil=5$张 \\
+FP8 & $320\times10^9\times1=320$ GB & $\lceil320/141\rceil=3$张 \\
+4-bit理论值 &160GB，尚未含尺度及保留高精度部分&理论2张；本文不采用\\
+\bottomrule
+\end{tabularx}\end{center}
+原生 FP8 检查点实际约306GiB（约328.6GB），高于320GB简式，因为有高精度模块和尺度等。\refn{5} 本文按330GB规划，\textbf{包含检查点内的视觉编码器权重}，不在后续再重复加一份。H200支持原生 FP8，但不应照搬仅适用于 Blackwell 的 NVFP4 原生计算方案。
+
+三卡只是显存算术下界，不能据此断定 TP3 能运行。文本模型有64个注意力头，常规张量切分对TP3不整除；三卡的流水线/专家切分还需要单独实现与性能验证。本文选\textbf{TP4、4张H200作为可行单实例方案}。若用BF16，实际还需缓存与运行空间，不能把5张权重下界直接作为部署配置；常见可行规划应进一步评估TP8。
+
+\subsection{并行与通信}
+单实例用TP4划分权重与计算，注意力/FFN等需要集合通信；若改为专家并行，还会出现 token dispatch/combine 的 all-to-all。采用同节点NVLink/NVSwitch可减少通信影响，但不能把四卡峰值算力线性相加当作实际速度。不同实例分别保留完整模型，负载均衡后独立处理请求，不跨实例同步中间激活。
+
+\newpage
+\subsection{混合缓存、视觉激活及运行空间}
+本题设定最大上下文4096 token：$2893+356=3249$，剩余空间供模板等使用。\textbf{无需按模型支持的百万上下文预留本题每个请求的缓存。}
+
+\textbf{（1）稀疏注意力缓存。}按压缩 MLA 形式、11层、latent rank 512、BF16估算主缓存：
+\[
+M_{\mathrm{KV}}\approx 11\times512\times2\times L\times C.
+\]
+取 $L=4096,C=32$，约1.476GB/实例。还需索引器、页对齐和可能的复制，本文为这一部分总计预留\textbf{4GB/实例}。该式是压缩实现口径；若后端展开K/V或复制较多，必须改用后端实际分配量。
+
+\textbf{（2）KDA递归状态。}它不等于传统KV，不应套用45层标准MHA的 $2BLHn_hd_h$ 公式。按34层、64头、每头 $128\times128$ 状态、FP32作保守估算：
+\[
+M_{\mathrm{KDA}}\approx34\times64\times128^2\times4\times C.
+\]
+每请求约0.143GB，32并发约4.56GB。为卷积状态、状态复制及投机验证暂存等扩大到\textbf{16GB/实例}。具体实现可能采用BF16或不同分片布局；上述为规划预留，不是显存实测。
+
+\textbf{（3）模型内部视觉编码。}每图约10764个编码器patch，不能只按合并后的2691计激活。BF16的单份隐藏张量约 $10764\times1024\times2=22.0$ MB；若显式物化16头注意力矩阵，一层就约3.71GB/图。故采用内存高效注意力并限制视觉微批为1至2图，按\textbf{每卡8GB}预留视觉激活与工作区；不把29张图同时构造成普通全注意力大批。
+
+\textbf{（4）运行时。}CUDA Graph、GEMM临时空间、通信buffer、内存碎片等按\textbf{每卡16GB}预留；另按每卡4GB计权重切分不均与重复小模块。
+\begin{center}\begin{tabular}{lrr}
+\toprule 项目 & 实例总规划/GB & 每卡均摊/GB \\\midrule
+FP8混合权重（含视觉权重） &330&82.5\\
+KV、索引与页空间 &4&1.0\\
+KDA及暂存空间 &16&4.0\\
+视觉激活、视觉工作区 &32&8.0\\
+运行时与通信 &64&16.0\\
+切分不均/重复模块预留 &16&4.0\\\midrule
+合计 &462&115.5\\
+题设物理显存 &564&141.0\\
+剩余 &102&25.5\\
+\bottomrule
+\end{tabular}\end{center}
+预算下四卡可容纳一个实例，平均保留约18\%物理显存余量。但均摊表不能替代逐卡峰值检查，尤其是视觉编码器可能集中在某个rank；必须确认最忙卡也低于141GB。
+
+\newpage
+\section{性能依据与可复核的服务时间模型}
+\subsection{公开测量与本文折减}
+测试发布者 Petronella 在其自有4张H200 NVL、FP8、vLLM、TP4+MTP3配置上报告：单流约238输出token/s、32并发总输出约2254 token/s；8K prompt预填充约20763.5输入token/s。\refn{6} 这些是发布者的测量，\textbf{不是本文的实测}；硬件为NVL而非题设SXM，且不对应本题1080p图像。
+
+本文保守取整为每个4卡实例：
+\[
+P=10000\ \text{输入token/s},\quad D=1000\ \text{输出token/s},\quad
+r=100\ \text{输出token/s/低并发请求}.
+\]
+相当于公开值约42\%至48\%，用于吸收硬件/版本差异、短请求效率及路由通信差异。\textbf{折减并不构成保底性能证明}；批内20至32并发的总解码速率按1000估算，仍需要测量，不能无条件对任意并发套用。MTP投机产生但未被接受的候选不计入表中的逻辑输出 token，其开销由实际吞吐承担。
+
+LMSYS/Ant 的 H200 优化报告给出四卡预填充48064 token/s和解码12027 token/s，但后者采用99.9\%共享前缀，且报告明确为纯文本、未含视觉编码。\refn{7} 本题每次图像独立，因此\textbf{不采用该解码峰值}作为配卡依据，也不假设相邻帧天然命中前缀缓存。
+
+\subsection{单列视觉编码时间}
+设编码器 patch 数 $N=10764$、隐藏维 $d=1024$、中间维 $f=4096$、层数24。按QKV与输出投影、三投影SwiGLU、全注意力作粗略计算：
+\[
+F_v\approx24(8Nd^2+6Ndf+4N^2d)\approx20.06\ \text{TFLOP/图}.
+\]
+这是规划用上界式近似，实际算子融合、注意力实现和投影头会改变结果。假设承担视觉计算的rank能达到\textbf{200TFLOP/s有效算力}，32图约需3.21秒，故预留\textbf{每批4秒视觉时间}（至多32图，视觉微批流水执行）。200TFLOP/s及4秒均为待验证的工程假设，不是官方给出的本题测量值。低并发单图按1秒预算。
+
+\subsection{端到端时间的估计形式}
+按串行叠加预填充、解码与视觉时间，避免凭空依赖完全重叠。对一个实例分到 $b\leq32$ 个同步请求，在每次最多356输出 token 时：
+\[
+\widehat T_{\mathrm{burst}}(b)=2+4+\frac{2893b}{10000}+\frac{356b}{1000}
+=6+0.6453b\quad(\text{秒}).
+\]
+2秒为入口排队、调度及返回余量。该式为\textbf{整批完成时间的流体近似}，不自动等于统计P95；实际P95还受各请求生成速度和输出长度分布影响。它用于确定候选配置，最终必须用真实到达模式验证。
+
+\newpage
+\section{模型实例数与 H200 总量}
+\subsection{错峰请求：1实例，4张H200}
+输入平均速率 $\lambda\times2893=1816.16$ token/s；平均输出约118.02 token/s，输出预算速率约223.48 token/s。平均工作量低于规划服务能力，但仍需检查单请求延迟。
+
+低并发按每请求最多356输出token、单流100 token/s计算。若有 $b$ 个请求公平共享10000的预填充能力，服务时间粗估为
+\[
+T_{\mathrm{service}}(b)\approx1+\frac{2893b}{10000}+\frac{356}{100}.
+\]
+以 $b\approx\lambda T_{\mathrm{service}}$ 求稳态并发，得到 $b\approx3.50$。取\textbf{4并发}时，时间约 $1+1.157+3.56=5.72$ 秒，加2秒队列/调度余量约\textbf{7.72秒}。这要求该低并发区间每请求仍能维持约100 token/s；应与预填充交错一起测试。
+
+因此一个4卡实例是合理候选。采用连续批处理、短等待窗口（例如不超过100ms）、分块预填充，避免为了凑批让早到请求长时间等待。该方案未包含机器或实例故障冗余；若需要完整实例级热备，错峰需额外增加1个4卡实例。
+
+\subsection{同步突发：4实例，16张H200}
+113个请求通过负载均衡分成29、28、28、28。最大批29，不超过缓存规划的32并发。代入前式：
+\[
+\widehat T(29)=6+\frac{29\times2893}{10000}+\frac{29\times356}{1000}
+=\boxed{24.714\ \text{秒}}.
+\]
+尚余约5.29秒延迟空间。按模型，全部113个均可在30秒内完成，因此涵盖P95要求；\textbf{实际达标仍以压测为准}。
+
+若只用3实例，每实例约38个请求，不仅超过本文32并发规划，且即使乐观延用相同吞吐，时间也为 $6+0.6453\times38=30.521$ 秒；增加队列或分波不会改善这一预算。因此本文不选择3实例。
+\begin{center}\begin{tabularx}{\linewidth}{lrrX}
+\toprule 到达模式 & 实例 & H200张数 & 估算及条件 \\\midrule
+均匀错峰 &1&4&低并发约7.72秒；需验证4并发单流速度\\
+113路同步 &4&16&最大29请求/实例，整批约24.71秒\\
+同步且预留1实例故障 &5&20&故障后仍有4个服务实例；未包含在主配置中\\
+\bottomrule
+\end{tabularx}\end{center}
+若预算允许，优先从采集端安排错峰。服务入口之后再等113路排成180秒的队列，会直接消耗30秒SLA，不能视为已解决突发。批处理提高总吞吐，但并发过高也可能降低单请求解码速率并扩大P95。
+
+\newpage
+\subsection{思考长度敏感性与验收条件}
+最终回答上限保持100 token，仅改变思考上限 $R$：
+\[
+\widehat T(b,R)=6+b\left(\frac{2893}{10000}+\frac{R+100}{1000}\right).
+\]
+\begin{center}\begin{tabular}{rrrrr}
+\toprule 思考预算 & 总输出预算 & 实例数 & 最大分配批 & 估算秒数 / 卡数 \\\midrule
+128&228&4&29&21.00 / 16\\
+256&356&4&29&24.71 / 16\\
+512&612&5&23&26.73 / 20\\
+1024&1124&8&15&27.20 / 32\\
+\bottomrule
+\end{tabular}\end{center}
+此表用于展示敏感性，仍沿用相同吞吐假设；在15并发处1000 token/s也需重新测量。128预算下未降为3实例，是因为38并发超出本文校准区间和32并发配置。若模型实际思考远超256，或低并发/小批吞吐未达到假设，不能继续沿用16卡结论。
+
+\textbf{验收步骤：}固定模型/处理器版本、精度和并行方式；使用有代表性的1080p图像，包含密集人群与复杂场景；按113路每180秒的真实节奏重复同步压测，并另测全局每1.593秒一个请求的错峰负载。记录从入口到完整结果的P50/P95/P99、排队时间、视觉时间、TTFT、每请求解码速率、思考与最终长度、停止原因及各卡峰值显存。应核查至少95\%请求在30秒内\textbf{返回有效人数估计和完整场景描述}，超时、截断或空答案不能算成功。发现瓶颈后按实际吞吐重新代入本式调整实例数。
+
+\section*{参考资料与证据边界}
+\small
+原题来源：同目录《大模型推理资源估算.md》第1至4节；本文为辅助生成的参考解答，未记录用户独立作答或理解/掌握证据。以下在线资料核实于2026-11-06，网页及main分支后续可能变化。
+\begin{enumerate}[label={[\arabic*]},leftmargin=2em,itemsep=2pt]
+\item Z.ai，\link{https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/processor_config.json}{官方 processor\_config.json}：patch、merge与图像token上下限。
+\item Hugging Face Transformers，\link{https://raw.githubusercontent.com/huggingface/transformers/main/src/transformers/models/glm5_next/image_processing_glm5_next.py}{Glm5NextImageProcessor 源码}：smart\_resize、静态图像patchify和时间网格。
+\item Z.ai，\link{https://huggingface.co/zai-org/GLM-5.3-Flash}{GLM-5.3-Flash 官方模型卡}：320B/18B、多模态与思考强度选项。
+\item Z.ai，\link{https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/config.json}{官方 config.json}：文本/视觉层数、头数、MLA rank、KDA维度及FP8配置。
+\item vLLM，\link{https://recipes.vllm.ai/zai-org/GLM-5.3-Flash}{GLM-5.3-Flash 部署配方}：约306GiB原生FP8检查点、H200支持与TP4验证记录。默认TP8不是本题最少卡数的证明。
+\item Petronella Technology Group，\link{https://petronellatech.com/ai/llm-benchmarks/models/glm-5-3-flash/}{GLM-5.3-Flash 自有设备基准}：4卡H200 NVL、TP4+MTP3的单流/32并发解码及8K预填充测量。本文折减属于推断。
+\item Ant International AI Infra / LMSYS，\link{https://staging.lmsys.org/blog/2026-11-01-glm53-h200-pd}{Accelerating GLM-5.3-Flash on H200}，2026-11-01：文本、长上下文、共享前缀条件下的优化结果；不直接迁移为本题视觉性能。
+\item NVIDIA，\link{https://www.nvidia.com/en-gb/data-center/h200/}{H200规格}；SGLang，\link{https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.3-Flash}{官方部署说明}：硬件与混合缓存/多模态运行注意事项。
+\end{enumerate}
+\end{document}

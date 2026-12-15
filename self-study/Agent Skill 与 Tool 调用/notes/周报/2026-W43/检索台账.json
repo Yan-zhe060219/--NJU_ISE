@@ -1,0 +1,99 @@
+{
+  "week": "2026-W43",
+  "automation_id": "agent-skill-tool-2",
+  "run_date": "2026-10-19",
+  "timezone": "Asia/Shanghai",
+  "search_range": {
+    "from": "2026-10-12",
+    "to": "2026-10-19",
+    "basis": "W42 台账最后成功检索日期；起点边界按旧周标识去重"
+  },
+  "last_successful_search_range": {
+    "from": "2026-10-12",
+    "to": "2026-10-19",
+    "completed": true
+  },
+  "search_exhaustive": false,
+  "queries": [
+    "site:arxiv.org/abs/2610 agent skill evaluation tool use October 13 2026",
+    "site:arxiv.org/abs/2610 skill retrieval routing agent October 2026",
+    "arxiv October 15 2026 tool calling agent benchmark",
+    "site:arxiv.org/abs/2610. skills agents Oct 14 2026",
+    "site:arxiv.org/abs/2610. tool selection Oct 14 2026",
+    "site:arxiv.org/abs/2610. skill use Oct 14 2026"
+  ],
+  "sources_summary": "网页搜索仅用于发现候选；入选事实核验来自 arXiv 官方摘要、完整 HTML、官方 PDF。无付费数据库检索。",
+  "deduplication": {
+    "checked_against": ["2026-W38", "2026-W39", "2026-W40", "2026-W41", "2026-W42"],
+    "keys": ["DOI", "arXiv ID", "title", "version"],
+    "selected_duplicates_found": []
+  },
+  "selected": [
+    {
+      "id": "arXiv:2610.21098",
+      "version": "v1",
+      "title": "ToolBottleneckBench: Measuring Tool-Agent Performance under Controlled Pressures and Fixed Harness Budgets",
+      "date": "2026-10-15",
+      "status": "arXiv 预印本；正式录用未核实",
+      "priority": "P1/P2；优先读",
+      "reason": "同题隔离可见工具菜单与运行器预算，直接影响 Tool 选择和调用成功的解释",
+      "fulltext": "arXiv 官方 PDF 已归档；569613 字节，%PDF- 文件头已核验",
+      "reading": "官方摘要、HTML §1、§3、§5.1–5.2、Limitations；选文核验，未精读或复现"
+    },
+    {
+      "id": "arXiv:2610.20388",
+      "version": "v1",
+      "title": "From Relevance to Validity: Zero-Shot Tool Selection via Functional and Contextual Validation",
+      "date": "2026-10-14",
+      "status": "arXiv 预印本；正式录用未核实",
+      "priority": "P1；备选",
+      "reason": "从语义候选进一步核实 endpoint 功能与情境适用性，切中调用前选择",
+      "fulltext": "arXiv 官方 PDF 已归档；1210605 字节，%PDF- 文件头已核验",
+      "reading": "官方摘要、HTML §1、§3.2–3.3、§4.1–4.3、Limitations；选文核验，未精读或复现"
+    },
+    {
+      "id": "arXiv:2610.20926",
+      "version": "v1",
+      "title": "SkillNEO: Non-Elitist Evolutionary Optimization of Agent Skills",
+      "date": "2026-10-14",
+      "status": "arXiv 预印本；正式录用未核实",
+      "priority": "P0 邻近/P3；了解即可",
+      "reason": "执行反馈驱动的 Skill 修订与版本保留；实时触发与路由证据较少",
+      "fulltext": "arXiv 官方 PDF 已归档；6442228 字节，%PDF- 文件头已核验",
+      "reading": "官方摘要、HTML §1、§3、§4.1、Table 1、Appendix A；选文核验，未精读或复现"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "arXiv:2610.19910",
+      "title": "When Non-Adversarial Noise Hurts Learning: Benchmarking Skill Self-Evolution in Agents",
+      "reason": "本周反馈鲁棒性相关，但聚焦技能学习阶段噪声，调用选择与路由证据弱于入选论文"
+    },
+    {
+      "id": "arXiv:2610.20786",
+      "title": "EvolvingBrain: An Adaptive Skill System for Multi-modal Agents Self-Evolution in Open Worlds",
+      "reason": "开放世界多模态 Agent 应用，摘要未提供可隔离的 Skill 触发/选路证据"
+    },
+    {
+      "id": "arXiv:2610.20049",
+      "title": "CoRedSkill: Stealthy Skill Composition Attacks via AST-Guided Injection",
+      "reason": "Skill 组合安全攻击值得另题关注，本周主线优先评估正常调用与选择"
+    },
+    {
+      "id": "arXiv:2610.04832",
+      "title": "Agent Skill Evolution: How Revisions Affect Coding Agents",
+      "reason": "W41 已选；本周不重复入选"
+    },
+    {
+      "id": "arXiv:2610.11650",
+      "title": "SkillContrast: Difference-Guided Text Selection for Agent Skill Reranking",
+      "reason": "W42 已选；本周不重复入选"
+    }
+  ],
+  "usage_tokens": {
+    "input": "未提供",
+    "cached_input": "未提供",
+    "output": "未提供",
+    "reasoning": "未提供"
+  }
+}

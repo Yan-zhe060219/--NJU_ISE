@@ -1,0 +1,28 @@
+{
+  "old_completed_count": 17,
+  "completed_courses": 6,
+  "retained_substantive_tasks": 262,
+  "remaining_courses": 25,
+  "daily_listening_count": 19,
+  "unchanged_substantive_minutes": 6576,
+  "remaining_estimated_minutes": 7146,
+  "max_day_minutes": 440,
+  "mock_dates": [
+    [
+      "2026-11-20",
+      "完整模考：C17 T2听力40题＋阅读40题＋写作2篇"
+    ],
+    [
+      "2026-11-23",
+      "完整模考：C18 T2听力40题＋阅读40题＋写作2篇"
+    ],
+    [
+      "2026-11-25",
+      "完整模考：C19 T2听力40题＋阅读40题＋写作2篇"
+    ]
+  ],
+  "broken_links": [],
+  "links_checked": 534,
+  "all_prior_records_unchanged": true,
+  "same_day_dependency_order_checked": true
+}

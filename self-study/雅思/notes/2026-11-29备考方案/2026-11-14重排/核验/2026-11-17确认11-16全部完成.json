@@ -1,0 +1,46 @@
+{
+  "session": "05334b0df185498ca6506642103a0071",
+  "new_completion_events": {
+    "IDEAS-r1-11": "78b25e0dcd1d4817ab14c07f9c76e931",
+    "T2VOC-r1-11": "a62ebef839c043228cda925db55119df",
+    "SENT3-r1-11": "1bea4438cf1a484fb27544b3a4815434",
+    "SENT4-r1-11": "b5a0ab031f4f4491bf590277a17ea22c",
+    "sp1-11": "55dd329cb4e34332b3e409130c3cba08",
+    "robb-11": "0723c9c277e348479e989e73af1aca19",
+    "IDEAS-r1-12": "ac6f0165bc7e47828bb30e16e75c31ed",
+    "T2VOC-r1-12": "283355df54b94b6c9606703fbed92a3f",
+    "SENT4-r1-12": "8562624bca814101befd73974f006b78",
+    "sbook-12": "d4da7e8b848c42d3a956f1d1fddba6ed",
+    "star-1114-16": "26a985df18bd4c68afac4d4aa2bcd4b6",
+    "1030-05": "3d5947e0cff64fba827298f592a2d60d",
+    "1101-05": "aaa566f813a44faead194eee3a717fe6",
+    "1101-06": "ee2791d604ca43d9ba9cdc730b862172",
+    "listen20-1114-16": "e238e9c30d8b44ca8ca442ca272bf768",
+    "1031-07": "2881e04881aa48faa9b2d950af47bb02",
+    "listen-vocab-gap-20261115-16": "aff2676ff1334499889ca3ea484f2749"
+  },
+  "total_11_16_checklist": 24,
+  "11_16_actual_date_tasks": 23,
+  "already_completed_11_15": [
+    "syn-10"
+  ],
+  "11_17_minutes": 455,
+  "11_17_buffer": 85,
+  "remaining_minutes": 5150,
+  "actual_minutes": null,
+  "no_future_task_completed": true,
+  "saved_notes": [
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\每日\\2026-11-16.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\每日\\2026-11-17.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\README.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\notes\\2026-11-29备考方案\\2026-11-14重排\\全部每日清单.md",
+    "D:\\Desktop\\学习\\self-study\\雅思\\MAP.md"
+  ],
+  "verification": {
+    "all_24_checklist_items_complete": true,
+    "same_day_items_23_plus_previous_advance_1": true,
+    "future_tasks_states_dates_minutes_unchanged": true,
+    "day17_20_tasks_455_minutes": true,
+    "links_resolve": true
+  }
+}

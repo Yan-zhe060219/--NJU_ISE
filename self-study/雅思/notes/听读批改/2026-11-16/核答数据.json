@@ -1,0 +1,878 @@
+{
+  "study_date": "2026-11-16",
+  "report_date": "2026-11-17",
+  "sets": {
+    "C17 Listening T1": [
+      {
+        "q": 1,
+        "answer": "litter",
+        "correct": "litter",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 2,
+        "answer": "dogs",
+        "correct": "dogs",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 3,
+        "answer": "",
+        "correct": "insects",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 4,
+        "answer": "butterflies",
+        "correct": "butterflies",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 5,
+        "answer": "",
+        "correct": "wall",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 6,
+        "answer": "",
+        "correct": "island",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 7,
+        "answer": "boots",
+        "correct": "boots",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 8,
+        "answer": "beginners",
+        "correct": "beginners",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 9,
+        "answer": "",
+        "correct": "spoons",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 10,
+        "answer": "15",
+        "correct": "35",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 11,
+        "answer": "A",
+        "correct": "A",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 12,
+        "answer": "A",
+        "correct": "C",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 13,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 14,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 15,
+        "answer": "C",
+        "correct": "A",
+        "ok": false,
+        "uncertain_user_reason": true,
+        "group": "15—16",
+        "group_score": 0,
+        "group_total": 2,
+        "group_correct": [
+          "A",
+          "D"
+        ],
+        "group_user": [
+          "C",
+          "E"
+        ]
+      },
+      {
+        "q": 16,
+        "answer": "E",
+        "correct": "D",
+        "ok": false,
+        "uncertain_user_reason": true,
+        "group": "15—16",
+        "group_score": 0,
+        "group_total": 2,
+        "group_correct": [
+          "A",
+          "D"
+        ],
+        "group_user": [
+          "C",
+          "E"
+        ]
+      },
+      {
+        "q": 17,
+        "answer": "A",
+        "correct": "B",
+        "ok": false,
+        "uncertain_user_reason": true,
+        "group": "17—18",
+        "group_score": 1,
+        "group_total": 2,
+        "group_correct": [
+          "B",
+          "C"
+        ],
+        "group_user": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "q": 18,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true,
+        "group": "17—18",
+        "group_score": 1,
+        "group_total": 2,
+        "group_correct": [
+          "B",
+          "C"
+        ],
+        "group_user": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "q": 19,
+        "answer": "D",
+        "correct": "D",
+        "ok": true,
+        "uncertain_user_reason": true,
+        "group": "19—20",
+        "group_score": 2,
+        "group_total": 2,
+        "group_correct": [
+          "D",
+          "E"
+        ],
+        "group_user": [
+          "D",
+          "E"
+        ]
+      },
+      {
+        "q": 20,
+        "answer": "E",
+        "correct": "E",
+        "ok": true,
+        "uncertain_user_reason": true,
+        "group": "19—20",
+        "group_score": 2,
+        "group_total": 2,
+        "group_correct": [
+          "D",
+          "E"
+        ],
+        "group_user": [
+          "D",
+          "E"
+        ]
+      },
+      {
+        "q": 21,
+        "answer": "A",
+        "correct": "A",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 22,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 23,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 24,
+        "answer": "B",
+        "correct": "A",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 25,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 26,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 27,
+        "answer": "B",
+        "correct": "A",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 28,
+        "answer": "E",
+        "correct": "E",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 29,
+        "answer": "F",
+        "correct": "F",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 30,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 31,
+        "answer": "",
+        "correct": "puzzle",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 32,
+        "answer": "logic",
+        "correct": "logic",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 33,
+        "answer": "confusion",
+        "correct": "confusion",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 34,
+        "answer": "",
+        "correct": "meditation",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 35,
+        "answer": "stones",
+        "correct": "stone",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 36,
+        "answer": "coins",
+        "correct": "coins",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 37,
+        "answer": "tree",
+        "correct": "tree",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 38,
+        "answer": "",
+        "correct": "breathing",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 39,
+        "answer": "",
+        "correct": "paper",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 40,
+        "answer": "",
+        "correct": "anxiety",
+        "ok": false,
+        "uncertain_user_reason": true
+      }
+    ],
+    "C13 Listening T3 Part1": [
+      {
+        "q": 1,
+        "answer": "850",
+        "correct": "850",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 2,
+        "answer": "bike",
+        "correct": "bike / bicycle",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 3,
+        "answer": "parking",
+        "correct": "parking",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 4,
+        "answer": "30",
+        "correct": "30 / thirty",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 5,
+        "answer": "weekends",
+        "correct": "weekend(s)",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 6,
+        "answer": "cinema",
+        "correct": "cinema",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 7,
+        "answer": "",
+        "correct": "hospital",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 8,
+        "answer": "dentist",
+        "correct": "dentist",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 9,
+        "answer": "Thursday",
+        "correct": "Thursday",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 10,
+        "answer": "cafe",
+        "correct": "cafe / café",
+        "ok": true,
+        "uncertain_user_reason": true
+      }
+    ],
+    "C20 Listening T4 Part1": [
+      {
+        "q": 1,
+        "answer": "King's",
+        "correct": "Kings / King’s",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 2,
+        "answer": "125",
+        "correct": "125",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 3,
+        "answer": "walking",
+        "correct": "walking",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 4,
+        "answer": "boat",
+        "correct": "boat",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 5,
+        "answer": "Tuesday",
+        "correct": "Tuesday",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 6,
+        "answer": "computers",
+        "correct": "space",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 7,
+        "answer": "vegetable",
+        "correct": "vegetarian",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 8,
+        "answer": "2",
+        "correct": "2.30 / two thirty",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 9,
+        "answer": "35",
+        "correct": "75 / seventy-five",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 10,
+        "answer": "port",
+        "correct": "port",
+        "ok": true,
+        "uncertain_user_reason": true
+      }
+    ],
+    "C10 Reading T2 P3 Q27—31": [
+      {
+        "q": 27,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 28,
+        "answer": "H",
+        "correct": "H",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 29,
+        "answer": "I",
+        "correct": "L",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 30,
+        "answer": "E",
+        "correct": "G",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 31,
+        "answer": "A",
+        "correct": "D",
+        "ok": false,
+        "uncertain_user_reason": true
+      }
+    ],
+    "C17 Reading T1": [
+      {
+        "q": 1,
+        "answer": "poulation",
+        "correct": "population",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 2,
+        "answer": "suburbs",
+        "correct": "suburbs",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 3,
+        "answer": "businessmen",
+        "correct": "businessmen",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 4,
+        "answer": "funding",
+        "correct": "funding",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 5,
+        "answer": "press",
+        "correct": "press",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 6,
+        "answer": "soil",
+        "correct": "soil",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 7,
+        "answer": "TRUE",
+        "correct": "FALSE",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 8,
+        "answer": "NOT GIVEN",
+        "correct": "NOT GIVEN",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 9,
+        "answer": "TRUE",
+        "correct": "TRUE",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 10,
+        "answer": "TRUE",
+        "correct": "TRUE",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 11,
+        "answer": "FALSE",
+        "correct": "FALSE",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 12,
+        "answer": "FALSE",
+        "correct": "FALSE",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 13,
+        "answer": "NOT GIVEN",
+        "correct": "NOT GIVEN",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 14,
+        "answer": "A",
+        "correct": "A",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 15,
+        "answer": "F",
+        "correct": "F",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 16,
+        "answer": "E",
+        "correct": "E",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 17,
+        "answer": "D",
+        "correct": "D",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 18,
+        "answer": "fortress",
+        "correct": "fortress",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 19,
+        "answer": "bullfights",
+        "correct": "bullfights",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 20,
+        "answer": "opera",
+        "correct": "opera",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 21,
+        "answer": "salt",
+        "correct": "salt",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 22,
+        "answer": "shops",
+        "correct": "shops",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 23,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true,
+        "group": "23—24",
+        "group_score": 2,
+        "group_total": 2,
+        "group_correct": [
+          "C",
+          "D"
+        ],
+        "group_user": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "q": 24,
+        "answer": "D",
+        "correct": "D",
+        "ok": true,
+        "uncertain_user_reason": true,
+        "group": "23—24",
+        "group_score": 2,
+        "group_total": 2,
+        "group_correct": [
+          "C",
+          "D"
+        ],
+        "group_user": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "q": 25,
+        "answer": "A",
+        "correct": "B",
+        "ok": false,
+        "uncertain_user_reason": true,
+        "group": "25—26",
+        "group_score": 0,
+        "group_total": 2,
+        "group_correct": [
+          "B",
+          "E"
+        ],
+        "group_user": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "q": 26,
+        "answer": "C",
+        "correct": "E",
+        "ok": false,
+        "uncertain_user_reason": true,
+        "group": "25—26",
+        "group_score": 0,
+        "group_total": 2,
+        "group_correct": [
+          "B",
+          "E"
+        ],
+        "group_user": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "q": 27,
+        "answer": "H",
+        "correct": "H",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 28,
+        "answer": "J",
+        "correct": "J",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 29,
+        "answer": "F",
+        "correct": "F",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 30,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 31,
+        "answer": "E",
+        "correct": "D",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 32,
+        "answer": "NO",
+        "correct": "NOT GIVEN",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 33,
+        "answer": "NO",
+        "correct": "NO",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 34,
+        "answer": "NO",
+        "correct": "NO",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 35,
+        "answer": "NOT GIVEN",
+        "correct": "YES",
+        "ok": false,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 36,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 37,
+        "answer": "C",
+        "correct": "C",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 38,
+        "answer": "A",
+        "correct": "A",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 39,
+        "answer": "B",
+        "correct": "B",
+        "ok": true,
+        "uncertain_user_reason": true
+      },
+      {
+        "q": 40,
+        "answer": "C",
+        "correct": "D",
+        "ok": false,
+        "uncertain_user_reason": true
+      }
+    ]
+  },
+  "scores": {
+    "C17 Listening T1": 23,
+    "C13 Listening T3 Part1": 9,
+    "C20 Listening T4 Part1": 6,
+    "C10 Reading T2 P3 Q27—31": 2,
+    "C17 Reading T1": 32
+  },
+  "normalisation_notes": [
+    "T/F/NG按TRUE/FALSE/NOT GIVEN理解；N按NO理解，非推荐正式作答形式",
+    "port ?按port作答且问号为不确定标注；若实际输入问号需另核对",
+    "poulation按原始拼写计错；stones与stone不混同",
+    "成对多选按不限顺序规则计分"
+  ],
+  "original_essay_hashes": {
+    "D:\\Desktop\\学习\\self-study\\雅思\\materials\\写作\\练习\\C11 T3：Task1.txt": "cde806bf3638e6d1fa1237d9236063f8f8c297afe2cbe9291d3a3a767f2b55aa",
+    "D:\\Desktop\\学习\\self-study\\雅思\\materials\\写作\\练习\\C9 T1：Task1.txt": "7be0aa1c5dab2589b7c3e07a7b05512103029142ef9e8b77d29573b51d4be475"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "week": "2026-W47",
+  "automation_id": "agent-skill-tool-2",
+  "run_time": "2026-11-16T09:00:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "search_range": {
+    "from": "2026-11-03T20:31:05+08:00",
+    "to": "2026-11-16T09:00:00+08:00",
+    "basis": "W45 最后成功检索时间；W46 未有本地台账，边界重叠并按稳定标识去重"
+  },
+  "last_successful_search_range": {
+    "from": "2026-11-03T20:31:05+08:00",
+    "to": "2026-11-16T09:00:00+08:00",
+    "completed": true
+  },
+  "search_exhaustive": false,
+  "queries": [
+    "site:arxiv.org/abs/2611 agent skill selection retrieval evaluation tool use November 2026",
+    "site:arxiv.org/abs/2611 agent skills benchmark tool calling November 2026",
+    "site:arxiv.org/abs/2611 tool selection retrieval agent November 2026",
+    "site:arxiv.org/abs/2611 \"skill\" \"benchmark\" \"Nov\" 2026 agent",
+    "\"11.43\" \"SkillRL\" \"1,000 skills\" arxiv"
+  ],
+  "sources_summary": "网页搜索只作线索；入选日期/版本/方法/实验与限制均定向核对 arXiv 官方摘要和完整 HTML；官方 PDF 已下载、非空且文件头有效。非数据库穷尽检索。",
+  "deduplication": {
+    "checked_against": [
+      "2026-W38",
+      "2026-W39",
+      "2026-W40",
+      "2026-W41",
+      "2026-W42",
+      "2026-W43",
+      "2026-W44",
+      "2026-W45"
+    ],
+    "keys": [
+      "DOI",
+      "arXiv ID",
+      "title",
+      "version"
+    ],
+    "selected_duplicates_found": []
+  },
+  "selected": [
+    {
+      "id": "arXiv:2611.17007",
+      "version": "v1",
+      "date": "2026-11-12",
+      "title": "Skill Adapter: Personalized Modification and Online Routing of General-Purpose Skills",
+      "directory": "Skill Adapter - Personalized Modification and Online Routing of General-Purpose Skills",
+      "priority": "P0/P1；优先读",
+      "reason": "直接研究 Skill 在线路由和组合",
+      "reading": "摘要、§1、§3、§4.1–4.3、表1–3、图3、结论；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；1247217 字节，%PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2611.12155",
+      "version": "v1",
+      "date": "2026-11-09",
+      "title": "StealthyPoison: Manipulating LLM Agent Behavior through Procedural Poisoning of Third-Party Skills",
+      "directory": "StealthyPoison - Manipulating LLM Agent Behavior through Procedural Poisoning of Third-Party Skills",
+      "priority": "P0/P1；备选",
+      "reason": "区分 Skill 检索、选择与实际错误后果",
+      "reading": "摘要、§1–2、§3设置、§4表1–3、附录B限制；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；1047228 字节，%PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2611.08905",
+      "version": "v1",
+      "date": "2026-11-06",
+      "title": "From Procedures to Permissions: Learning Precise Subagent Authorization from Agent Skills",
+      "directory": "From Procedures to Permissions - Learning Precise Subagent Authorization from Agent Skills",
+      "priority": "P2；了解即可",
+      "reason": "Skill 程序信息用于工具和资源授权",
+      "reading": "摘要、§1、§3概览、§4.1–4.3、表1–4、结论；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；1194146 字节，%PDF- 文件头已核验"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "arXiv:2611.15170",
+      "version": "v1",
+      "title": "An Experience Report on Teaching Students to Evaluate AI Agent Skills as Authorization Decisions",
+      "reason": "教学活动中的人工授权判断，非 Agent 动态调用机制"
+    },
+    {
+      "id": "arXiv:2611.04456",
+      "version": "v1",
+      "title": "How Agent Skills Evolve: A Large-Scale Empirical Study of Skills on GitHub",
+      "reason": "GitHub Skill 演化统计，对动态触发与路由的直接证据较少"
+    },
+    {
+      "id": "arXiv:2611.14019",
+      "version": "v1",
+      "title": "Program-Aided Patchable Skill Evolution",
+      "reason": "主轴是程序化 Skill 更新，动态选择证据较弱"
+    },
+    {
+      "id": "arXiv:2611.07899",
+      "version": "v1",
+      "title": "Persistent Retrieval for Conversational Agents: A Study of Retrieval Efficiency",
+      "reason": "检索会话状态和成本，非 Skill/Tool 选择主问题"
+    }
+  ],
+  "usage_tokens": {
+    "input": "未提供",
+    "cached_input": "未提供",
+    "output": "未提供",
+    "reasoning": "未提供"
+  }
+}

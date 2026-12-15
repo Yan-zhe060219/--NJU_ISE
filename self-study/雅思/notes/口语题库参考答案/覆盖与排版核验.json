@@ -1,0 +1,55 @@
+{
+  "source_pages": 36,
+  "source_sha256": "1ee1fb4be24c39ebccaa85df24e1bf24e26931faf9e9d3e426ac464d82a242e2",
+  "answer_count": 677,
+  "counts": {
+    "1": {
+      "answers": 255,
+      "min_words": 28,
+      "max_words": 38,
+      "total_words": 8369
+    },
+    "2": {
+      "answers": 67,
+      "min_words": 171,
+      "max_words": 191,
+      "total_words": 12173
+    },
+    "3": {
+      "answers": 355,
+      "min_words": 43,
+      "max_words": 55,
+      "total_words": 17265
+    }
+  },
+  "pdf_pages": 168,
+  "outline_entries": 116,
+  "missing_answer_fragments": [],
+  "out_of_page_text_boxes": [],
+  "generated_not_studied": true,
+  "pdf_sha256": "e027a97e9b93e8c4a3bba9eae87471ff19c0917962fb1b6f29353b118a19b595",
+  "independent_raw_numbered_question_count": {
+    "part1_numbered": 245,
+    "part1_bulleted": 10,
+    "part3_numbered": 355
+  },
+  "visual_review": {
+    "sampled_pages": [
+      1,
+      3,
+      6,
+      34,
+      70,
+      98,
+      142,
+      166,
+      167,
+      168
+    ],
+    "contact_sheets_reviewed": [
+      "031—060",
+      "091—120"
+    ],
+    "result": "所抽查页面文字清晰，无截断或重叠；附录已收至单页"
+  }
+}

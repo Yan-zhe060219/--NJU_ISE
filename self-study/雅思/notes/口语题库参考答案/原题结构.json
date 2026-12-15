@@ -1,0 +1,4027 @@
+{
+  "1": [
+    {
+      "part": 1,
+      "number": 1,
+      "title": "Study or Work",
+      "page": 4,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are you a student or do you work?",
+          "page": 4
+        },
+        {
+          "number": 2,
+          "question": "What subjects are you currently studying?",
+          "page": 4
+        },
+        {
+          "number": 3,
+          "question": "What motivated you to study this particular subject?",
+          "page": 4
+        },
+        {
+          "number": 4,
+          "question": "What aspects of your course do you appreciate?",
+          "page": 4
+        },
+        {
+          "number": 5,
+          "question": "What are your aspirations after completing your course?",
+          "page": 4
+        },
+        {
+          "number": 6,
+          "question": "Do you prefer studying in the mornings or in the afternoons?",
+          "page": 4
+        },
+        {
+          "number": 7,
+          "question": "Do you anticipate missing the student life once you finish your studies? Why or why not?",
+          "page": 4
+        },
+        {
+          "number": 8,
+          "question": "Are you currently enjoying your academic pursuits? Why or why not?",
+          "page": 4
+        },
+        {
+          "number": 9,
+          "question": "What is your occupation?",
+          "page": 4
+        },
+        {
+          "number": 10,
+          "question": "Why did you decide to pursue this line of work?",
+          "page": 4
+        },
+        {
+          "number": 11,
+          "question": "Do you enjoy your job? Why or why not?",
+          "page": 4
+        },
+        {
+          "number": 12,
+          "question": "What aspect of your job do you find most intriguing? Why?",
+          "page": 4
+        },
+        {
+          "number": 13,
+          "question": "Will you need to undertake further studies for your job?",
+          "page": 4
+        },
+        {
+          "number": 14,
+          "question": "Where is your workplace located?",
+          "page": 4
+        },
+        {
+          "number": 15,
+          "question": "Is it a favorable working environment?",
+          "page": 4
+        },
+        {
+          "number": 16,
+          "question": "Are there any changes you would like to see in your workplace?",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 2,
+      "title": "Home & Accommodation",
+      "page": 4,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you live in a house or an apartment?",
+          "page": 4
+        },
+        {
+          "number": 2,
+          "question": "Do you prefer living in a house or an apartment?",
+          "page": 4
+        },
+        {
+          "number": 3,
+          "question": "Do you live with anyone else? Why/Why not?",
+          "page": 4
+        },
+        {
+          "number": 4,
+          "question": "Do you like the place you currently live in? Why/Why not?",
+          "page": 4
+        },
+        {
+          "number": 5,
+          "question": "What is your favorite room in your house/apartment?",
+          "page": 4
+        },
+        {
+          "number": 6,
+          "question": "Would you like to change anything in your house/apartment?",
+          "page": 4
+        },
+        {
+          "number": 7,
+          "question": "Would you like to move to a different house/apartment in the future?",
+          "page": 4
+        },
+        {
+          "number": 8,
+          "question": "What do you think makes a place comfortable to live in?",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 3,
+      "title": "Hometown",
+      "page": 4,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Where is your hometown?",
+          "page": 4
+        },
+        {
+          "number": 2,
+          "question": "What kind of place is it?",
+          "page": 4
+        },
+        {
+          "number": 3,
+          "question": "How long have you lived there?",
+          "page": 4
+        },
+        {
+          "number": 4,
+          "question": "What is one of the best things about living there?",
+          "page": 4
+        },
+        {
+          "number": 5,
+          "question": "Is there anything you dislike about it?",
+          "page": 4
+        },
+        {
+          "number": 6,
+          "question": "Do you know many people who live nearby?",
+          "page": 4
+        },
+        {
+          "number": 7,
+          "question": "Do you have any relatives who still live in your hometown? Why/Why not?",
+          "page": 4
+        },
+        {
+          "number": 8,
+          "question": "Do you often go back to visit your hometown? Why/Why not?",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 4,
+      "title": "The city you live in",
+      "page": 5,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What city do you live in?",
+          "page": 5
+        },
+        {
+          "number": 2,
+          "question": "Do you like this city? Why?",
+          "page": 5
+        },
+        {
+          "number": 3,
+          "question": "How long have you lived in this city?",
+          "page": 5
+        },
+        {
+          "number": 4,
+          "question": "Are there big changes in this city?",
+          "page": 5
+        },
+        {
+          "number": 5,
+          "question": "Is this city your permanent residence?",
+          "page": 5
+        },
+        {
+          "number": 6,
+          "question": "Are there people of different ages living in this city?",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 5,
+      "title": "The area you live in",
+      "page": 5,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you live in a noisy or a quiet area?",
+          "page": 5
+        },
+        {
+          "number": 2,
+          "question": "Are the people in your neighborhood nice and friendly?",
+          "page": 5
+        },
+        {
+          "number": 3,
+          "question": "Do you like the area that you live in?",
+          "page": 5
+        },
+        {
+          "number": 4,
+          "question": "Where do you like to go in that area?",
+          "page": 5
+        },
+        {
+          "number": 5,
+          "question": "Do you know any famous people in your area?",
+          "page": 5
+        },
+        {
+          "number": 6,
+          "question": "What are some changes in the area recently?",
+          "page": 5
+        },
+        {
+          "number": 7,
+          "question": "Do you know any of your neighbors?",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 6,
+      "title": "Social media",
+      "page": 5,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever posted anything on social media?",
+          "page": 5
+        },
+        {
+          "number": 2,
+          "question": "When did you start using social media?",
+          "page": 5
+        },
+        {
+          "number": 3,
+          "question": "Do you think you spend too much time on social media?",
+          "page": 5
+        },
+        {
+          "number": 4,
+          "question": "Do your friends use social media?",
+          "page": 5
+        },
+        {
+          "number": 5,
+          "question": "What do people often do on social media?",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 7,
+      "title": "Shopping",
+      "page": 5,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like shopping?",
+          "page": 5
+        },
+        {
+          "number": 2,
+          "question": "How often do you go shopping?",
+          "page": 5
+        },
+        {
+          "number": 3,
+          "question": "Do you prefer online shopping or in-store shopping?",
+          "page": 5
+        },
+        {
+          "number": 4,
+          "question": "Have you ever returned anything you bought online?",
+          "page": 5
+        },
+        {
+          "number": 5,
+          "question": "What do you usually buy when you go shopping?",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 8,
+      "title": "Parks",
+      "page": 5,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Did you like going to parks as a child?",
+          "page": 5
+        },
+        {
+          "number": 2,
+          "question": "Do you still like going to parks now?",
+          "page": 5
+        },
+        {
+          "number": 3,
+          "question": "Would you like to see more parks in your city?",
+          "page": 5
+        },
+        {
+          "number": 4,
+          "question": "Are there any parks you want to go to in the future?",
+          "page": 5
+        },
+        {
+          "number": 5,
+          "question": "What do people usually do in parks?",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 9,
+      "title": "Science",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like science?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "When did you start to learn about science?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "Which science subject is interesting to you?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "What kinds of interesting things have you done with science?",
+          "page": 6
+        },
+        {
+          "number": 5,
+          "question": "Do you like watching science TV programs?",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 10,
+      "title": "Cars",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Did you enjoy travelling by car when you were a kid?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "What types of cars do you like?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "Do you prefer to be a driver or a passenger?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "What do you usually do when there is a traffic jam?",
+          "page": 6
+        },
+        {
+          "number": 5,
+          "question": "Do you think car colours are important?",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 11,
+      "title": "Watch",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you wear a watch?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "Have you ever got a watch as a gift?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "Why do some people wear expensive watches?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "Do you think it is important to wear a watch? Why?",
+          "page": 6
+        },
+        {
+          "number": 5,
+          "question": "Do you prefer wearing a watch or checking the time on your phone?",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 12,
+      "title": "Music",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you prefer sad music or happy music?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "Does happy music make you feel more excited?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "What kinds of music do you like to listen to?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "When do you usually listen to music?",
+          "page": 6
+        },
+        {
+          "number": 5,
+          "question": "How much time do you spend listening to music every day?",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 13,
+      "title": "Dream and ambition",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What was your childhood dream?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "Are you the kind of person who sticks to dreams?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "What is your dream job?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "Do you think you are an ambitious person?",
+          "page": 6
+        },
+        {
+          "number": 5,
+          "question": "Do you think it is important for people to have dreams?",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 14,
+      "title": "Websites",
+      "page": 6,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of websites do you often visit?",
+          "page": 6
+        },
+        {
+          "number": 2,
+          "question": "What is your favourite website?",
+          "page": 6
+        },
+        {
+          "number": 3,
+          "question": "Are there any changes to the websites you often visit?",
+          "page": 6
+        },
+        {
+          "number": 4,
+          "question": "What kinds of websites are popular in your country?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "Do you think websites are useful in daily life?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 15,
+      "title": "Tidiness",
+      "page": 7,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like to keep things tidy?",
+          "page": 7
+        },
+        {
+          "number": 2,
+          "question": "Did you use to keep your room tidy as a child?",
+          "page": 7
+        },
+        {
+          "number": 3,
+          "question": "Are you a tidy person?",
+          "page": 7
+        },
+        {
+          "number": 4,
+          "question": "How do you keep things tidy?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "Do you think it is important to keep your room tidy?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 16,
+      "title": "Mirrors",
+      "page": 7,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like looking at yourself in the mirror? How often?",
+          "page": 7
+        },
+        {
+          "number": 2,
+          "question": "Have you ever bought a mirror?",
+          "page": 7
+        },
+        {
+          "number": 3,
+          "question": "Do you usually carry a small mirror with you?",
+          "page": 7
+        },
+        {
+          "number": 4,
+          "question": "Would you use mirrors to decorate your room?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "Do you think mirrors are good decorations in a home?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 17,
+      "title": "Teachers",
+      "page": 7,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you have a favourite teacher?",
+          "page": 7
+        },
+        {
+          "number": 2,
+          "question": "Do you want to be a teacher in the future?",
+          "page": 7
+        },
+        {
+          "number": 3,
+          "question": "Do you have a teacher from your past that you still remember?",
+          "page": 7
+        },
+        {
+          "number": 4,
+          "question": "Are you still in touch with your primary school teachers?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "In what way has your favourite teacher helped you?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 18,
+      "title": "Jokes & Comedies",
+      "page": 7,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are you good at telling jokes?",
+          "page": 7
+        },
+        {
+          "number": 2,
+          "question": "Do your friends like to tell jokes?",
+          "page": 7
+        },
+        {
+          "number": 3,
+          "question": "Do you like watching comedies?",
+          "page": 7
+        },
+        {
+          "number": 4,
+          "question": "Have you ever watched a live show?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "What kind of comedy programmes do you enjoy the most?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 19,
+      "title": "Headphones",
+      "page": 7,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you use headphones?",
+          "page": 7
+        },
+        {
+          "number": 2,
+          "question": "What type of headphones do you use?",
+          "page": 7
+        },
+        {
+          "number": 3,
+          "question": "When do you usually use headphones?",
+          "page": 7
+        },
+        {
+          "number": 4,
+          "question": "In what situations would you not use headphones?",
+          "page": 7
+        },
+        {
+          "number": 5,
+          "question": "Do you think headphones are important in daily life?",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 20,
+      "title": "Singing",
+      "page": 8,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like singing? Why?",
+          "page": 8
+        },
+        {
+          "number": 2,
+          "question": "Have you ever learnt how to sing?",
+          "page": 8
+        },
+        {
+          "number": 3,
+          "question": "Who would you like to sing for?",
+          "page": 8
+        },
+        {
+          "number": 4,
+          "question": "Do you think singing can bring happiness to people?",
+          "page": 8
+        },
+        {
+          "number": 5,
+          "question": "What kind of songs do you like singing?",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 21,
+      "title": "Outer space and stars",
+      "page": 8,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever learnt about outer space and stars?",
+          "page": 8
+        },
+        {
+          "number": 2,
+          "question": "Do you like science fiction movies? Why?",
+          "page": 8
+        },
+        {
+          "number": 3,
+          "question": "Do you want to know more about outer space?",
+          "page": 8
+        },
+        {
+          "number": 4,
+          "question": "Do you want to go into outer space in the future?",
+          "page": 8
+        },
+        {
+          "number": 5,
+          "question": "Did you enjoy learning science at school?",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 22,
+      "title": "Clothing",
+      "page": 8,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kind of clothes do you like to wear?",
+          "page": 8
+        },
+        {
+          "number": 2,
+          "question": "Do you prefer to wear comfortable and casual clothes or smart clothes?",
+          "page": 8
+        },
+        {
+          "number": 3,
+          "question": "Do you like wearing T-shirts?",
+          "page": 8
+        },
+        {
+          "number": 4,
+          "question": "Do you spend a lot of time choosing clothes?",
+          "page": 8
+        },
+        {
+          "number": 5,
+          "question": "Do you think clothes are important for making a good impression?",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 23,
+      "title": "History",
+      "page": 8,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever been to historical museums?",
+          "page": 8
+        },
+        {
+          "number": 2,
+          "question": "Do you like history?",
+          "page": 8
+        },
+        {
+          "number": 3,
+          "question": "When was the last time you read about history?",
+          "page": 8
+        },
+        {
+          "number": 4,
+          "question": "Did you like history when you were young?",
+          "page": 8
+        },
+        {
+          "number": 5,
+          "question": "Do you think it is important to learn history?",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 24,
+      "title": "Films/cinemas",
+      "page": 8,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of films do you like?",
+          "page": 8
+        },
+        {
+          "number": 2,
+          "question": "Did you often watch films when you were a child?",
+          "page": 8
+        },
+        {
+          "number": 3,
+          "question": "Did you ever go to the cinema alone as a child?",
+          "page": 8
+        },
+        {
+          "number": 4,
+          "question": "Do you often go to the cinema with your friends?",
+          "page": 8
+        },
+        {
+          "number": 5,
+          "question": "Do you think going to the cinema is a good way to spend time with friends?",
+          "page": 8
+        },
+        {
+          "number": 6,
+          "question": "How often do you watch films?",
+          "page": 8
+        },
+        {
+          "number": 7,
+          "question": "Do you prefer watching films at home or in the cinema?",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 25,
+      "title": "Old buildings",
+      "page": 9,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever seen old buildings in your city?",
+          "page": 9
+        },
+        {
+          "number": 2,
+          "question": "Do you think we should preserve old buildings in cities?",
+          "page": 9
+        },
+        {
+          "number": 3,
+          "question": "Do you prefer living in an old building or a modern house?",
+          "page": 9
+        },
+        {
+          "number": 4,
+          "question": "Are there any old buildings you want to see in the future? Why?",
+          "page": 9
+        },
+        {
+          "number": 5,
+          "question": "Do you think old buildings are important to a city?",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 26,
+      "title": "Evening time",
+      "page": 9,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you prefer the morning or the evening?",
+          "page": 9
+        },
+        {
+          "number": 2,
+          "question": "What do you usually do in the evening?",
+          "page": 9
+        },
+        {
+          "number": 3,
+          "question": "What did you do in the evening when you were little? Why?",
+          "page": 9
+        },
+        {
+          "number": 4,
+          "question": "Are there any differences between what you do in the evening now and what you did in the past?",
+          "page": 9
+        },
+        {
+          "number": 5,
+          "question": "Do you spend your evenings doing the same things on both weekends and weekdays? Why?",
+          "page": 9
+        },
+        {
+          "number": 6,
+          "question": "What do you dislike doing in the evening?",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 27,
+      "title": "Morning routines",
+      "page": 9,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What do you do right after getting up in the morning?",
+          "page": 9
+        },
+        {
+          "number": 2,
+          "question": "Is breakfast important?",
+          "page": 9
+        },
+        {
+          "number": 3,
+          "question": "What is your morning routine?",
+          "page": 9
+        },
+        {
+          "number": 4,
+          "question": "Do you like getting up early in the morning?",
+          "page": 9
+        },
+        {
+          "number": 5,
+          "question": "Do you think mornings are important for a productive day?",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 28,
+      "title": "Sports programs",
+      "page": 9,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like watching sports programs on TV?",
+          "page": 9
+        },
+        {
+          "number": 2,
+          "question": "Do you like watching live sports games?",
+          "page": 9
+        },
+        {
+          "number": 3,
+          "question": "Who do you like watching sports games with?",
+          "page": 9
+        },
+        {
+          "number": 4,
+          "question": "What kinds of games would you like to watch in the future?",
+          "page": 9
+        },
+        {
+          "number": 5,
+          "question": "Do you prefer watching sports games alone or with a group of friends?",
+          "page": 9
+        },
+        {
+          "number": 6,
+          "question": "Have you ever watched a sports game in a stadium?",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 29,
+      "title": "Gifts",
+      "page": 9,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever sent handmade gifts to others?",
+          "page": 9
+        },
+        {
+          "number": 2,
+          "question": "Have you ever received a great gift?",
+          "page": 9
+        },
+        {
+          "number": 3,
+          "question": "What do you consider when choosing a gift?",
+          "page": 9
+        },
+        {
+          "number": 4,
+          "question": "Do you think you are good at choosing gifts?",
+          "page": 9
+        },
+        {
+          "number": 5,
+          "question": "What gift have you received recently?",
+          "page": 9
+        },
+        {
+          "number": 6,
+          "question": "Have you ever received a gift that you disliked? Why?",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 30,
+      "title": "Memory",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are you good at memorising things?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Have you ever forgotten something important?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "What do you need to remember in your daily life?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "How do you remember important things?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Will having a good memory help you in your future work?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 31,
+      "title": "Building",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are there tall buildings near your home?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Do you take photos of buildings?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "Is there a building that you would like to visit?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "Do you want to live in a tall building?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Are there any famous buildings in the city where you live?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 32,
+      "title": "Reading",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like reading?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Do you prefer to read on paper or on a screen?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "When do you need to read carefully, and when can you read quickly?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "What kind of things do you usually like to read?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Has your reading habit changed over time? Why or why not?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 33,
+      "title": "Walking",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you walk a lot?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Did you often go outside to have a walk when you were a child?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "Why do people like to walk in parks?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "Where would you like to take a long walk if you had the chance?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Where did you go for a walk recently?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 34,
+      "title": "Sports team",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Have you ever been part of a sports team? What kind of team was it?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Did you enjoy being part of a sports team? Why or why not?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "What do you think people can learn from playing in a sports team?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "Do you prefer team sports or individual sports? Why?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Would you like to join a sports team in the future?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 35,
+      "title": "Pets and Animals",
+      "page": 10,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What's your favourite animal? Why?",
+          "page": 10
+        },
+        {
+          "number": 2,
+          "question": "Where do you prefer to keep your pet, indoors or outdoors?",
+          "page": 10
+        },
+        {
+          "number": 3,
+          "question": "Have you ever had a pet before?",
+          "page": 10
+        },
+        {
+          "number": 4,
+          "question": "What is the most popular animal in China?",
+          "page": 10
+        },
+        {
+          "number": 5,
+          "question": "Do you think it is important for people to take care of animals? Why or why not?",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 36,
+      "title": "Views",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like taking pictures of different views?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "Do you prefer views in urban areas or rural areas?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "Do you prefer views in your own country or in other countries?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "What kind of views do you like the most? Why?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Is there a place with a beautiful view that you want to visit in the future?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 37,
+      "title": "Scenery",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you look out of the window at the scenery when travelling by bus or car?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "Do you prefer the mountains or the sea?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "Do you like to take scenery pictures?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "What are the most beautiful sights you have seen while travelling?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Do you usually take photos when you travel? Why or why not?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 38,
+      "title": "Typing",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you prefer typing or handwriting?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "Do you type on a desktop or laptop keyboard every day?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "When did you learn how to type on a keyboard?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "How do you improve your typing skills?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Do you think typing is an important skill for work or study? Why or why not?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 39,
+      "title": "Life stages",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What did you often do with your friends in your childhood?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "What do you think is the most important thing at the moment?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "Do you have any plans for the next five years?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "How do people remember each stage of their lives?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Which stage of your life do you like the most? Why?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 40,
+      "title": "Childhood activities",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What were your favourite activities when you were a child?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "Did you prefer to do activities alone or with a group of people when you were a child?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "Where did you usually do these activities?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "Do you still enjoy similar activities now? Why or why not?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Do you think childhood activities can influence people later in life? Why?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 41,
+      "title": "Taking photos",
+      "page": 11,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like taking photos?",
+          "page": 11
+        },
+        {
+          "number": 2,
+          "question": "Do you like taking selfies?",
+          "page": 11
+        },
+        {
+          "number": 3,
+          "question": "What is your favourite family photo?",
+          "page": 11
+        },
+        {
+          "number": 4,
+          "question": "Do you want to improve your photography skills?",
+          "page": 11
+        },
+        {
+          "number": 5,
+          "question": "Do you like to print out your photos or just keep them on your phone or camera?",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 42,
+      "title": "Food",
+      "page": 12,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What is your favourite food?",
+          "page": 12
+        },
+        {
+          "number": 2,
+          "question": "What kind of food did you like when you were young?",
+          "page": 12
+        },
+        {
+          "number": 3,
+          "question": "Do you eat different foods at different times of the year? Why?",
+          "page": 12
+        },
+        {
+          "number": 4,
+          "question": "Do you prefer eating at home or eating out? Why?",
+          "page": 12
+        },
+        {
+          "number": 5,
+          "question": "Is there any food you dislike? Why?",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 43,
+      "title": "Dreams",
+      "page": 12,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Can you remember the dreams you have?",
+          "page": 12
+        },
+        {
+          "number": 2,
+          "question": "Do you share your dreams with others?",
+          "page": 12
+        },
+        {
+          "number": 3,
+          "question": "Do you think dreams have special meanings?",
+          "page": 12
+        },
+        {
+          "number": 4,
+          "question": "Do you want to make your dreams come true?",
+          "page": 12
+        },
+        {
+          "number": 5,
+          "question": "What kind of dreams do you usually have?",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 44,
+      "title": "Keys",
+      "page": 12,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you always bring a lot of keys with you?",
+          "page": 12
+        },
+        {
+          "number": 2,
+          "question": "Have you ever lost your keys?",
+          "page": 12
+        },
+        {
+          "number": 3,
+          "question": "Do you often forget your keys and lock yourself out?",
+          "page": 12
+        },
+        {
+          "number": 4,
+          "question": "Do you think it's a good idea to leave your keys with a neighbour?",
+          "page": 12
+        },
+        {
+          "number": 5,
+          "question": "How do you usually keep your keys safe?",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 45,
+      "title": "Day off",
+      "page": 12,
+      "questions": [
+        {
+          "number": 1,
+          "question": "When was the last time you had a few days off?",
+          "page": 12
+        },
+        {
+          "number": 2,
+          "question": "What do you usually do when you have days off?",
+          "page": 12
+        },
+        {
+          "number": 3,
+          "question": "Do you usually spend your days off with your parents or with your friends?",
+          "page": 12
+        },
+        {
+          "number": 4,
+          "question": "What would you like to do if you had a day off tomorrow?",
+          "page": 12
+        },
+        {
+          "number": 5,
+          "question": "Do you think days off are important for work or study? Why or why not?",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "number": 46,
+      "title": "Mirror",
+      "page": 12,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you like looking at yourself in the mirror? How often?",
+          "page": 12
+        },
+        {
+          "number": 2,
+          "question": "Have you ever bought a mirror?",
+          "page": 12
+        },
+        {
+          "number": 3,
+          "question": "Do you usually carry a small mirror with you?",
+          "page": 12
+        },
+        {
+          "number": 4,
+          "question": "Do you look in the mirror when you go shopping for clothes?",
+          "page": 12
+        },
+        {
+          "number": 5,
+          "question": "Do you think mirrors are good decorations in a home?",
+          "page": 12
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "part": 2,
+      "number": 1,
+      "title": "想从事医疗行业的人",
+      "page": 13,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think being a doctor is easy or difficult?",
+          "page": 13
+        },
+        {
+          "number": 2,
+          "question": "Do you think learning biology is interesting for children?",
+          "page": 13
+        },
+        {
+          "number": 3,
+          "question": "What qualities should a good doctor or nurse have?",
+          "page": 13
+        },
+        {
+          "number": 4,
+          "question": "Why do some people want to work in the medical field?",
+          "page": 13
+        },
+        {
+          "number": 5,
+          "question": "Do you think medical workers are respected in society?",
+          "page": 13
+        }
+      ],
+      "cue_text": "Describe a person you know who would like to choose a career in the medical field, such as a doctor or a nurse You should say:  |  When you knew him/her  |  When he/she started to think about that  |  What he/she would like to do  |  And explain why he/she would like to choose this career"
+    },
+    {
+      "part": 2,
+      "number": 2,
+      "title": "喜欢或不喜欢的高建筑",
+      "page": 13,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are there many tall buildings in your country?",
+          "page": 13
+        },
+        {
+          "number": 2,
+          "question": "What are the differences between those tall buildings in your country?",
+          "page": 13
+        },
+        {
+          "number": 3,
+          "question": "Why do many cities build more tall buildings nowadays?",
+          "page": 13
+        },
+        {
+          "number": 4,
+          "question": "What are the advantages and disadvantages of living in a tall building?",
+          "page": 13
+        },
+        {
+          "number": 5,
+          "question": "Do you think cities will have more tall buildings in the future?",
+          "page": 13
+        }
+      ],
+      "cue_text": "Describe a tall building you like or dislike You should say:  |  What it is used for  |  Where it is  |  What it looks like  |  And explain why you like or dislike it"
+    },
+    {
+      "part": 2,
+      "number": 3,
+      "title": "有趣视频",
+      "page": 13,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kind of videos do people in your country like to watch?",
+          "page": 13
+        },
+        {
+          "number": 2,
+          "question": "Which is more helpful, watching videos or reading books?",
+          "page": 13
+        },
+        {
+          "number": 3,
+          "question": "What skills can people learn from watching videos?",
+          "page": 14
+        },
+        {
+          "number": 4,
+          "question": "Are there any differences between the videos that young people and old people like to watch?",
+          "page": 14
+        },
+        {
+          "number": 5,
+          "question": "Do you think short videos have changed people’s attention span?",
+          "page": 14
+        }
+      ],
+      "cue_text": "Describe an interesting video You should say:  |  When and where you watched it  |  What it is about  |  Why you watched it  |  And explain how you feel about it"
+    },
+    {
+      "part": 2,
+      "number": 4,
+      "title": "在团队中工作",
+      "page": 14,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do some people prefer to work by themselves?",
+          "page": 14
+        },
+        {
+          "number": 2,
+          "question": "What should a leader do to make team members want to follow him or her?",
+          "page": 14
+        },
+        {
+          "number": 3,
+          "question": "Should students learn to do group work?",
+          "page": 14
+        },
+        {
+          "number": 4,
+          "question": "What group tasks are there in schools?",
+          "page": 14
+        },
+        {
+          "number": 5,
+          "question": "What are the advantages of working in a team?",
+          "page": 14
+        }
+      ],
+      "cue_text": "Describe a time when you worked in a group You should say:  |  What you did  |  Who you worked with  |  What problems you faced  |  And explain why you worked in the group"
+    },
+    {
+      "part": 2,
+      "number": 5,
+      "title": "在成功公司工作的人",
+      "page": 14,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think governments should provide financial support to companies?",
+          "page": 14
+        },
+        {
+          "number": 2,
+          "question": "Do you think companies should donate money to help society?",
+          "page": 14
+        },
+        {
+          "number": 3,
+          "question": "Do you think customer satisfaction is important for a company?",
+          "page": 14
+        },
+        {
+          "number": 4,
+          "question": "What makes a company successful?",
+          "page": 14
+        },
+        {
+          "number": 5,
+          "question": "Why do some people prefer to work for large companies?",
+          "page": 14
+        }
+      ],
+      "cue_text": "Describe a person who works in a successful company You should say:  |  Who he/she is  |  What he/she does in the company  |  What business the company does  |  And explain why you think it is a successful company"
+    },
+    {
+      "part": 2,
+      "number": 6,
+      "title": "去过的无聊地方",
+      "page": 14,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do most children think education is boring?",
+          "page": 15
+        },
+        {
+          "number": 2,
+          "question": "Why aren’t young people willing to listen to the experiences of older people?",
+          "page": 15
+        },
+        {
+          "number": 3,
+          "question": "What can people do when they feel bored?",
+          "page": 15
+        },
+        {
+          "number": 4,
+          "question": "Why are some teachers’ classes boring? Are there any solutions?",
+          "page": 15
+        },
+        {
+          "number": 5,
+          "question": "Do you think modern technology has made people less patient with boring things?",
+          "page": 15
+        }
+      ],
+      "cue_text": "Describe a boring place You should say:  |  Where it is  |  Who you went there with  |  What you did there  |  And explain why you think it is a boring place"
+    },
+    {
+      "part": 2,
+      "number": 7,
+      "title": "想有空时去旅游的地方",
+      "page": 15,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do some people choose not to travel abroad?",
+          "page": 15
+        },
+        {
+          "number": 2,
+          "question": "Do you think a gap year is important?",
+          "page": 15
+        },
+        {
+          "number": 3,
+          "question": "Why do many people enjoy traveling during holidays?",
+          "page": 15
+        },
+        {
+          "number": 4,
+          "question": "What are the benefits of traveling?",
+          "page": 15
+        },
+        {
+          "number": 5,
+          "question": "Do you think people today travel more than in the past?",
+          "page": 15
+        }
+      ],
+      "cue_text": "Describe a place you would like to visit in your free time You should say:  |  Where it is  |  What you will do there  |  How long you will stay there  |  And explain why you would like to visit it"
+    },
+    {
+      "part": 2,
+      "number": 8,
+      "title": "近期改变的计划",
+      "page": 15,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do people often change their plans?",
+          "page": 15
+        },
+        {
+          "number": 2,
+          "question": "Would you tell others if you changed your plan?",
+          "page": 15
+        },
+        {
+          "number": 3,
+          "question": "Why do parents still make plans for their children nowadays?",
+          "page": 15
+        },
+        {
+          "number": 4,
+          "question": "How does technology help people make plans?",
+          "page": 15
+        },
+        {
+          "number": 5,
+          "question": "Do you think it is important to be flexible when making plans?",
+          "page": 15
+        }
+      ],
+      "cue_text": "Describe a plan that you had to change recently You should say:  |  When this happened  |  What made you change the plan  |  What the new plan was  |  And how you felt about the change"
+    },
+    {
+      "part": 2,
+      "number": 9,
+      "title": "喜欢在家/花园种植物的人",
+      "page": 15,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the advantages of growing vegetables or flowers at home?",
+          "page": 16
+        },
+        {
+          "number": 2,
+          "question": "Do many people grow vegetables or flowers at home in your country?",
+          "page": 16
+        },
+        {
+          "number": 3,
+          "question": "Is it easy to grow plants at home?",
+          "page": 16
+        },
+        {
+          "number": 4,
+          "question": "Why do people like growing plants?",
+          "page": 16
+        },
+        {
+          "number": 5,
+          "question": "Why do some people prefer growing their own fruits and vegetables instead of buying them from the market?",
+          "page": 16
+        }
+      ],
+      "cue_text": "Describe a person who loves growing plants, such as vegetables or flowers, at home or in the garden You should say:  |  Who this person is  |  What plants he/she grows  |  How he/she grows the plants  |  And explain why he/she loves growing plants"
+    },
+    {
+      "part": 2,
+      "number": 10,
+      "title": "想颁布的新法律",
+      "page": 16,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What rules should students follow at school?",
+          "page": 16
+        },
+        {
+          "number": 2,
+          "question": "Do people in your country usually obey the law?",
+          "page": 16
+        },
+        {
+          "number": 3,
+          "question": "What kinds of behavior are considered good behavior?",
+          "page": 16
+        },
+        {
+          "number": 4,
+          "question": "Do you think children can learn about the law outside school?",
+          "page": 16
+        },
+        {
+          "number": 5,
+          "question": "What are the benefits of obeying rules?",
+          "page": 16
+        },
+        {
+          "number": 6,
+          "question": "How can parents teach children to obey rules?",
+          "page": 16
+        }
+      ],
+      "cue_text": "Describe a new law you would like to introduce in your country You should say:  |  What the law is  |  What changes this law would bring  |  Whether this law would be popular  |  How you came up with the idea  |  And explain how you feel about this law"
+    },
+    {
+      "part": 2,
+      "number": 11,
+      "title": "早起经历",
+      "page": 16,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you know anyone who likes getting up early?",
+          "page": 16
+        },
+        {
+          "number": 2,
+          "question": "Why do people get up early?",
+          "page": 16
+        },
+        {
+          "number": 3,
+          "question": "What kinds of occasions require people to arrive early?",
+          "page": 16
+        },
+        {
+          "number": 4,
+          "question": "Why do some people like staying up late?",
+          "page": 16
+        },
+        {
+          "number": 5,
+          "question": "Is it good to arrive early in every situation?",
+          "page": 16
+        }
+      ],
+      "cue_text": "Describe a time when you got up early You should say:  |  When it was  |  What you did  |  Why you got up early  |  And explain how you felt about it"
+    },
+    {
+      "part": 2,
+      "number": 12,
+      "title": "收到特殊蛋糕",
+      "page": 16,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the differences between special foods in China and those in other countries?",
+          "page": 17
+        },
+        {
+          "number": 2,
+          "question": "Is there any food in your country that people eat on special occasions?",
+          "page": 17
+        },
+        {
+          "number": 3,
+          "question": "Why are some people willing to spend a lot of money on meals on special days?",
+          "page": 17
+        },
+        {
+          "number": 4,
+          "question": "Do you think it is good to communicate with family members during meals?",
+          "page": 17
+        },
+        {
+          "number": 5,
+          "question": "Do people cook at home as often as they did in the past?",
+          "page": 17
+        },
+        {
+          "number": 6,
+          "question": "What do you think of people using mobile phones during meals?",
+          "page": 17
+        }
+      ],
+      "cue_text": "Describe a special cake you received from others You should say:  |  When it happened  |  Where it happened  |  Who gave you the cake  |  And explain why it was special"
+    },
+    {
+      "part": 2,
+      "number": 13,
+      "title": "发小",
+      "page": 17,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you still keep in touch with your childhood friends? Why or why not?",
+          "page": 17
+        },
+        {
+          "number": 2,
+          "question": "How important is childhood friendship to children?",
+          "page": 17
+        },
+        {
+          "number": 3,
+          "question": "What do you think of communicating through social media?",
+          "page": 17
+        },
+        {
+          "number": 4,
+          "question": "Do you think online communication will replace face-to-face communication?",
+          "page": 17
+        },
+        {
+          "number": 5,
+          "question": "What is the difference between having older friends and younger friends?",
+          "page": 17
+        },
+        {
+          "number": 6,
+          "question": "Has technology changed people’s friendships? How?",
+          "page": 17
+        }
+      ],
+      "cue_text": "Describe a friend from your childhood You should say:  |  Who he/she is  |  Where and how you met each other  |  What you often did together  |  And explain what made you like him/her"
+    },
+    {
+      "part": 2,
+      "number": 14,
+      "title": "去过的最喜欢的城市",
+      "page": 17,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Which is more suitable for young people, urban life or rural life? Which is more suitable for old people?",
+          "page": 17
+        },
+        {
+          "number": 2,
+          "question": "How do people choose a city to travel to?",
+          "page": 17
+        },
+        {
+          "number": 3,
+          "question": "Do you think a tourist city is also a good place to live? Why or why not?",
+          "page": 17
+        },
+        {
+          "number": 4,
+          "question": "Do most people prefer traveling to modern cities or historical cities?",
+          "page": 17
+        },
+        {
+          "number": 5,
+          "question": "What are the advantages of living in a big city?",
+          "page": 17
+        }
+      ],
+      "cue_text": "Describe your favorite city that you have visited You should say:  |  Where it is  |  How you knew it  |  When you visited it  |  And explain why it is your favorite city"
+    },
+    {
+      "part": 2,
+      "number": 15,
+      "title": "拥有成功商业的人",
+      "page": 18,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do some people start their own business?",
+          "page": 18
+        },
+        {
+          "number": 2,
+          "question": "Should governments provide financial support to start-ups?",
+          "page": 18
+        },
+        {
+          "number": 3,
+          "question": "Do most people prefer shopping at big stores or small stores?",
+          "page": 18
+        },
+        {
+          "number": 4,
+          "question": "What makes a business successful?",
+          "page": 18
+        },
+        {
+          "number": 5,
+          "question": "What makes a business fail?",
+          "page": 18
+        }
+      ],
+      "cue_text": "Describe a person you know who has a successful business You should say:  |  Who this person is  |  How you got to know him/her  |  Why and how he/she started the business  |  What business he/she does  |  And explain why you think the business is successful"
+    },
+    {
+      "part": 2,
+      "number": 16,
+      "title": "特别场合的食物",
+      "page": 18,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why are there special foods for special occasions or events?",
+          "page": 18
+        },
+        {
+          "number": 2,
+          "question": "What are the differences between everyday food and festival food?",
+          "page": 18
+        },
+        {
+          "number": 3,
+          "question": "Are there any differences between the food people eat today and the food people ate in the past?",
+          "page": 18
+        },
+        {
+          "number": 4,
+          "question": "Do you think traditional food is important to a country’s culture?",
+          "page": 18
+        },
+        {
+          "number": 5,
+          "question": "Why do some traditional foods become less popular nowadays?",
+          "page": 18
+        }
+      ],
+      "cue_text": "Describe a food that people eat on special occasions or events You should say:  |  What it is  |  What the special occasion or event is  |  How it is cooked or made  |  And explain why people eat it on that occasion or event"
+    },
+    {
+      "part": 2,
+      "number": 17,
+      "title": "重要决定",
+      "page": 18,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think children sometimes need to make important decisions?",
+          "page": 18
+        },
+        {
+          "number": 2,
+          "question": "What important decisions do teenagers need to make after graduation?",
+          "page": 18
+        },
+        {
+          "number": 3,
+          "question": "Who can children turn to for help when making decisions?",
+          "page": 18
+        },
+        {
+          "number": 4,
+          "question": "Do you think advertisements can influence people’s shopping decisions?",
+          "page": 18
+        },
+        {
+          "number": 5,
+          "question": "Do you think the influence of advertising is positive or negative?",
+          "page": 18
+        },
+        {
+          "number": 6,
+          "question": "How do people usually make important decisions?",
+          "page": 18
+        }
+      ],
+      "cue_text": "Describe an important decision that you made You should say:  |  What the decision was  |  How you made the decision  |  What the results of the decision were  |  And explain why it was important"
+    },
+    {
+      "part": 2,
+      "number": 18,
+      "title": "喜欢拜访但不想住的家",
+      "page": 19,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do Chinese people like visiting other people’s homes?",
+          "page": 19
+        },
+        {
+          "number": 2,
+          "question": "What do Chinese people usually do when visiting others?",
+          "page": 19
+        },
+        {
+          "number": 3,
+          "question": "What kind of homes do people in your country prefer to live in?",
+          "page": 19
+        },
+        {
+          "number": 4,
+          "question": "What are the differences between homes in cities and those in the countryside?",
+          "page": 19
+        },
+        {
+          "number": 5,
+          "question": "Do you think people’s housing preferences have changed in recent years?",
+          "page": 19
+        }
+      ],
+      "cue_text": "Describe a home that you like to visit but do not want to live in You should say:  |  Where it is  |  What it is like  |  Why you like to visit it  |  And explain why you would not like to live there"
+    },
+    {
+      "part": 2,
+      "number": 19,
+      "title": "名人出演的广告",
+      "page": 19,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the advantages and disadvantages of advertisements?",
+          "page": 19
+        },
+        {
+          "number": 2,
+          "question": "Why are many advertisements endorsed by celebrities? How useful are they?",
+          "page": 19
+        },
+        {
+          "number": 3,
+          "question": "What is the most important factor in an advertisement?",
+          "page": 19
+        },
+        {
+          "number": 4,
+          "question": "Why are some advertisements boring?",
+          "page": 19
+        },
+        {
+          "number": 5,
+          "question": "Is advertising important for a company? Why?",
+          "page": 19
+        },
+        {
+          "number": 6,
+          "question": "Which is more effective, online advertising or offline advertising?",
+          "page": 19
+        }
+      ],
+      "cue_text": "Describe an advertisement with a famous person in it You should say:  |  Who the person is  |  Where you can see it  |  What the advertisement is about  |  And explain how you feel about the advertisement"
+    },
+    {
+      "part": 2,
+      "number": 20,
+      "title": "遇到的科技问题",
+      "page": 19,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the advantages and disadvantages of AI?",
+          "page": 19
+        },
+        {
+          "number": 2,
+          "question": "Do you think people today should learn about AI technology?",
+          "page": 19
+        },
+        {
+          "number": 3,
+          "question": "Should children learn to use AI?",
+          "page": 19
+        },
+        {
+          "number": 4,
+          "question": "How can AI help in our lives?",
+          "page": 19
+        },
+        {
+          "number": 5,
+          "question": "Do you think students are overly reliant on AI?",
+          "page": 19
+        },
+        {
+          "number": 6,
+          "question": "What can teachers do to stop students relying too much on AI?",
+          "page": 20
+        }
+      ],
+      "cue_text": "Describe a challenging technological problem you faced You should say:  |  What the problem was  |  When and where you faced it  |  How challenging it was  |  And explain how you solved it"
+    },
+    {
+      "part": 2,
+      "number": 21,
+      "title": "坏掉的电子设备",
+      "page": 20,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why are people keen on buying new electronic devices?",
+          "page": 20
+        },
+        {
+          "number": 2,
+          "question": "What impact do electronic devices have on people?",
+          "page": 20
+        },
+        {
+          "number": 3,
+          "question": "Do you think people depend too much on electronic devices nowadays?",
+          "page": 20
+        },
+        {
+          "number": 4,
+          "question": "How can electronic devices improve people’s lives?",
+          "page": 20
+        },
+        {
+          "number": 5,
+          "question": "What problems may electronic devices cause for children?",
+          "page": 20
+        }
+      ],
+      "cue_text": "Describe a time when you had a problem using an electronic device You should say:  |  When it happened  |  Where it happened  |  What the problem was  |  And explain how you solved the problem in the end"
+    },
+    {
+      "part": 2,
+      "number": 22,
+      "title": "最近看过的电视/网络节目",
+      "page": 20,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the differences between the TV programs young people like and those older people like?",
+          "page": 20
+        },
+        {
+          "number": 2,
+          "question": "What makes a TV show or online program popular?",
+          "page": 20
+        },
+        {
+          "number": 3,
+          "question": "What kinds of TV shows or online programs are popular in your country?",
+          "page": 20
+        },
+        {
+          "number": 4,
+          "question": "Do people spend too much time watching online programs nowadays?",
+          "page": 20
+        },
+        {
+          "number": 5,
+          "question": "Do you think online platforms will replace traditional TV in the future?",
+          "page": 20
+        }
+      ],
+      "cue_text": "Describe a TV show or online program you have watched recently You should say:  |  What it is  |  What it is about  |  How often you watch it  |  And explain how you feel about it"
+    },
+    {
+      "part": 2,
+      "number": 23,
+      "title": "推荐旅行过的地方",
+      "page": 20,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Where do people in your country usually go for holidays?",
+          "page": 20
+        },
+        {
+          "number": 2,
+          "question": "Where do young people in your country usually go for holidays?",
+          "page": 20
+        },
+        {
+          "number": 3,
+          "question": "What is the ideal length of a holiday?",
+          "page": 21
+        },
+        {
+          "number": 4,
+          "question": "How do people usually plan holidays?",
+          "page": 21
+        },
+        {
+          "number": 5,
+          "question": "Is it important to plan a holiday in advance?",
+          "page": 21
+        }
+      ],
+      "cue_text": "Describe a place you have travelled to that you would like to recommend to others You should say:  |  What it is  |  Where it is  |  What you saw and did there  |  And explain why you would like to recommend it to others"
+    },
+    {
+      "part": 2,
+      "number": 24,
+      "title": "擅长学习和说语言的人",
+      "page": 21,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are there many people who can speak foreign languages in your country?",
+          "page": 21
+        },
+        {
+          "number": 2,
+          "question": "Does speaking foreign languages help people at work?",
+          "page": 21
+        },
+        {
+          "number": 3,
+          "question": "Do people learn languages other than English?",
+          "page": 21
+        },
+        {
+          "number": 4,
+          "question": "Why is it easier for children to learn new things than adults?",
+          "page": 21
+        },
+        {
+          "number": 5,
+          "question": "How do people usually learn new things?",
+          "page": 21
+        }
+      ],
+      "cue_text": "Describe a person who is good at learning and speaking new languages You should say:  |  How you got to know him/her  |  How he/she learns new languages  |  What languages he/she can speak  |  And explain how you feel about him/her"
+    },
+    {
+      "part": 2,
+      "number": 25,
+      "title": "语言学习",
+      "page": 21,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What difficulties do people face when learning a language?",
+          "page": 21
+        },
+        {
+          "number": 2,
+          "question": "Do you think language learning is important? Why?",
+          "page": 21
+        },
+        {
+          "number": 3,
+          "question": "Which is better, studying a language alone or studying it in a group? Why?",
+          "page": 21
+        },
+        {
+          "number": 4,
+          "question": "What is the best way to learn a language?",
+          "page": 21
+        },
+        {
+          "number": 5,
+          "question": "What are the advantages and disadvantages of learning a language?",
+          "page": 21
+        },
+        {
+          "number": 6,
+          "question": "Some people think technology has made language learning unnecessary. What do you think?",
+          "page": 21
+        }
+      ],
+      "cue_text": "Describe a thing you did to learn another language You should say:  |  What language you learned  |  What you did  |  How it helped you learn the language  |  And explain how you felt about it"
+    },
+    {
+      "part": 2,
+      "number": 26,
+      "title": "别人帮助解决问题",
+      "page": 21,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of problems do people usually ask others for help with?",
+          "page": 22
+        },
+        {
+          "number": 2,
+          "question": "Why do some people hesitate to ask others for help?",
+          "page": 22
+        },
+        {
+          "number": 3,
+          "question": "Do you think friends are more helpful than family members in solving problems?",
+          "page": 22
+        },
+        {
+          "number": 4,
+          "question": "How can teamwork help people solve problems more effectively?",
+          "page": 22
+        },
+        {
+          "number": 5,
+          "question": "Do people today rely more on others than in the past?",
+          "page": 22
+        }
+      ],
+      "cue_text": "Describe a time when a person did something to help you solve a problem You should say:  |  Who the person is  |  What the problem was  |  How he/she helped you  |  And explain how you felt about the experience"
+    },
+    {
+      "part": 2,
+      "number": 27,
+      "title": "包含动物的故事或书",
+      "page": 22,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Should schools teach children about animals?",
+          "page": 22
+        },
+        {
+          "number": 2,
+          "question": "Some people think pets should not be kept in cities. What do you think?",
+          "page": 22
+        },
+        {
+          "number": 3,
+          "question": "Many people regard pets as members of their family. What do you think?",
+          "page": 22
+        },
+        {
+          "number": 4,
+          "question": "Do many people keep pets in your country?",
+          "page": 22
+        },
+        {
+          "number": 5,
+          "question": "What are the advantages of keeping a pet?",
+          "page": 22
+        },
+        {
+          "number": 6,
+          "question": "Why do people often tell children stories with animals in them?",
+          "page": 22
+        }
+      ],
+      "cue_text": "Describe a story or book with animals in it You should say:  |  What animals are in it  |  What the story or book is about  |  Why you read the story or book  |  And explain what you think of it"
+    },
+    {
+      "part": 2,
+      "number": 28,
+      "title": "重要河流/湖泊",
+      "page": 22,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Are rivers and lakes important to a country?",
+          "page": 22
+        },
+        {
+          "number": 2,
+          "question": "What water sports are popular in your country?",
+          "page": 22
+        },
+        {
+          "number": 3,
+          "question": "Are rivers and lakes good for transportation? Why?",
+          "page": 22
+        },
+        {
+          "number": 4,
+          "question": "How do rivers and lakes affect local tourism?",
+          "page": 22
+        },
+        {
+          "number": 5,
+          "question": "Do you think rivers and lakes attract tourists?",
+          "page": 22
+        },
+        {
+          "number": 6,
+          "question": "How can rivers and lakes benefit local people?",
+          "page": 22
+        }
+      ],
+      "cue_text": "Describe an important river or lake in your country You should say:  |  Where it is located  |  How big or long it is  |  What it looks like  |  And explain why it is important"
+    },
+    {
+      "part": 2,
+      "number": 29,
+      "title": "花费甚少的外出日",
+      "page": 22,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do people in your country like spending their leisure time outside?",
+          "page": 23
+        },
+        {
+          "number": 2,
+          "question": "How do people in your country usually spend their leisure time?",
+          "page": 23
+        },
+        {
+          "number": 3,
+          "question": "How does technology affect the way people spend their leisure time?",
+          "page": 23
+        },
+        {
+          "number": 4,
+          "question": "Do you think only older people have time for leisure activities?",
+          "page": 23
+        },
+        {
+          "number": 5,
+          "question": "Why do people enjoy having days off?",
+          "page": 23
+        },
+        {
+          "number": 6,
+          "question": "Going on holidays can be tiring. Why do people still enjoy doing it?",
+          "page": 23
+        }
+      ],
+      "cue_text": "Describe a special day out that cost you little money or did not cost you much You should say:  |  When the day was  |  Where you went  |  How much you spent  |  And explain how you felt about the day"
+    },
+    {
+      "part": 2,
+      "number": 30,
+      "title": "花很久时间回复信息",
+      "page": 23,
+      "questions": [
+        {
+          "number": 1,
+          "question": "When do people spend a long time replying to messages?",
+          "page": 23
+        },
+        {
+          "number": 2,
+          "question": "In what situations do people not reply to messages immediately?",
+          "page": 23
+        },
+        {
+          "number": 3,
+          "question": "What would you do if you did not receive a reply after sending a message?",
+          "page": 23
+        },
+        {
+          "number": 4,
+          "question": "Do you think people nowadays rely too much on messaging apps?",
+          "page": 23
+        },
+        {
+          "number": 5,
+          "question": "What are the differences between communicating online and face to face?",
+          "page": 23
+        }
+      ],
+      "cue_text": "Describe a time when you received a message or email and it took you a long time to reply You should say:  |  Who this person was  |  What the message or email was about  |  Why you spent a long time replying  |  And explain how you felt about the experience"
+    },
+    {
+      "part": 2,
+      "number": 31,
+      "title": "组织快乐活动",
+      "page": 23,
+      "questions": [
+        {
+          "number": 1,
+          "question": "How can parents help children become more organized?",
+          "page": 23
+        },
+        {
+          "number": 2,
+          "question": "On what occasions do people need to be organized?",
+          "page": 23
+        },
+        {
+          "number": 3,
+          "question": "Does everything need to be well prepared?",
+          "page": 23
+        },
+        {
+          "number": 4,
+          "question": "Do people need others’ help when organizing things?",
+          "page": 23
+        },
+        {
+          "number": 5,
+          "question": "How would you feel if you were not well prepared for something?",
+          "page": 23
+        },
+        {
+          "number": 6,
+          "question": "Do you prefer organizing an activity or simply taking part in it?",
+          "page": 23
+        }
+      ],
+      "cue_text": "Describe a time when you organized a happy event successfully You should say:  |  What the event was  |  How you prepared for it  |  Who helped you organize it  |  And explain why you think it was a successful event"
+    },
+    {
+      "part": 2,
+      "number": 32,
+      "title": "喜欢的现场体育赛事",
+      "page": 23,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do some people like watching sports events?",
+          "page": 24
+        },
+        {
+          "number": 2,
+          "question": "Where do people usually watch sports events?",
+          "page": 24
+        },
+        {
+          "number": 3,
+          "question": "What are the advantages of watching sports events online?",
+          "page": 24
+        },
+        {
+          "number": 4,
+          "question": "What sports matches are suitable for children to attend?",
+          "page": 24
+        },
+        {
+          "number": 5,
+          "question": "Why are some people willing to spend a lot of money traveling abroad to watch sports events?",
+          "page": 24
+        },
+        {
+          "number": 6,
+          "question": "What sports are popular in your country?",
+          "page": 24
+        }
+      ],
+      "cue_text": "Describe a live sports event you watched and liked You should say:  |  What it was  |  When and where you watched it  |  Who you watched it with  |  And explain why you liked it"
+    },
+    {
+      "part": 2,
+      "number": 33,
+      "title": "保护环境的法律",
+      "page": 24,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of rules do schools in China have?",
+          "page": 24
+        },
+        {
+          "number": 2,
+          "question": "Do you think school rules are important?",
+          "page": 24
+        },
+        {
+          "number": 3,
+          "question": "Are children unhappy with school rules?",
+          "page": 24
+        },
+        {
+          "number": 4,
+          "question": "What rules should people obey at work?",
+          "page": 24
+        },
+        {
+          "number": 5,
+          "question": "What is the purpose of punishment?",
+          "page": 24
+        },
+        {
+          "number": 6,
+          "question": "Do you think environmental laws are effective in protecting nature?",
+          "page": 24
+        }
+      ],
+      "cue_text": "Describe a law on environmental protection You should say:  |  What it is  |  How you first learned about it  |  Who benefits from it  |  And explain how you feel about this law"
+    },
+    {
+      "part": 2,
+      "number": 34,
+      "title": "交通拥堵",
+      "page": 24,
+      "questions": [
+        {
+          "number": 1,
+          "question": "How can traffic jam problems be solved?",
+          "page": 24
+        },
+        {
+          "number": 2,
+          "question": "Do you think developing public transport can reduce traffic jams?",
+          "page": 24
+        },
+        {
+          "number": 3,
+          "question": "Do you think highways can help reduce traffic congestion?",
+          "page": 24
+        },
+        {
+          "number": 4,
+          "question": "What are some good ways to manage traffic?",
+          "page": 24
+        },
+        {
+          "number": 5,
+          "question": "Do you like using public transport?",
+          "page": 24
+        },
+        {
+          "number": 6,
+          "question": "Would you rather be in a car or on a bus during a traffic jam?",
+          "page": 24
+        }
+      ],
+      "cue_text": "Describe a time when you were stuck in a traffic jam for a very long time You should say:  |  When it happened  |  Where you were stuck  |  What you did while waiting  |  And explain how you felt in the traffic jam"
+    },
+    {
+      "part": 2,
+      "number": 35,
+      "title": "长久目标/抱负",
+      "page": 25,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What goals should a society have?",
+          "page": 25
+        },
+        {
+          "number": 2,
+          "question": "Do people need to have goals?",
+          "page": 25
+        },
+        {
+          "number": 3,
+          "question": "What goals do people at your age usually have?",
+          "page": 25
+        },
+        {
+          "number": 4,
+          "question": "Is it necessary to give advice to children?",
+          "page": 25
+        },
+        {
+          "number": 5,
+          "question": "What goals do young people usually have?",
+          "page": 25
+        },
+        {
+          "number": 6,
+          "question": "What should people do to achieve their goals?",
+          "page": 25
+        }
+      ],
+      "cue_text": "Describe a long-term goal or ambition you would like to achieve You should say:  |  How long you have had this goal or ambition  |  What it is  |  How you will achieve it  |  And explain why you set it"
+    },
+    {
+      "part": 2,
+      "number": 36,
+      "title": "发挥想象力",
+      "page": 25,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think adults can have a lot of imagination?",
+          "page": 25
+        },
+        {
+          "number": 2,
+          "question": "Do you think imagination is essential for scientists?",
+          "page": 25
+        },
+        {
+          "number": 3,
+          "question": "What kinds of jobs require imagination?",
+          "page": 25
+        },
+        {
+          "number": 4,
+          "question": "What school subjects are helpful for developing children’s imagination?",
+          "page": 25
+        },
+        {
+          "number": 5,
+          "question": "Do you think modern technology helps or limits people’s imagination?",
+          "page": 25
+        }
+      ],
+      "cue_text": "Describe a time you needed to use your imagination You should say:  |  When it was  |  Why you needed to use imagination  |  How difficult or easy it was  |  And explain how you felt about it"
+    },
+    {
+      "part": 2,
+      "number": 37,
+      "title": "想拥有的科技产品",
+      "page": 25,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the differences between the technology of the past and that of today?",
+          "page": 25
+        },
+        {
+          "number": 2,
+          "question": "What kinds of technology do young people like to use?",
+          "page": 25
+        },
+        {
+          "number": 3,
+          "question": "How has technology changed the way people communicate?",
+          "page": 25
+        },
+        {
+          "number": 4,
+          "question": "What are the advantages and disadvantages of online communication?",
+          "page": 25
+        },
+        {
+          "number": 5,
+          "question": "Do you think people depend too much on technology nowadays?",
+          "page": 25
+        }
+      ],
+      "cue_text": "Describe a piece of technology (not a phone) that you would like to own You should say:  |  What it is  |  How much it costs  |  What you will use it for  |  And explain why you would like to own it"
+    },
+    {
+      "part": 2,
+      "number": 38,
+      "title": "朋友自学的技能",
+      "page": 26,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Is it necessary to keep learning after graduating from school?",
+          "page": 26
+        },
+        {
+          "number": 2,
+          "question": "Should teachers make learning in their classes fun?",
+          "page": 26
+        },
+        {
+          "number": 3,
+          "question": "Do you think people can learn skills more effectively from friends than from teachers?",
+          "page": 26
+        },
+        {
+          "number": 4,
+          "question": "What kinds of skills are better learned through practice rather than formal teaching?",
+          "page": 26
+        },
+        {
+          "number": 5,
+          "question": "How has the internet changed the way people learn new skills?",
+          "page": 26
+        }
+      ],
+      "cue_text": "Describe one of your friends who learned something without a teacher (not from a teacher) You should say:  |  Who he/she is  |  What he/she learned  |  Why he/she learned this  |  And explain whether it would be easier to learn from a teacher"
+    },
+    {
+      "part": 2,
+      "number": 39,
+      "title": "禁用手机的场合",
+      "page": 26,
+      "questions": [
+        {
+          "number": 1,
+          "question": "How do young and old people use mobile phones differently?",
+          "page": 26
+        },
+        {
+          "number": 2,
+          "question": "What positive and negative impacts do mobile phones have on friendship?",
+          "page": 26
+        },
+        {
+          "number": 3,
+          "question": "Is it a waste of time to take pictures with mobile phones?",
+          "page": 26
+        },
+        {
+          "number": 4,
+          "question": "Do you think it is necessary to have laws about mobile phone use?",
+          "page": 26
+        },
+        {
+          "number": 5,
+          "question": "In what situations should mobile phones definitely be banned?",
+          "page": 26
+        }
+      ],
+      "cue_text": "Describe an occasion when you were not allowed to use your mobile phone You should say:  |  When it was  |  Where it was  |  Why you were not allowed to use your mobile phone  |  And how you felt about it"
+    },
+    {
+      "part": 2,
+      "number": 40,
+      "title": "给别人建议",
+      "page": 26,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Should people prepare before giving advice?",
+          "page": 26
+        },
+        {
+          "number": 2,
+          "question": "Is it good to ask advice from strangers online?",
+          "page": 26
+        },
+        {
+          "number": 3,
+          "question": "What personalities do people need if their job is to give advice?",
+          "page": 26
+        },
+        {
+          "number": 4,
+          "question": "What problems may occur if people ask too many others for advice?",
+          "page": 26
+        },
+        {
+          "number": 5,
+          "question": "Do you think people today rely more on advice than in the past?",
+          "page": 26
+        }
+      ],
+      "cue_text": "Describe a time when you gave advice to others You should say:  |  When it was  |  To whom you gave the advice  |  What the advice was  |  And explain why you gave the advice"
+    },
+    {
+      "part": 2,
+      "number": 41,
+      "title": "完美工作",
+      "page": 27,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What jobs do children want to do when they grow up?",
+          "page": 27
+        },
+        {
+          "number": 2,
+          "question": "Do people’s ideal jobs change as they grow older?",
+          "page": 27
+        },
+        {
+          "number": 3,
+          "question": "What factors should people consider when choosing a job?",
+          "page": 27
+        },
+        {
+          "number": 4,
+          "question": "Is salary the most important reason for choosing a job?",
+          "page": 27
+        },
+        {
+          "number": 5,
+          "question": "Do you think job satisfaction is more important than job stability?",
+          "page": 27
+        }
+      ],
+      "cue_text": "Describe your perfect job You should say:  |  What it is  |  Where you heard about it  |  What you need to learn to get the job  |  And explain why you think it is your perfect job"
+    },
+    {
+      "part": 2,
+      "number": 42,
+      "title": "喜欢画画的孩子 / 朋友",
+      "page": 27,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What is the right age for a child to learn drawing?",
+          "page": 27
+        },
+        {
+          "number": 2,
+          "question": "Why do most children draw more often than adults?",
+          "page": 27
+        },
+        {
+          "number": 3,
+          "question": "Why do some people prefer visiting galleries or museums to viewing artworks online?",
+          "page": 27
+        },
+        {
+          "number": 4,
+          "question": "Do you think galleries and museums should be free of charge?",
+          "page": 27
+        },
+        {
+          "number": 5,
+          "question": "How do artworks inspire people?",
+          "page": 27
+        }
+      ],
+      "cue_text": "Describe a child you know who likes drawing very much You should say:  |  How you knew him/her  |  What he/she is like  |  How often he/she draws  |  And explain why you think he/she likes drawing"
+    },
+    {
+      "part": 2,
+      "number": 43,
+      "title": "别人帮忙下做的决定",
+      "page": 27,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kind of decisions do you think are meaningful?",
+          "page": 27
+        },
+        {
+          "number": 2,
+          "question": "Who should be responsible for making important decisions?",
+          "page": 27
+        },
+        {
+          "number": 3,
+          "question": "Why are some people unwilling to make quick decisions?",
+          "page": 27
+        },
+        {
+          "number": 4,
+          "question": "Do people prefer to ask for advice about their personal life or their work?",
+          "page": 28
+        },
+        {
+          "number": 5,
+          "question": "Why do people like to seek advice from others before making decisions?",
+          "page": 28
+        }
+      ],
+      "cue_text": "Describe an important decision made with the help of other people You should say:  |  What the decision was  |  Why you made the decision  |  Who helped you make the decision  |  And how you felt about it"
+    },
+    {
+      "part": 2,
+      "number": 44,
+      "title": "不享受的音乐活动",
+      "page": 28,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kind of music events do people like today?",
+          "page": 28
+        },
+        {
+          "number": 2,
+          "question": "Why do some people enjoy live music more than recorded music?",
+          "page": 28
+        },
+        {
+          "number": 3,
+          "question": "Do you think music taste changes as people get older?",
+          "page": 28
+        },
+        {
+          "number": 4,
+          "question": "What factors can affect people’s enjoyment of a music event?",
+          "page": 28
+        },
+        {
+          "number": 5,
+          "question": "Do you think music events are becoming more commercialized nowadays?",
+          "page": 28
+        }
+      ],
+      "cue_text": "Describe a music event that you didn’t enjoy You should say:  |  What it was  |  Who you went with  |  Why you decided to go there  |  And explain why you didn’t enjoy it"
+    },
+    {
+      "part": 2,
+      "number": 45,
+      "title": "为家人骄傲",
+      "page": 28,
+      "questions": [
+        {
+          "number": 1,
+          "question": "When do parents usually feel proud of their children?",
+          "page": 28
+        },
+        {
+          "number": 2,
+          "question": "Should parents reward children? Why or why not?",
+          "page": 28
+        },
+        {
+          "number": 3,
+          "question": "Is it good to reward children too often?",
+          "page": 28
+        },
+        {
+          "number": 4,
+          "question": "On what occasions do adults feel proud of themselves?",
+          "page": 28
+        },
+        {
+          "number": 5,
+          "question": "Do you think pride can motivate people to work harder?",
+          "page": 28
+        }
+      ],
+      "cue_text": "Describe a time when you felt proud of a family member You should say:  |  When it happened  |  Who the person is  |  What the person did  |  And explain why you felt proud of him/her"
+    },
+    {
+      "part": 2,
+      "number": 46,
+      "title": "机智解决问题的人",
+      "page": 28,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think children are born smart or they learn to become smart?",
+          "page": 28
+        },
+        {
+          "number": 2,
+          "question": "How do children become smart at school?",
+          "page": 29
+        },
+        {
+          "number": 3,
+          "question": "Why are some people well-rounded while others are only good at one thing?",
+          "page": 29
+        },
+        {
+          "number": 4,
+          "question": "Why does modern society need talents of all kinds?",
+          "page": 29
+        },
+        {
+          "number": 5,
+          "question": "Do you think problem-solving skills are more important than academic knowledge today?",
+          "page": 29
+        }
+      ],
+      "cue_text": "Describe a person who solved a problem in a smart way You should say:  |  Who this person is  |  What the problem was  |  How he/she solved it  |  And explain why you think he/she did it in a smart way"
+    },
+    {
+      "part": 2,
+      "number": 47,
+      "title": "近期观影",
+      "page": 29,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of movies are considered successful in your country?",
+          "page": 29
+        },
+        {
+          "number": 2,
+          "question": "What factors make a movie successful?",
+          "page": 29
+        },
+        {
+          "number": 3,
+          "question": "Do people in your country prefer domestic movies or foreign movies?",
+          "page": 29
+        },
+        {
+          "number": 4,
+          "question": "Do you think only well-known directors can make good movies?",
+          "page": 29
+        },
+        {
+          "number": 5,
+          "question": "Why do people prefer watching movies in the cinema rather than at home?",
+          "page": 29
+        }
+      ],
+      "cue_text": "Describe a movie you watched and enjoyed recently You should say:  |  When and where you watched it  |  Who you watched it with  |  What it was about  |  And explain why you watched this movie"
+    },
+    {
+      "part": 2,
+      "number": 48,
+      "title": "擅长做计划的人",
+      "page": 29,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think it is important to plan ahead?",
+          "page": 29
+        },
+        {
+          "number": 2,
+          "question": "What kinds of activities do people usually need to plan in advance?",
+          "page": 29
+        },
+        {
+          "number": 3,
+          "question": "Do you think children should plan their future careers?",
+          "page": 29
+        },
+        {
+          "number": 4,
+          "question": "Should children ask their parents or teachers for advice when making plans?",
+          "page": 29
+        },
+        {
+          "number": 5,
+          "question": "Do you think planning skills are more important today than in the past?",
+          "page": 29
+        }
+      ],
+      "cue_text": "Describe a person who makes plans a lot and is good at planning You should say:  |  Who he/she is  |  How you knew him/her  |  What plans he/she makes  |  And explain how you feel about this person"
+    },
+    {
+      "part": 2,
+      "number": 49,
+      "title": "乐于助人的人",
+      "page": 29,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Should children help their parents with household chores?",
+          "page": 30
+        },
+        {
+          "number": 2,
+          "question": "What kind of help do people usually need when looking for a new job?",
+          "page": 30
+        },
+        {
+          "number": 3,
+          "question": "Who should people ask for help, colleagues or family members?",
+          "page": 30
+        },
+        {
+          "number": 4,
+          "question": "Do you think people today are less willing to help others than in the past?",
+          "page": 30
+        },
+        {
+          "number": 5,
+          "question": "How can schools or communities encourage people to help others more?",
+          "page": 30
+        }
+      ],
+      "cue_text": "Describe a person who often helps others You should say:  |  Who this person is  |  How often he/she helps others  |  How and why he/she helps others  |  And how you feel about this person"
+    },
+    {
+      "part": 2,
+      "number": 50,
+      "title": "外国的短期停留",
+      "page": 30,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do people sometimes go to other cities or countries to travel?",
+          "page": 30
+        },
+        {
+          "number": 2,
+          "question": "What are the benefits of working or studying abroad?",
+          "page": 30
+        },
+        {
+          "number": 3,
+          "question": "What challenges might people face when staying in a foreign country?",
+          "page": 30
+        },
+        {
+          "number": 4,
+          "question": "Do you think living abroad can change a person’s personality?",
+          "page": 30
+        },
+        {
+          "number": 5,
+          "question": "Why do some people prefer short stays rather than long-term stays abroad?",
+          "page": 30
+        }
+      ],
+      "cue_text": "Describe a foreign country you would like to stay or work in for a short period of time You should say:  |  Which country it is  |  Where you got to know this country  |  What you will do there  |  And why you would stay or work there only for a short time"
+    },
+    {
+      "part": 2,
+      "number": 51,
+      "title": "钦佩的运动员",
+      "page": 30,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Should students have physical education and do sports at school?",
+          "page": 30
+        },
+        {
+          "number": 2,
+          "question": "What qualities should an athlete have?",
+          "page": 30
+        },
+        {
+          "number": 3,
+          "question": "Is talent important in sports?",
+          "page": 30
+        },
+        {
+          "number": 4,
+          "question": "Is it easy to identify children’s talents?",
+          "page": 30
+        },
+        {
+          "number": 5,
+          "question": "What is the most popular sport in your country?",
+          "page": 30
+        },
+        {
+          "number": 6,
+          "question": "Why are there so few top athletes?",
+          "page": 30
+        }
+      ],
+      "cue_text": "Describe a successful sportsperson you admire You should say:  |  Who he/she is  |  What you know about him/her  |  What he/she is like in real life  |  What achievement he/she has made  |  And explain why you admire him/her"
+    },
+    {
+      "part": 2,
+      "number": 52,
+      "title": "微笑的场合",
+      "page": 30,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you think people who like to smile are more friendly?",
+          "page": 31
+        },
+        {
+          "number": 2,
+          "question": "Why do most people smile in photographs?",
+          "page": 31
+        },
+        {
+          "number": 3,
+          "question": "Do women smile more than men? Why?",
+          "page": 31
+        },
+        {
+          "number": 4,
+          "question": "Do people smile more when they are younger or older?",
+          "page": 31
+        },
+        {
+          "number": 5,
+          "question": "Can smiling influence people’s mood and relationships?",
+          "page": 31
+        }
+      ],
+      "cue_text": "Describe an occasion when many people were smiling You should say:  |  When it happened  |  Who you were with  |  What happened  |  And explain why most people were smiling"
+    },
+    {
+      "part": 2,
+      "number": 53,
+      "title": "花费超过预期的物品",
+      "page": 31,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you often buy more than you expected?",
+          "page": 31
+        },
+        {
+          "number": 2,
+          "question": "What do you think young people spend most of their money on?",
+          "page": 31
+        },
+        {
+          "number": 3,
+          "question": "Do you think it is important to save money? Why?",
+          "page": 31
+        },
+        {
+          "number": 4,
+          "question": "Why do people sometimes buy things they do not really need?",
+          "page": 31
+        },
+        {
+          "number": 5,
+          "question": "How can people control their spending more effectively?",
+          "page": 31
+        }
+      ],
+      "cue_text": "Describe an item on which you spent more than expected You should say:  |  What it is  |  How much you spent on it  |  Why you bought it  |  And explain why you think you spent more than expected"
+    },
+    {
+      "part": 2,
+      "number": 54,
+      "title": "自行车 / 摩托车 / 汽车旅行",
+      "page": 31,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Which form of transportation is more popular in your country, bicycles, cars or motorcycles?",
+          "page": 31
+        },
+        {
+          "number": 2,
+          "question": "Do you think air pollution mainly comes from motor vehicles?",
+          "page": 31
+        },
+        {
+          "number": 3,
+          "question": "Do people need to change their way of transportation to protect the environment?",
+          "page": 31
+        },
+        {
+          "number": 4,
+          "question": "How are transportation systems different in urban and rural areas?",
+          "page": 31
+        },
+        {
+          "number": 5,
+          "question": "Do you think public transportation will become more important in the future?",
+          "page": 31
+        }
+      ],
+      "cue_text": "Describe a bicycle/motorcycle/car trip you would like to go on You should say:  |  Who you would like to go with  |  Where you would like to go  |  When you would like to go  |  And explain why you would like to go by bicycle/motorcycle/car"
+    },
+    {
+      "part": 2,
+      "number": 55,
+      "title": "想从事的短期海外工作",
+      "page": 31,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What short-term jobs do young people usually do in other countries?",
+          "page": 32
+        },
+        {
+          "number": 2,
+          "question": "What challenges do young people face when working abroad?",
+          "page": 32
+        },
+        {
+          "number": 3,
+          "question": "What are the benefits of working for an international company?",
+          "page": 32
+        },
+        {
+          "number": 4,
+          "question": "What personal skills are required to work in an international company?",
+          "page": 32
+        },
+        {
+          "number": 5,
+          "question": "What kinds of work can young people do in foreign countries?",
+          "page": 32
+        },
+        {
+          "number": 6,
+          "question": "Why are some people unwilling to work in other countries?",
+          "page": 32
+        }
+      ],
+      "cue_text": "Describe a short-term job you want to have in a foreign country You should say:  |  Where it is  |  How you know about it  |  What the job is  |  And explain why you want to do it"
+    },
+    {
+      "part": 2,
+      "number": 56,
+      "title": "APP / 程序",
+      "page": 32,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What are the differences between old and young people when using apps?",
+          "page": 32
+        },
+        {
+          "number": 2,
+          "question": "Why do some people not like using apps?",
+          "page": 32
+        },
+        {
+          "number": 3,
+          "question": "How have apps changed people’s daily lives?",
+          "page": 32
+        },
+        {
+          "number": 4,
+          "question": "Do you think people rely too much on apps nowadays?",
+          "page": 32
+        },
+        {
+          "number": 5,
+          "question": "What kinds of apps will be more popular in the future?",
+          "page": 32
+        }
+      ],
+      "cue_text": "Describe a program or app on your computer or phone You should say:  |  What it is  |  When/how you use it  |  Where you found it  |  And explain how you feel about it"
+    },
+    {
+      "part": 2,
+      "number": 57,
+      "title": "想再去的城市",
+      "page": 32,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What's the difference between the city and the countryside?",
+          "page": 32
+        },
+        {
+          "number": 2,
+          "question": "Some people say large cities are suitable for old people. What do you think?",
+          "page": 32
+        },
+        {
+          "number": 3,
+          "question": "Do you think it is possible that all of the population move to cities?",
+          "page": 32
+        },
+        {
+          "number": 4,
+          "question": "Do you think people in the countryside are friendlier than people in the city?",
+          "page": 32
+        },
+        {
+          "number": 5,
+          "question": "What factors make a city attractive for people to live in or visit?",
+          "page": 32
+        },
+        {
+          "number": 6,
+          "question": "Do you think cities in the future will be more liveable than now? Why or why not?",
+          "page": 32
+        }
+      ],
+      "cue_text": "Describe a city that you have been to and would like to visit again You should say:  |  When you visited it  |  What you did there  |  What it was like  |  And explain why you would like to visit it again"
+    },
+    {
+      "part": 2,
+      "number": 58,
+      "title": "鼓励别人做不愿做的事",
+      "page": 32,
+      "questions": [
+        {
+          "number": 1,
+          "question": "How can leaders encourage their employees?",
+          "page": 33
+        },
+        {
+          "number": 2,
+          "question": "When should parents encourage their children?",
+          "page": 33
+        },
+        {
+          "number": 3,
+          "question": "What kind of encouragement should parents give?",
+          "page": 33
+        },
+        {
+          "number": 4,
+          "question": "Do you think some people are better than others at persuading?",
+          "page": 33
+        },
+        {
+          "number": 5,
+          "question": "Do you think encouragement is more effective than criticism? Why or why not?",
+          "page": 33
+        }
+      ],
+      "cue_text": "Describe a time when you encouraged someone to do something that he/she didn’t want to do You should say:  |  Who he or she is  |  What you encouraged him/her to do  |  How he/she reacted  |  And explain why you encouraged him/her to do it"
+    },
+    {
+      "part": 2,
+      "number": 59,
+      "title": "安静的地方",
+      "page": 33,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Is it easy to find quiet places in your country? Why?",
+          "page": 33
+        },
+        {
+          "number": 2,
+          "question": "Why do old people prefer to live in quiet places?",
+          "page": 33
+        },
+        {
+          "number": 3,
+          "question": "Why are there more noises made at home now than in the past?",
+          "page": 33
+        },
+        {
+          "number": 4,
+          "question": "Why do some people like to use noise as background sound when they are working or studying?",
+          "page": 33
+        },
+        {
+          "number": 5,
+          "question": "What are the benefits of spending time in a quiet environment?",
+          "page": 33
+        },
+        {
+          "number": 6,
+          "question": "Should libraries and public places be completely quiet? Why or why not?",
+          "page": 33
+        }
+      ],
+      "cue_text": "Describe a quiet place you like to go  |  Where it is  |  How you knew it  |  How often you go there  |  What you do there  |  And explain how you feel about the place"
+    },
+    {
+      "part": 2,
+      "number": 60,
+      "title": "有趣的建筑",
+      "page": 33,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What types of buildings are popular in your country?",
+          "page": 33
+        },
+        {
+          "number": 2,
+          "question": "Is it worth spending a lot of money on the exterior appearance of a building?",
+          "page": 33
+        },
+        {
+          "number": 3,
+          "question": "Is it more important for a building to look good on the outside or on the inside?",
+          "page": 33
+        },
+        {
+          "number": 4,
+          "question": "Why do people like to visit historical sites?",
+          "page": 33
+        },
+        {
+          "number": 5,
+          "question": "Do you think modern cities should preserve old buildings? Why or why not?",
+          "page": 34
+        }
+      ],
+      "cue_text": "Describe an interesting building You should say:  |  Where it is  |  What it looks like  |  What function it has  |  And explain why you think it is interesting"
+    },
+    {
+      "part": 2,
+      "number": 61,
+      "title": "鼓励你保护自然的人",
+      "page": 34,
+      "questions": [
+        {
+          "number": 1,
+          "question": "How can parents teach their children to protect nature?",
+          "page": 34
+        },
+        {
+          "number": 2,
+          "question": "Should schools teach children to get close to nature?",
+          "page": 34
+        },
+        {
+          "number": 3,
+          "question": "Do you think there should be laws to protect nature?",
+          "page": 34
+        },
+        {
+          "number": 4,
+          "question": "Why do some people care more about environmental protection than others?",
+          "page": 34
+        },
+        {
+          "number": 5,
+          "question": "What can individuals do in their daily lives to protect the environment?",
+          "page": 34
+        }
+      ],
+      "cue_text": "Describe a person who encouraged you to protect nature You should say:  |  Who he/she is  |  How he/she encouraged you  |  What he/she encouraged you to do  |  And explain how you feel about this person"
+    },
+    {
+      "part": 2,
+      "number": 62,
+      "title": "对家庭重要的东西",
+      "page": 34,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of things do families usually keep for a long time?",
+          "page": 34
+        },
+        {
+          "number": 2,
+          "question": "What is the difference between things valued by people in the past and today?",
+          "page": 34
+        },
+        {
+          "number": 3,
+          "question": "What kinds of things are usually kept in museums?",
+          "page": 34
+        },
+        {
+          "number": 4,
+          "question": "What influence has technology had on museums?",
+          "page": 34
+        },
+        {
+          "number": 5,
+          "question": "Do you think people still value family traditions as much as before?",
+          "page": 34
+        }
+      ],
+      "cue_text": "Describe something important that has been kept in your family for a long time You should say:  |  What it is  |  When your family had it  |  How your family got it  |  And explain why it is important to your family"
+    },
+    {
+      "part": 2,
+      "number": 63,
+      "title": "购物的地方",
+      "page": 34,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why do people buy things they do not really need?",
+          "page": 34
+        },
+        {
+          "number": 2,
+          "question": "How has online shopping changed people’s shopping habits?",
+          "page": 35
+        },
+        {
+          "number": 3,
+          "question": "Why do some people prefer shopping malls to small local shops?",
+          "page": 35
+        },
+        {
+          "number": 4,
+          "question": "Do you think shopping is a form of entertainment for some people?",
+          "page": 35
+        },
+        {
+          "number": 5,
+          "question": "Do you think large shopping malls will still be popular in the future?",
+          "page": 35
+        }
+      ],
+      "cue_text": "Describe a place where you enjoy shopping You should say:  |  What its name is  |  Where it is  |  How often you visit it  |  And what you usually buy there"
+    },
+    {
+      "part": 2,
+      "number": 64,
+      "title": "最近读过的故事",
+      "page": 35,
+      "questions": [
+        {
+          "number": 1,
+          "question": "What kinds of stories do children like to read?",
+          "page": 35
+        },
+        {
+          "number": 2,
+          "question": "Do you think reading stories is important for children?",
+          "page": 35
+        },
+        {
+          "number": 3,
+          "question": "What is the difference between reading stories and watching movies?",
+          "page": 35
+        },
+        {
+          "number": 4,
+          "question": "Can stories influence the way people think?",
+          "page": 35
+        },
+        {
+          "number": 5,
+          "question": "Do people still read stories as much as they did in the past?",
+          "page": 35
+        }
+      ],
+      "cue_text": "Describe a story you have read recently You should say:  |  What it is about  |  When you read it  |  Whether you liked it  |  And explain what you have learned from it"
+    },
+    {
+      "part": 2,
+      "number": 65,
+      "title": "让你失望的电影",
+      "page": 35,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Do you believe movie reviews?",
+          "page": 35
+        },
+        {
+          "number": 2,
+          "question": "What are the different types of films in your country?",
+          "page": 35
+        },
+        {
+          "number": 3,
+          "question": "Are historical films popular in your country? Why?",
+          "page": 35
+        },
+        {
+          "number": 4,
+          "question": "Do you think films with famous actors or actresses are more likely to become successful films?",
+          "page": 35
+        },
+        {
+          "number": 5,
+          "question": "Why are Japanese animated films so popular?",
+          "page": 35
+        },
+        {
+          "number": 6,
+          "question": "Should the director pay a lot of money to famous actors?",
+          "page": 36
+        }
+      ],
+      "cue_text": "Describe a movie you watched recently that you felt disappointed about You should say:  |  When it was  |  Why you decided to watch it  |  Why you didn’t like it  |  And explain why you felt disappointed about it"
+    },
+    {
+      "part": 2,
+      "number": 66,
+      "title": "生活中离不开的东西",
+      "page": 36,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why are children attracted to new things such as electronic products?",
+          "page": 36
+        },
+        {
+          "number": 2,
+          "question": "Why do some adults hate throwing away old things?",
+          "page": 36
+        },
+        {
+          "number": 3,
+          "question": "How has the way people buy things changed?",
+          "page": 36
+        },
+        {
+          "number": 4,
+          "question": "What influences people to buy new things?",
+          "page": 36
+        },
+        {
+          "number": 5,
+          "question": "Do you think children should always carry their favourite toys with them?",
+          "page": 36
+        }
+      ],
+      "cue_text": "Describe something that you can’t live without (not a computer or phone) You should say:  |  What it is  |  What you do with it  |  How it helps you in your life  |  And explain why you can’t live without it"
+    },
+    {
+      "part": 2,
+      "number": 67,
+      "title": "家里放松的地方",
+      "page": 36,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Why is it difficult for some people to relax?",
+          "page": 36
+        },
+        {
+          "number": 2,
+          "question": "What are the benefits of doing exercise?",
+          "page": 36
+        },
+        {
+          "number": 3,
+          "question": "Do people in your country usually exercise after work?",
+          "page": 36
+        },
+        {
+          "number": 4,
+          "question": "Where do people spend most of their time at home?",
+          "page": 36
+        },
+        {
+          "number": 5,
+          "question": "Which is more important, mental relaxation or physical relaxation?",
+          "page": 36
+        }
+      ],
+      "cue_text": "Describe your favorite place in your house where you can relax You should say:  |  Where it is  |  What it is like  |  What you enjoy doing there  |  And explain why you feel relaxed there"
+    }
+  ]
+}

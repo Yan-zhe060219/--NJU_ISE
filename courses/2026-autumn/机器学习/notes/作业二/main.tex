@@ -1,0 +1,469 @@
+%\documentclass[a4paper]{article}
+%\usepackage{geometry}
+%\geometry{a4paper,scale=0.8}
+\documentclass[8pt]{article}
+\usepackage{ctex}
+\usepackage{indentfirst}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage[a4paper, total={6in, 8in}]{geometry}
+\usepackage{CJK}
+\usepackage[fleqn]{amsmath}
+\usepackage{parskip}
+\usepackage{listings}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+
+% 设置页眉
+\fancyhead[L]{2026年秋季}
+\fancyhead[C]{机器学习}
+\fancyhead[R]{作业二}
+
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{multicol}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+
+% 定义Python代码风格
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,     
+    captionpos=b,        
+    keepspaces=true,     
+    numbers=left,        
+    numbersep=5pt,       
+    showspaces=false,    showstringspaces=false,
+    showtabs=false,      
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+\begin{document}
+
+\textbf{\color{blue} \Large 姓名：李宇轩 \ \ \ 学号：241880248 \ \ \ \today}
+
+
+
+\section*{一. (30 points) 线性回归与冗余属性}
+考虑一元线性回归模型 $\hat y=wx+b$，最小化 $J(w,b)=\frac12\sum_{i=1}^{m}(y_i-wx_i-b)^2$。数据如下，记训练集均值为 $\bar x$ 与 $\bar y$。
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+训练样本 & 1 & 2 & 3 & 4 \\
+\midrule
+$x$ & 0 & 1 & 2 & 3 \\
+$y$ & 1 & 2 & 2 & 3 \\
+\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{ccc}
+\toprule
+测试样本 & 1 & 2 \\
+\midrule
+$x$ & 4 & 5 \\
+$y$ & 4 & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+1. 对 $J$ 分别关于 $b$ 和 $w$ 求导，推导 $b^*=\bar y-w^*\bar x$ 与 $w^*$ 的表达式。假设 $\sum_i(x_i-\bar x)^2>0$。（10 points）
+
+2. 求本题训练集上的 $w^*,b^*$，计算两个测试样本的预测值及测试集均方误差 $\mathrm{MSE}=\frac1n\sum_i(y_i-\hat y_i)^2$。（5 points）
+
+3. 为每个样本增加属性 $x_2=2x$，模型变为 $\hat y=w_1x+w_2x_2+b$。说明 $(w_1,w_2)$ 是否唯一，并写出两组能得到与第2问相同预测的参数。测试样本也满足 $x_2=2x$。（5 points）
+
+4. 补全以下代码中的两个函数，输出参数、测试预测值和 MSE。只能使用 NumPy 实现核心计算，不使用现成回归模型。（10 points）
+\begin{lstlisting}[language=Python,caption=线性回归代码样例]
+import numpy as np
+X_train = np.array([[0.], [1.], [2.], [3.]])
+y_train = np.array([1., 2., 2., 3.])
+X_test = np.array([[4.], [5.]])
+y_test = np.array([4., 4.])
+def linear_regression(X_train, y_train):
+    # X_train: (m, 1); y_train: (m,)
+    pass  # Return scalar w and scalar b.
+def MSE(y_true, y_pred):
+    pass  # Return the mean squared error.
+w, b = linear_regression(X_train, y_train)
+y_pred = w * X_test[:, 0] + b
+print(w, b, y_pred, MSE(y_test, y_pred))
+\end{lstlisting}
+
+\textbf{\large 解:}
+\nopagebreak[4]
+\textbf{1. 从最小化误差推导参数。}
+令 $e_i=y_i-wx_i-b$ 为第 $i$ 个样本的残差，即真实值减预测值。平方使正负误差不会抵消；$1/2$ 只为求导简洁，不改变最优解。
+\[
+\frac{\partial J}{\partial b}=-\sum_{i=1}^{m}(y_i-wx_i-b)=0
+\quad\Longrightarrow\quad
+mb=\sum_i y_i-w\sum_i x_i.
+\]
+记 $\bar x=\frac1m\sum_i x_i$、$\bar y=\frac1m\sum_i y_i$，得到
+\[
+\boxed{b^*=\bar y-w^*\bar x}.
+\]
+它说明拟合直线必经过训练集的均值点 $(\bar x,\bar y)$。再令
+\[
+\frac{\partial J}{\partial w}=-\sum_i x_i(y_i-wx_i-b)=0.
+\]
+代入 $b=\bar y-w\bar x$，得
+\[
+\sum_i x_i(y_i-\bar y)=w\sum_i x_i(x_i-\bar x).
+\]
+由 $\sum_i(y_i-\bar y)=\sum_i(x_i-\bar x)=0$，上式等价于
+\[
+\sum_i(x_i-\bar x)(y_i-\bar y)=w\sum_i(x_i-\bar x)^2.
+\]
+因题设分母大于零，故
+\[
+\boxed{w^*=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sum_i(x_i-\bar x)^2}}
+=\frac{\sum_i x_i y_i-m\bar x\bar y}{\sum_i x_i^2-m\bar x^2}.
+\]
+这不是任意驻点：对任意非零方向 $(u,v)$，目标函数 Hessian 的二次型为 $\sum_i(ux_i+v)^2>0$。若该和为零，则所有 $ux_i+v=0$；由于 $x_i$ 不全相同，只能 $u=v=0$，矛盾。因此目标严格凸，上式给出唯一全局最小值。
+
+\textbf{2. 代入数据并计算测试误差。}
+\[
+\bar x=\frac32,\quad \bar y=2,\qquad
+\sum_i(x_i-\bar x)^2=5,\qquad
+\sum_i(x_i-\bar x)(y_i-\bar y)=3.
+\]
+所以 $\boxed{w^*=0.6,\ b^*=1.1}$，模型为 $\hat y=0.6x+1.1$。
+\[
+\hat y(4)=3.5,\qquad \hat y(5)=4.1,\qquad
+\boxed{\mathrm{MSE}=\frac{(4-3.5)^2+(4-4.1)^2}{2}=0.13}.
+\]
+注意测试集有2个样本，分母是2；MSE 的定义中不再额外乘 $1/2$。
+
+\newpage
+\subsection*{第一题解答（续）：冗余属性与 NumPy 代码}
+\textbf{3. 参数不唯一，但预测可以完全相同。}
+由于 $x_2=2x$，扩展后的模型实际上是
+\[
+\hat y=w_1x+w_2(2x)+b=(w_1+2w_2)x+b.
+\]
+数据只能确定 $w_1+2w_2$，不能把 $w_1$ 和 $w_2$ 分别确定。全部最优解可写成
+\[
+\boxed{(w_1,w_2,b)=(0.6-2a,a,1.1),\qquad a\in\mathbb R}.
+\]
+例如 $(0.6,0,1.1)$ 与 $(0,0.3,1.1)$ 均给出 $\hat y=0.6x+1.1$。测试样本也满足同一属性关系，因此两组参数在训练集和测试集上都给出相同预测。这是完全共线性；新增属性并未提供独立信息。
+
+\textbf{4. 补全函数。}
+将下列函数替换题目中的两个 \texttt{pass}；其余数据与调用保持题目给定形式。核心计算仅使用 NumPy。
+\begin{lstlisting}[language=Python]
+def linear_regression(X_train, y_train):
+    x = np.asarray(X_train, dtype=float)[:, 0]
+    y = np.asarray(y_train, dtype=float)
+    dx = x - x.mean()
+    dy = y - y.mean()
+    denominator = np.sum(dx ** 2)
+    if denominator <= 0:
+        raise ValueError("x must have positive variance")
+    w = np.sum(dx * dy) / denominator
+    b = y.mean() - w * x.mean()
+    return float(w), float(b)
+
+
+def MSE(y_true, y_pred):
+    y_true = np.asarray(y_true, dtype=float)
+    y_pred = np.asarray(y_pred, dtype=float)
+    return float(np.mean((y_true - y_pred) ** 2))
+\end{lstlisting}
+\noindent 在题目给定数据上的输出（浮点数末位可能略有差异）：
+\begin{lstlisting}
+0.6 1.1 [3.5 4.1] 0.13
+\end{lstlisting}
+\noindent 完整可运行程序见同目录 \texttt{homework2.py}，文件顶部已含 \texttt{import numpy as np}。
+
+
+\newpage
+\section*{二. (25 points) 对数几率回归与类别不平衡}
+某二分类任务规定少数类为正类 $y=1$，多数类为负类 $y=0$。对数几率回归输出正类概率
+\[
+p(\mathbf{x})=\frac{1}{1+\exp[-(\textbf{w}^{\top}\mathbf{x}+b)]}.
+\]
+给定已训练模型在10个评价样本上的输出如下。此模型的训练集共有100个样本，其中正类20个、负类80个；下表不是训练集。
+\begin{center}
+\begin{tabular}{c*{10}{c}}
+\toprule
+编号 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\
+\midrule
+$y$ & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 1 \\
+$p$ & .05 & .10 & .15 & .20 & .25 & .30 & .35 & .55 & .40 & .80 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{规定：}使用阈值 $t$ 时，$p\geq t$ 判为正类，否则判为负类。所有问题均保持模型参数不变。
+
+1. 当阈值为 $0.5$ 时，将预测规则等价改写为关于 $\mathbf{w}^{\top}\mathbf{x}+b$ 的不等式（消去概率 $p$），并说明该模型决策边界的形状。（5分）
+
+
+2. 分别在阈值 $0.5$ 与 $0.3$ 下，计算 $TP,FP,TN,FN$ 及准确率、查准率、查全率。说明降低阈值对本题结果的影响。（8 points）
+
+3. 按教材第3.6节的再缩放思想，本题规定当
+\[
+\frac{p}{1-p}\geq\frac{m^+}{m^-}
+\]
+时判为正类，其中 $m^+,m^-$ 分别为训练集正、负例数。推导等价的概率阈值，求其在本题的数值。简述这种固定模型调整阈值的方法与欠采样后重新训练的区别，不要求二者效果相同。（7 points）
+
+4. 补全以下函数，返回第2问所需的计数和指标，并用两个阈值核对手算结果。（5 points）
+\begin{lstlisting}[language=Python,caption=分类评价代码框架]
+import numpy as np
+y = np.array([0, 0, 0, 0, 0, 0, 0, 0, 1, 1])
+p = np.array([.05, .10, .15, .20, .25,
+              .30, .35, .55, .40, .80])
+def evaluate(y, p, threshold):
+    # Return: TP, FP, TN, FN, accuracy, precision, recall.
+    # If a metric denominator is zero, return 0.
+    pass
+for t in [0.5, 0.3]:
+    print(t, evaluate(y, p, t))
+\end{lstlisting}
+\noindent 提示：准确率 $=\frac{TP+TN}{TP+FP+TN+FN}$，查准率 $=\frac{TP}{TP+FP}$，查全率 $=\frac{TP}{TP+FN}$。
+
+\textbf{\large 解:}
+\nopagebreak[4]
+\textbf{1. 消去概率，得到线性决策边界。}
+令 $z=\mathbf w^{\top}\mathbf x+b$。则
+\[
+p\geq\frac12
+\iff \frac1{1+e^{-z}}\geq\frac12
+\iff e^{-z}\leq1
+\iff z\geq0.
+\]
+故预测规则为 $\boxed{\mathbf w^{\top}\mathbf x+b\geq0\Rightarrow\hat y=1}$，否则 $\hat y=0$；等号时按题意归正类。当 $\mathbf w\ne0$ 时，边界 $\mathbf w^{\top}\mathbf x+b=0$ 是超平面：二维中为直线，三维中为平面。若 $\mathbf w=0$，预测仅由 $b$ 决定，是退化的常量分类器。
+
+\textbf{2. 先列预测正类样本，再统计四种情况。}
+TP 为真正例（正类判正），FP 为假正例（负类误判正），TN 为真负例（负类判负），FN 为假负例（正类漏判）。本题真实正类只有9、10号。
+
+$t=0.5$：预测正类为 $\{8,10\}$。10号为TP，8号为FP，9号为FN，其余7个为TN。
+
+$t=0.3$：预测正类为 $\{6,7,8,9,10\}$。9、10号为TP，6、7、8号为FP，其余5个为TN。6号 $p=0.30$ 等于阈值，必须计为正类。
+\begin{center}
+\begin{tabular}{c|rrrr|ccc}
+\toprule
+$t$ & TP & FP & TN & FN & 准确率 & 查准率 & 查全率\\
+\midrule
+0.5 & 1 & 1 & 7 & 1 & $8/10=0.8$ & $1/2=0.5$ & $1/2=0.5$\\
+0.3 & 2 & 3 & 5 & 0 & $7/10=0.7$ & $2/5=0.4$ & $2/2=1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+查准率问“判成正类的样本里，多少是真的”，分母 $TP+FP$；查全率问“真实正类里，找回了多少”，分母 $TP+FN$。本题降低阈值找回了9号正类，但增加6、7号两个误报，故查全率升高、查准率与准确率下降。这是本题结果，不能推广成降低阈值必然降低准确率。
+
+\textbf{3. 推导再缩放对应的概率阈值。}
+对有限模型输出有 $0<p<1$，且 $m^+,m^->0$，两侧乘正数得
+\begin{align*}
+\frac p{1-p}\geq\frac{m^+}{m^-}
+&\iff m^-p\geq m^+(1-p)\\
+&\iff (m^++m^-)p\geq m^+\\
+&\iff \boxed{p\geq\frac{m^+}{m^++m^-}}.
+\end{align*}
+代入\textbf{训练集}的20个正例、80个负例，得到 $\boxed{t=20/(20+80)=0.2}$。不要把几率阈值 $20/80=0.25$ 当成概率阈值；本题按指定再缩放规则作答，这不是任意数据上都最优的通用阈值。
+
+\newpage
+\subsection*{第二题解答（续）：方法区别与评价代码}
+\textbf{调阈值与欠采样重训的区别。}
+调阈值保持 $\mathbf w,b$ 和每个样本的 $p(\mathbf x)$ 不变，只改变从概率到类别的判定门槛。欠采样则从多数类训练样本中减少一部分样本，改变训练数据的类别分布，然后重新优化参数；得到的参数和概率输出都可能变化，还可能丢失部分多数类信息。因此二者不保证产生相同预测或相同效果。
+
+\textbf{4. NumPy 实现及手算核对。}
+\begin{lstlisting}[language=Python]
+def evaluate(y, p, threshold):
+    y = np.asarray(y)
+    p = np.asarray(p, dtype=float)
+    positive = y == 1
+    pred = p >= threshold
+    TP = int(np.sum(positive & pred))
+    FP = int(np.sum(~positive & pred))
+    TN = int(np.sum(~positive & ~pred))
+    FN = int(np.sum(positive & ~pred))
+    total = TP + FP + TN + FN
+    accuracy = (TP + TN) / total if total else 0.0
+    precision = TP / (TP + FP) if TP + FP else 0.0
+    recall = TP / (TP + FN) if TP + FN else 0.0
+    return TP, FP, TN, FN, accuracy, precision, recall
+\end{lstlisting}
+\noindent 与题目给定的 \texttt{y}、\texttt{p} 配合调用：
+\begin{lstlisting}[language=Python]
+for t in [0.5, 0.3]:
+    print(t, evaluate(y, p, t))
+\end{lstlisting}
+\noindent 输出：
+\begin{lstlisting}
+0.5 (1, 1, 7, 1, 0.8, 0.5, 0.5)
+0.3 (2, 3, 5, 0, 0.7, 0.4, 1.0)
+\end{lstlisting}
+其中布尔表达式 \texttt{positive \& pred} 逐样本找出真正例；求和便得到TP。其余三个计数同理。三个指标均在各自分母为0时返回0，符合题意。
+
+
+\newpage
+\section*{三. (20 points) 连续属性划分与缺失值}
+二分类数据集 $D$ 含8个样本，连续属性 $x$ 与类别 $y$ 如下。每个样本的初始权重均为1；$\tilde D$ 表示属性 $x$ 不缺失的样本集合。对数以2为底，结果保留三位小数。
+\begin{center}
+\begin{tabular}{c*{8}{c}}
+\toprule
+编号 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
+\midrule
+$x$ & 1 & 2 & 3 & 4 & 5 & 6 & 缺失 & 缺失 \\
+$y$ & 0 & 0 & 1 & 1 & 0 & 1 & 0 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+按 $x\leq t$ 和 $x>t$ 将非缺失样本划分为左、右两个分支。
+
+1. 列出由相邻不同属性值的中点构成的全部候选阈值，计算非缺失样本集合的熵 $H(\tilde D)$。（5 points）
+
+2. 为减少计算，本问只比较 $t=2.5$ 与 $t=4.5$。分别计算它们在 $\tilde D$ 上的信息增益，并从这两个阈值中选出更优者。（5 points）
+
+3. 考虑缺失值时，按教材方法使用
+\[
+\mathrm{Gain}(D,x,t)=\rho\,\mathrm{Gain}(\tilde D,x,t),
+\qquad \rho=\frac{|\tilde D|}{|D|}.
+\]
+计算第2问两个阈值修正后的信息增益，判断选择是否改变。（5 points）
+
+4. 使用第2问选出的阈值。按非缺失样本在各分支的权重占比，将每个缺失样本以相应权重同时下传到左右分支。写出样本7和8各自在左右分支的权重，并计算分配后左右分支的正、负类权重总和。（5 points）
+
+\noindent 提示：$H(S)=-\sum_{c\in\{0,1\}}p_c\log_2p_c$，规定 $0\log_2 0=0$。第2问只在非缺失样本上计算
+\[
+\mathrm{Gain}(\tilde D,x,t)=H(\tilde D)
+-\frac{|\tilde D_L|}{|\tilde D|}H(\tilde D_L)
+-\frac{|\tilde D_R|}{|\tilde D|}H(\tilde D_R).
+\]
+
+\textbf{\large 解:}
+\nopagebreak[4]
+\textbf{1. 候选阈值与父节点熵。}
+非缺失属性值排序为 $1,2,3,4,5,6$，全部相邻不同值的中点为
+\[
+\boxed{T=\{1.5,\,2.5,\,3.5,\,4.5,\,5.5\}}.
+\]
+不是只列相邻类别变化处。$\tilde D$ 中正、负类各3个，因此
+\[
+\boxed{H(\tilde D)=-\tfrac12\log_2\tfrac12-\tfrac12\log_2\tfrac12=1.000}.
+\]
+熵衡量类别混杂程度；二分类一半对一半最混杂，纯节点的熵为0。
+
+\textbf{2. 在非缺失集合上比较信息增益。}
+$t=2.5$ 时，左分支含1、2号，都是负类，故 $H_L=0$；右分支含3、4、5、6号，3正1负，故
+\[
+H_R=-\tfrac34\log_2\tfrac34-\tfrac14\log_2\tfrac14\approx0.811278.
+\]
+\[
+\boxed{\mathrm{Gain}(\tilde D,x,2.5)=1-\tfrac26\cdot0-\tfrac46\cdot0.811278\approx0.459}.
+\]
+$t=4.5$ 时，左分支含1、2、3、4号，2正2负，$H_L=1$；右分支含5、6号，1正1负，$H_R=1$，所以
+\[
+\boxed{\mathrm{Gain}(\tilde D,x,4.5)=1-\tfrac46\cdot1-\tfrac26\cdot1=0.000}.
+\]
+故这两个候选中选择 $\boxed{t=2.5}$。加权子节点熵越小，说明分完后越纯，信息增益就越大。
+
+\textbf{3. 缺失比例修正。}
+$\rho=6/8=3/4$，用未舍入中间值计算：
+\[
+\boxed{\mathrm{Gain}(D,x,2.5)\approx0.344},\qquad
+\boxed{\mathrm{Gain}(D,x,4.5)=0.000}.
+\]
+两者乘同一个正数，大小关系不变，仍选2.5；不同属性若缺失比例不同，则不能照此断言排序不变。
+
+\textbf{4. 缺失样本分摊权重。}
+非缺失样本左右权重占比分别为 $r_L=2/6=1/3$、$r_R=4/6=2/3$。因此7号与8号\textbf{每个样本}均以 $1/3$ 下传左分支、$2/3$ 下传右分支，类别保持原值。
+\begin{center}
+\begin{tabular}{c|ccc}
+\toprule
+分支 & 正类权重 & 负类权重 & 总权重\\
+\midrule
+左 & $0+1/3=1/3$ & $2+1/3=7/3$ & $8/3$\\
+右 & $3+2/3=11/3$ & $1+2/3=5/3$ & $16/3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+核对：两分支总权重为8；正类共4，负类共4。分摊没有凭空增加样本权重，也没有猜测或填补缺失的 $x$ 值。
+
+
+\newpage
+\section*{四. (25 points) 决策树的预剪枝与后剪枝}
+某数据集有两个二值属性 $A,B\in\{0,1\}$。训练集与验证集的样本统计如下，每行表示相同属性取值下各类别的样本数量。
+\begin{center}
+\begin{tabular}{ccrrrr}
+\toprule
+\multicolumn{2}{c}{属性} & \multicolumn{2}{c}{训练集} & \multicolumn{2}{c}{验证集} \\
+$A$ & $B$ & $y=0$ & $y=1$ & $y=0$ & $y=1$ \\
+\midrule
+0 & 0 & 7 & 0 & 3 & 0 \\
+0 & 1 & 0 & 3 & 0 & 2 \\
+1 & 0 & 0 & 4 & 0 & 2 \\
+1 & 1 & 2 & 0 & 3 & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+本题\textbf{固定划分顺序}：先在根节点按 $A$ 划分，再在两个子节点分别按 $B$ 划分，不要求比较划分指标。叶节点的预测类别始终由到达该节点的\textbf{训练样本多数类}决定；若数量相同则预测0。
+
+1. 写出根节点不划分时的预测类别、按 $A$ 划分后两个叶节点的预测类别，以及完整两层树四个叶节点的预测类别。（5 points）
+
+2. 预剪枝规则为：只有划分后\textbf{整棵树的验证准确率严格提高}，才允许该划分。计算根节点划分前、后的验证准确率，确定预剪枝结果。（7 points）
+
+3. 从完整两层树开始进行后剪枝，顺序为：先检查 $A=0$ 子树，再检查 $A=1$ 子树，最后检查根节点。每次把待检查子树替换为一个多数类叶节点；若整棵树的验证准确率不下降，就保留该剪枝，否则恢复子树。计算各次候选剪枝后的验证准确率，画出或用清晰规则表示最终树。（8 points）
+
+4. 结合本题解释为什么预剪枝和后剪枝可能得到不同结果，并说明验证集与测试集在剪枝实验中的不同用途。（5 points）
+
+\noindent 提示：训练集共16个样本，验证集共10个样本。后剪枝被拒绝后，下一步仍以恢复后的树为基础。本题只需手算与分析，不要求另选数据集或实现剪枝算法。
+
+\textbf{\large 解:}
+\nopagebreak[4]
+\textbf{1. 用训练样本多数类确定叶节点预测。}
+根节点训练样本中负类 $7+2=9$、正类 $3+4=7$，故不划分时预测0。
+
+按 $A$ 划分后，$A=0$ 分支有7负3正，预测0；$A=1$ 分支有2负4正，预测1。继续按 $B$ 划分后的完整树为
+\[
+\boxed{\hat y=\begin{cases}
+0,& (A,B)=(0,0),\\
+1,& (A,B)=(0,1),\\
+1,& (A,B)=(1,0),\\
+0,& (A,B)=(1,1).
+\end{cases}}
+\]
+它也等价于 $A=B$ 时预测0、$A\ne B$ 时预测1。必须用训练集定类别，不能用验证集多数类替换。
+
+\textbf{2. 预剪枝：根节点划分被拒绝。}
+不划分时全预测0，验证集中负类共 $3+3=6$，故准确率 $6/10=60\%$。按 $A$ 划分后：$A=0$ 分支预测0，答对3个；$A=1$ 分支预测1，答对2个。故候选准确率为
+\[
+\frac{3+2}{10}=50\%<60\%.
+\]
+不满足严格提高，根节点不划分，算法无法再检查更深层的 $B$ 划分。最终预剪枝树是单个预测0的叶节点，验证准确率为60\%。
+
+\textbf{3. 后剪枝：三个候选剪枝全部被拒绝。}
+完整树对验证集四组样本均分类正确，初始准确率 $10/10=100\%$。按指定顺序逐次检查：
+\begin{center}
+\begin{tabular}{c|c|c|c|c}
+\toprule
+候选剪枝位置 & 替换叶类别 & 验证集正确数 & 候选准确率 & 决定\\
+\midrule
+$A=0$ 子树 & 0 & $3+2+3=8$ & $80\%$ & 拒绝，恢复\\
+$A=1$ 子树 & 1 & $3+2+2=7$ & $70\%$ & 拒绝，恢复\\
+根节点 & 0 & $3+3=6$ & $60\%$ & 拒绝，恢复\\
+\bottomrule
+\end{tabular}
+\end{center}
+每次均与当前树的100\%比较。第一步拒绝并恢复，所以第二步不是在已经剪掉 $A=0$ 的树上继续；第二步拒绝后同理恢复。因此最终保留第1问的完整两层树，验证准确率仍为100\%。
+
+\textbf{4. 两种结果不同的原因，以及数据集用途。}
+预剪枝只看眼前一次划分：按 $A$ 单独划分会从60\%降到50\%，因此提前停止，未能发现后续按 $B$ 划分可达到100\%。后剪枝先允许树充分生长，因而能评价完整的属性组合，再决定是否删去子树。这说明预剪枝可能因局部判断而欠拟合；本题后剪枝保留完整树并不表示后剪枝在所有任务中一定更优。
+
+训练集用于确定节点类别及学习模型；验证集用于选择保留或剪除哪些分支，属于模型选择；测试集应在方案确定后用于最终泛化评价，不参与剪枝决策。本题只提供训练集和验证集，因此100\%是\textbf{验证准确率}，不能宣称测试准确率或泛化性能也是100\%。
+
+
+\end{document}

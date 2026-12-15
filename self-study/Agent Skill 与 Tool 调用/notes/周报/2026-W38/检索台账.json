@@ -1,0 +1,21 @@
+{
+  "run_date": "2026-09-14",
+  "run_type": "manual_execution_of_weekly_workflow",
+  "automation_id": "agent-skill-tool",
+  "retrieval_window": {"from": "2025-09-14", "through": "2026-09-14", "kind": "initial_curated_baseline"},
+  "last_successful_search_date": "2026-09-14",
+  "search_exhaustive": false,
+  "stages_completed": ["collect", "select_and_fetch", "read", "teach", "archive"],
+  "experiments_reproduced": false,
+  "scheduler_trigger_verified": false,
+  "papers": [
+    {"id": "arxiv:2609.00549", "version": "v1", "title": "Skill Following: Evaluating Actual Skill Use in Retrieval-Enabled LLM Agents", "date": "2026-09-01", "status": "作者在 arXiv 自报 EMNLP 2026 Findings 录用；正式论文集未独立核实", "source": "https://arxiv.org/abs/2609.00549", "fulltext": "https://arxiv.org/html/2609.00549v1", "depth": "full_0_to_11", "completed": "2026-09-14", "follow_up": ["正式论文集状态", "Table 3 与 Table 11 统计口径", "官方代码与逐任务结果"]},
+    {"id": "iclr2026:92d3d2a9801211ca3693ccb2faa1316f", "version": "conference_pdf", "title": "ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models", "status": "ICLR 2026 正式论文集核实", "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/92d3d2a9801211ca3693ccb2faa1316f-Abstract-Conference.html", "code": "https://github.com/Fwibo/ToolWeaver", "depth": "targeted_fulltext_and_card", "completed": "2026-09-14", "follow_up": ["可选完整精读，不属于未交付阶段"]},
+    {"id": "doi:10.18653/v1/2026.acl-long.1707", "version": "conference_pdf", "title": "ARCHITECT: Uncertainty-Aware Dynamic Tool Learning via Causal Intervention for Open-World Agents", "date": "2026-07", "status": "ACL 2026 主会长文核实", "source": "https://aclanthology.org/2026.acl-long.1707/", "depth": "targeted_fulltext_and_card", "completed": "2026-09-14", "follow_up": ["官方实现与原始实验记录"]},
+    {"id": "arxiv:2504.11536", "conference_id": "iclr2026:4038c9208dfc22644c60ad39c24e5c53", "version": "conference_pdf", "title": "ReTool: Reinforcement Learning for Strategic Tool Use in LLMs", "first_preprint_date": "2025-04-15", "status": "ICLR 2026 正式论文集核实；不是本周首发", "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4038c9208dfc22644c60ad39c24e5c53-Abstract-Conference.html", "code": "https://github.com/ReTool-RL/ReTool", "depth": "targeted_fulltext_and_card", "completed": "2026-09-14", "follow_up": []},
+    {"id": "usenix:nsdi26:luo:316108", "version": "final_conference_pdf", "title": "Agentix: An Efficient Serving Engine for LLM Agents as General Programs", "date": "2026-05", "status": "NSDI 2026 正式会议页核实", "source": "https://www.usenix.org/conference/nsdi26/presentation/luo", "fulltext": "https://www.usenix.org/system/files/nsdi26-luo.pdf", "depth": "targeted_fulltext_and_card", "completed": "2026-09-14", "follow_up": ["官方实现位置"]}
+  ],
+  "next_topics": ["意图识别和消歧", "参数填充与调用请求正确性"],
+  "candidate_leads_not_yet_read": ["arxiv:2605.06978", "arxiv:2609.08327"],
+  "related_not_counted_as_weekly_new": ["arxiv:2602.12670", "arxiv:2305.16291"]
+}

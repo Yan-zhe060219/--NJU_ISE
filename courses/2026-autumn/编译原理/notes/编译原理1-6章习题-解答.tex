@@ -1,0 +1,665 @@
+\documentclass[UTF8,a4paper,11pt]{ctexart}
+\usepackage[margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,array,longtable,booktabs,enumitem,fancyhdr,xcolor,hyperref,tikz,listings,etoolbox,needspace}
+\usetikzlibrary{automata,positioning,arrows.meta,trees}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,pdftitle={编译原理第一至六章习题解答}}
+\setlength{\parindent}{2em}\setlength{\parskip}{4pt}
+\setlist{nosep,topsep=4pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{编译原理第一至六章习题解答}\fancyhead[R]{参考解答}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\lstset{basicstyle=\ttfamily\small,columns=fullflexible,keepspaces=true,breaklines=true,frame=single,framerule=.3pt,rulecolor=\color{gray!45},showstringspaces=false,aboveskip=7pt,belowskip=7pt}
+\newcommand{\eps}{\varepsilon}
+\BeforeBeginEnvironment{lstlisting}{\par\noindent\begin{minipage}{\linewidth}}
+\AfterEndEnvironment{lstlisting}{\end{minipage}\par}
+\newcommand{\ans}[1]{\Needspace{7\baselineskip}\subsection{问题 #1}}
+\newcommand{\code}[1]{\texttt{#1}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries 编译原理第一至六章习题解答}\\[8pt]
+{\large 推导、自动机、分析表与语法制导翻译}\\[6pt]
+2026 年 11 月 4 日
+\end{center}
+\noindent\textbf{题目来源：}同目录《编译原理1-6章习题.pdf》，共 9 页。本文按原题编号覆盖全部 17 道大题及各小问；原题保持不变。图中箭头及公式已对照原页核对。本文为独立推导的参考解答，非教师提供的标准答案。
+
+\noindent\textbf{记号约定：}$\eps$ 表示空串，$\#$ 表示输入结束符；自动机双圈为接受态。代码中临时变量和标号可一致重命名。三元式从 0 编号，$(i)$ 表示第 $i$ 条计算结果。源文件页码均指 PDF 物理页。
+\begingroup
+\small\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\newpage
+\section{第一章（原题第 1--2 页）}
+\ans{1.1}
+\begin{enumerate}[label=\arabic*.]
+\item \textbf{编译器与解释器。}编译器将源程序翻译为目标程序，目标程序随后由相应环境执行；解释器直接按源程序或其中间表示执行操作，通常不先输出独立的目标程序。编译通常把较多分析工作放在运行前，重复执行时可减少这些开销；解释通常便于交互和运行期观察。现实系统可同时采用编译、解释和即时编译，不能仅凭“执行速度”定义二者。
+\item \textbf{以汇编语言为输出。}可复用汇编器对指令编码、符号地址、伪指令和目标文件格式的处理，简化编译器后端；文本输出也便于检查、调试和与手写汇编衔接。汇编语言仍与目标体系结构相关，因此不能由此直接获得跨架构可移植性。
+\item \textbf{以 C 为目标语言。}可复用已有 C 编译器及其优化、目标平台和工具链支持；较容易调用 C 库和操作系统接口；生成程序也便于阅读和调试。实现时必须正确模拟源语言的类型、求值顺序、异常及内存语义，避免无意引入 C 的未定义行为。
+\item \textbf{汇编器的任务。}识别助记符、寄存器和操作数，检查指令格式；建立符号表并确定标号和数据地址，处理前向引用；将指令编码为机器码；处理数据定义、对齐和节等伪指令；生成目标文件、重定位信息和供链接器使用的符号信息，并报告汇编错误。
+\end{enumerate}
+
+\ans{1.2}
+按题意采用静态作用域：在某位置引用名字时，选择包围该位置的最内层同名声明。下表列出每项声明\textbf{实际可见的区域}；“$B_i$ 自身”不含其子块。若按词法范围定义作用域，则声明的范围延伸至所在块末尾，但其中一些子区域被同名内层声明遮蔽。
+\begin{center}
+\begin{tabular}{lll}\toprule
+声明所在块 & 声明 & 实际可见区域\\\midrule
+$B_1$ & $w$ & $B_1$ 自身、$B_2$ 自身\\
+$B_1$ & $x$ & $B_1$ 自身\\
+$B_1$ & $y$ & $B_1,B_2,B_3,B_4$ 自身\\
+$B_1$ & $z$ & $B_1,B_4$ 自身\\
+$B_2$ & $x$ & $B_2$ 自身\\
+$B_2$ & $z$ & $B_2,B_3$ 自身\\
+$B_3$ & $w$ & $B_3$\\
+$B_3$ & $x$ & $B_3$\\
+$B_4$ & $w$ & $B_4,B_5$ 自身\\
+$B_4$ & $x$ & $B_4,B_5$ 自身\\
+$B_5$ & $y$ & $B_5$\\
+$B_5$ & $z$ & $B_5$\\\bottomrule
+\end{tabular}
+\end{center}
+例如，$B_3$ 中的 $z$ 来自 $B_2$，$B_5$ 中的 $x$ 来自 $B_4$。兄弟块的声明互不影响。以上各区均从相应声明生效处计起。
+
+\ans{1.3}
+宏 \code{a} 是文本替换 \code{(x + 1)}，不是捕获全局变量的函数。在题目预期的执行环境下，输出为
+\begin{lstlisting}
+3
+2
+\end{lstlisting}
+\code{b()} 中 \code{x = a} 展开为 \code{x = (x + 1)}，使全局 $x$ 从 2 变为 3，随后输出 3。\code{c()} 中局部 $x=1$ 遮蔽全局 $x$；\code{printf} 中的宏展开引用这个局部 $x$，所以输出 2。原题的 \code{void main()} 及未展示头文件是教学简写；规范的可运行版本应包含 \code{stdio.h} 并使用 \code{int main(void)}。
+
+\newpage
+\section{第二章（原题第 2--3 页）}
+\ans{2.1}
+以下不仅给出二义性的字符串，还用括号树明确两种结构。括号树 $S(x_1,\ldots,x_k)$ 表示根为 $S$、有依次排列的子节点 $x_1,\ldots,x_k$，因此等价于语法分析树的文字画法。
+
+\subsubsection*{（1）$S\to0S1\mid01$}
+语言为 $\{0^n1^n\mid n\ge1\}$。基本式产生 01，每次使用递归式同时在两端增加一个 0 和一个 1；反过来，任意 $0^n1^n$ 均可递归 $n-1$ 次后使用基本式产生。
+
+文法\textbf{无二义性}。长度为 $2n$ 的串在 $n=1$ 时只能用 $S\to01$；在 $n>1$ 时根只能用 $S\to0S1$，内部递归到 $0^{n-1}1^{n-1}$，由归纳可知树唯一。
+
+\subsubsection*{（2）$S\to+SS\mid-SS\mid a$}
+语言为以 $a$ 为唯一操作数、$+$ 和 $-$ 为二元运算符的\textbf{合法前缀表达式串}。基本式给出操作数，另两式将两个表达式组成新表达式；任何这样的表达式也可按根运算符递归分解。
+
+文法\textbf{无二义性}。从左向右扫描时，初始待填表达式槽位数为 1；读二元运算符使槽位数加 1，读 $a$ 使其减 1。合法表达式的真前缀槽位数始终为正，到末尾才为 0。若根为运算符，则根后的第一个子表达式在其局部槽位数第一次归零时唯一结束，第二个子表达式随之唯一确定；递归得到唯一语法树。
+
+\subsubsection*{（3）$S\to S(S)S\mid\eps$}
+语言为所有正确配对、嵌套的圆括号串（含空串）。三个子串分别平衡时 $u(v)w$ 也平衡；反过来，每个非空平衡串都可按第一对匹配括号写成 $(v)w$，取左侧 $S\Rightarrow\eps$ 即可递归构造。
+
+文法\textbf{有二义性}。令 $e=S(\eps)$、$P=S(e,(,e,),e)$，则串 \code{()()} 有两棵树：
+\[
+T_1=S(e,(,e,),P),\qquad T_2=S(P,(,e,),e).
+\]
+$T_1$ 的根产生第一对括号，$T_2$ 的根产生第二对括号。两树叶子从左到右均为 \code{()()}。
+
+\subsubsection*{（4）$S\to aSbS\mid bSaS\mid\eps$}
+语言为 $\{w\in\{a,b\}^*\mid \#_a(w)=\#_b(w)\}$。每个产生式增加相同数目的 $a,b$。反向证明：若非空串以 $a$ 开头，令累计差 $\#a-\#b$ 第一次回到 0 的位置为某个 $b$，则 $w=aubv$，且 $u,v$ 的两类字符数相等；以 $b$ 开头同理，因此可对长度归纳。
+
+文法\textbf{有二义性}。仍令 $e=S(\eps)$。串 \code{abab} 对应
+\[
+\begin{aligned}
+T_1&=S(a,e,b,S(a,e,b,e)),\\
+T_2&=S(a,S(b,e,a,e),b,e).
+\end{aligned}
+\]
+第一棵将根的第二个 $S$ 展开为 \code{ab}；第二棵将根的第一个 $S$ 展开为 \code{ba}。根下两个 $S$ 的切分不同。
+
+\subsubsection*{（5）$S\to a\mid S+S\mid SS\mid S*\mid(S)$}
+语言是以字母 $a$ 为基本式、用并运算 $+$、隐式连接、后缀闭包 $*$ 和括号构成的\textbf{正则表达式的语法串}。这里描述的是“表达式写法”的集合，而不是这些表达式所表示的单词集合；文法没有提供 $\eps$ 或 $\varnothing$ 作为基本表达式。
+
+文法\textbf{有二义性}。令 $A=S(a)$，串 \code{a+a+a} 的两棵树为
+\[
+S(S(A,+,A),+,A),\qquad S(A,+,S(A,+,A)).
+\]
+两棵树分别对应左结合和右结合；文法本身没有规定优先级和结合性。
+
+\ans{2.2}
+为每个非终结符设置综合属性 $t$，值为前缀表达式字符串。记 $\Vert$ 为带适当空格的字符串连接，$digit.lexeme$ 为数字字符。所有动作放在产生式末尾，先获得子节点属性再计算父节点属性：
+\begin{center}\small
+\begin{tabular}{ll}\toprule
+产生式 & 末尾语义动作\\\midrule
+$expr\to expr_1+term$ & $expr.t:=\text{``+ ''}\Vert expr_1.t\Vert term.t$\\
+$expr\to expr_1-term$ & $expr.t:=\text{``- ''}\Vert expr_1.t\Vert term.t$\\
+$expr\to term$ & $expr.t:=term.t$\\
+$term\to term_1*factor$ & $term.t:=\text{``* ''}\Vert term_1.t\Vert factor.t$\\
+$term\to term_1/factor$ & $term.t:=\text{``/ ''}\Vert term_1.t\Vert factor.t$\\
+$term\to factor$ & $term.t:=factor.t$\\
+$factor\to digit$ & $factor.t:=digit.t$\\
+$factor\to(expr)$ & $factor.t:=expr.t$\\
+$digit\to d\quad(d=0,\ldots,9)$ & $digit.t:=d.lexeme$\\\bottomrule
+\end{tabular}\end{center}
+开始符号归约完成后输出 $expr.t$。不能只在算符归约时立刻打印算符，否则此时操作数已经被访问，不能自然得到前缀顺序。
+
+\noindent\textbf{输入 \code{9-5+2}：}文法使 $+$、$-$ 左结合，结构为 $(9-5)+2$，结果为 \code{+ - 9 5 2}。下图每个非终结符旁的方括号均为 $t$ 值。
+\begin{center}
+\begin{tikzpicture}[level distance=12mm,every node/.style={font=\footnotesize},level 1/.style={sibling distance=49mm},level 2/.style={sibling distance=24mm},level 3/.style={sibling distance=20mm}]
+\node {$expr[+\ {-}\ 9\ 5\ 2]$}
+ child {node {$expr[-\ 9\ 5]$}
+  child {node {$expr[9]$} child {node {$term[9]$} child {node {$factor[9]$} child {node {$digit[9]$} child {node {9}}}}}}
+  child {node {$-$}}
+  child {node {$term[5]$} child {node {$factor[5]$} child {node {$digit[5]$} child {node {5}}}}}}
+ child {node {$+$}}
+ child {node {$term[2]$} child {node {$factor[2]$} child {node {$digit[2]$} child {node {2}}}}};
+\end{tikzpicture}\end{center}
+
+\noindent\textbf{输入 \code{9-5*2}：}乘法先结合，结构为 $9-(5*2)$，结果为 \code{- 9 * 5 2}。
+\begin{center}
+\begin{tikzpicture}[level distance=12mm,every node/.style={font=\footnotesize},level 1/.style={sibling distance=48mm},level 2/.style={sibling distance=25mm}]
+\node {$expr[-\ 9\ *\ 5\ 2]$}
+ child {node {$expr[9]$} child {node {$term[9]$} child {node {$factor[9]$} child {node {$digit[9]$} child {node {9}}}}}}
+ child {node {$-$}}
+ child {node {$term[*\ 5\ 2]$}
+  child {node {$term[5]$} child {node {$factor[5]$} child {node {$digit[5]$} child {node {5}}}}}
+  child {node {$*$}}
+  child {node {$factor[2]$} child {node {$digit[2]$} child {node {2}}}}};
+\end{tikzpicture}\end{center}
+
+\ans{2.3}
+仿照原题的 \code{If} 类，假定 \code{emit} 输出指令、\code{rvalue()} 输出必要的求值代码并返回结果位置，\code{Stmt} 已有 \code{after} 字段：
+\begin{lstlisting}[language=Java]
+class For extends Stmt {
+    Expr init, test, step;
+    Stmt body;
+    int begin;
+
+    public For(Expr e1, Expr e2, Expr e3, Stmt s) {
+        init = e1; test = e2; step = e3; body = s;
+        begin = newlabel();
+        after = newlabel();
+    }
+
+    public void gen() {
+        init.rvalue();
+        emit(begin + ":");
+        Expr n = test.rvalue();
+        emit("ifFalse " + n.toString() + " goto " + after);
+        body.gen();
+        step.rvalue();
+        emit("goto " + begin);
+        emit(after + ":");
+    }
+}
+\end{lstlisting}
+执行顺序为初始化一次，然后反复执行“条件、循环体、递增”。以上针对题面三个表达式均存在、循环体不含另行定义的循环控制转移的情形。若语言还支持 \code{continue}，它必须跳到递增代码而不是条件处；\code{break} 跳到 \code{after}。若省略条件，则按真处理；省略初始化或递增则不生成对应代码。
+
+\ans{2.4}
+按题目采用的 C 条件语义，\textbf{零为假，非零为真}，无需专用布尔类型或布尔存储单元。
+\begin{lstlisting}
+// if (E) S
+t = <E 的求值结果>
+if t == 0 goto Lafter
+<S 的代码>
+Lafter:
+
+// if (E) S1 else S2
+t = <E 的求值结果>
+if t == 0 goto Lelse
+<S1 的代码>
+goto Lafter
+Lelse:
+<S2 的代码>
+Lafter:
+\end{lstlisting}
+关系表达式可直接生成 \code{if x < y goto Ltrue} 等条件跳转。对 \code{\&\&}、\code{||} 必须保持短路语义，对 \code{!} 交换真假出口；若需要把逻辑结果作为数值使用，再在两条分支上分别赋 1 和 0。
+
+\newpage
+\section{第三章（原题第 3--5 页）}
+\ans{3.1}
+字母表只有 $0,1$，且字符串非空，因此“不以 1 开头”等价于“以 0 开头”。再要求末尾为 11，得
+\[
+\boxed{0(0\mid1)^*11}.
+\]
+最短串为 011。构造 DFA 时先检查首字符，再记录当前尾部连续 1 的数量（0、1、至少 2）：
+\begin{center}\begin{tabular}{clcc}\toprule
+状态 & 含义 & 输入 0 & 输入 1\\\midrule
+$q_s$ & 尚未读取字符，初态 & $q_0$ & $q_d$\\
+$q_0$ & 已以 0 开头，末位为 0 & $q_0$ & $q_1$\\
+$q_1$ & 已以 0 开头，尾部恰有一个 1 & $q_0$ & $q_2$\\
+$q_2$ & 已以 0 开头，尾部至少两个 1，接受态 & $q_0$ & $q_2$\\
+$q_d$ & 首字符为 1，死状态 & $q_d$ & $q_d$\\\bottomrule
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}[>=Stealth,shorten >=1pt,node distance=24mm,on grid,auto,every state/.style={minimum size=9mm}]
+\node[state,initial] (s) {$q_s$};
+\node[state,right=of s] (0) {$q_0$};
+\node[state,right=of 0] (1) {$q_1$};
+\node[state,accepting,right=of 1] (2) {$q_2$};
+\node[state,below=of s] (d) {$q_d$};
+\path[->] (s) edge node {0} (0) edge node[left] {1} (d)
+ (0) edge[loop above] node {0} () edge node {1} (1)
+ (1) edge[bend left=22] node[below] {0} (0) edge node {1} (2)
+ (2) edge[loop above] node {1} () edge[bend left=40] node[below] {0} (0)
+ (d) edge[loop below] node {0,1} ();
+\end{tikzpicture}\end{center}
+每读一个 0，已通过首字符检查的状态都回到 $q_0$；只有读完后位于 $q_2$ 才接受。这一不变式证明 DFA 恰好识别所需语言。
+
+\ans{3.2}
+对照原题第 4 页图，初态为 $S$，唯一接受态为 $F$，边为
+\[
+S\xrightarrow a A,\quad A\xrightarrow b A,\quad A\xrightarrow b F,
+\quad F\xrightarrow a A,\quad A\xrightarrow a B,\quad B\xrightarrow a A.
+\]
+特别注意 $A\to F$ 标记为 $b$，$F\to A$ 标记为 $a$，二者不能读反。
+
+\textbf{（1）右线性正规文法。}每条边 $X\xrightarrow cY$ 对应 $X\to cY$，接受态增加空产生式，开始符号为 $S$：
+\[
+\boxed{S\to aA,\quad A\to bA\mid bF\mid aB,\quad B\to aA,\quad F\to aA\mid\eps.}
+\]
+
+\textbf{左线性正规文法。}反向读取路径：边 $X\xrightarrow cY$ 对应 $Y\to Xc$；以原接受态 $F$ 为开始符号，原初态 $S\to\eps$：
+\[
+\boxed{F\to Ab,\quad A\to Sa\mid Ab\mid Fa\mid Ba,\quad B\to Aa,\quad S\to\eps.}
+\]
+左线性推导把路径较早的字符不断补到左边，最终顺序仍是原路径顺序。例如 $F\Rightarrow Ab\Rightarrow Sab\Rightarrow ab$，并没有把语言反转。
+
+\textbf{（2）正则表达式。}起点先读 $a$ 到 $A$；从 $A$ 回到 $A$ 的基本回路分别为自环 $b$、经 $B$ 的 $aa$ 和经 $F$ 的 $ba$；最后读 $b$ 到 $F$ 停止，故
+\[
+\boxed{a(b\mid aa\mid ba)^*b}.
+\]
+以最终一次到达 $F$ 的边切分任意接受路径，即可得到上述分解。
+
+\ans{3.3}
+\subsubsection*{（1）Thompson 构造}
+对 $a(b\mid ab)^*$：分别构造三个基本字符片段（前导 $a$、分支 $b$、分支 $ab$），用 $\eps$ 边实现连接、并和闭包。以下是一套保留连接 $\eps$ 边的 Thompson NFA。初态 $q_0$，接受态 $q_{11}$；表中列出的边以外均不存在。
+\begin{center}\begin{tabular}{cccc}\toprule
+状态 & $a$ & $b$ & $\eps$\\\midrule
+0 & $\{1\}$ & $\varnothing$ & $\varnothing$\\
+1 & $\varnothing$ & $\varnothing$ & $\{2\}$\\
+2 & $\varnothing$ & $\varnothing$ & $\{3,11\}$\\
+3 & $\varnothing$ & $\varnothing$ & $\{4,6\}$\\
+4 & $\varnothing$ & $\{5\}$ & $\varnothing$\\
+5 & $\varnothing$ & $\varnothing$ & $\{10\}$\\
+6 & $\{7\}$ & $\varnothing$ & $\varnothing$\\
+7 & $\varnothing$ & $\varnothing$ & $\{8\}$\\
+8 & $\varnothing$ & $\{9\}$ & $\varnothing$\\
+9 & $\varnothing$ & $\varnothing$ & $\{10\}$\\
+10 & $\varnothing$ & $\varnothing$ & $\{3,11\}$\\
+11 & $\varnothing$ & $\varnothing$ & $\varnothing$\\\bottomrule
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}[>=Stealth,scale=.83,transform shape,every state/.style={minimum size=7mm,font=\small},auto]
+\node[state,initial] (0) at (0,0) {0};\node[state] (1) at (1.5,0) {1};\node[state] (2) at (3,0) {2};
+\node[state] (3) at (4.5,0) {3};\node[state] (4) at (6,1.3) {4};\node[state] (5) at (9,1.3) {5};
+\node[state] (6) at (6,-1.3) {6};\node[state] (7) at (7.5,-1.3) {7};\node[state] (8) at (9,-1.3) {8};\node[state] (9) at (10.5,-1.3) {9};
+\node[state] (10) at (12,0) {10};\node[state,accepting] (11) at (13.5,0) {11};
+\path[->] (0) edge node {$a$} (1) (1) edge node {$\eps$} (2) (2) edge node {$\eps$} (3)
+ (3) edge node {$\eps$} (4) edge node[below] {$\eps$} (6) (4) edge node {$b$} (5) (5) edge node {$\eps$} (10)
+ (6) edge node {$a$} (7) (7) edge node {$\eps$} (8) (8) edge node {$b$} (9) (9) edge node[below] {$\eps$} (10)
+ (10) edge node {$\eps$} (11)
+ (2) edge[bend left=45] node {$\eps$} (11)
+ (10) edge[bend left=30] node[below] {$\eps$} (3);
+\end{tikzpicture}\end{center}
+
+\subsubsection*{（2）子集构造}
+初态为 $\eps\text{-closure}(\{0\})=\{0\}$。对每个集合 $T$ 和字符 $c$ 计算 $\eps\text{-closure}(move(T,c))$，直到没有新集合。结果如下，星号表示包含 NFA 接受态 11：
+\begin{center}\small\begin{tabular}{llcc}\toprule
+NFA 状态集合 & DFA 状态 & 输入 $a$ & 输入 $b$\\\midrule
+$\{0\}$ & $A$（初态） & $B$ & $Z$\\
+$\{1,2,3,4,6,11\}$ & $B^*$ & $D$ & $C$\\
+$\{3,4,5,6,10,11\}$ & $C^*$ & $D$ & $C$\\
+$\{7,8\}$ & $D$ & $Z$ & $E$\\
+$\{3,4,6,9,10,11\}$ & $E^*$ & $D$ & $C$\\
+$\varnothing$ & $Z$ & $Z$ & $Z$\\\bottomrule
+\end{tabular}\end{center}
+例如 $move(B,b)=\{5\}$，其闭包为 $C$；$move(D,b)=\{9\}$，其闭包为 $E$。保留 $Z$ 使转移函数对每个状态、每个字符都有定义。
+
+\subsubsection*{（3）最小化 DFA}
+先分接受与非接受状态。$B,C,E$ 的转移均落在相同等价类，可合并为 $V$。另外三个状态 $A,D,Z$ 两两可区分：$A$ 与 $D$ 用后缀 $a$，$D$ 与 $Z$ 用后缀 $b$，$A$ 与 $Z$ 用后缀 $a$。最终四个状态：
+\begin{center}\begin{tabular}{ccc}\toprule
+状态 & $a$ & $b$\\\midrule
+$U=\{A\}$（初态） & $V$ & $Z$\\
+$V=\{B,C,E\}$（接受态） & $W$ & $V$\\
+$W=\{D\}$ & $Z$ & $V$\\
+$Z$（死状态） & $Z$ & $Z$\\\bottomrule
+\end{tabular}\end{center}
+\begin{center}\begin{tikzpicture}[>=Stealth,node distance=25mm,on grid,auto]
+\node[state,initial] (u) {$U$};\node[state,accepting,right=of u] (v) {$V$};\node[state,right=of v] (w) {$W$};\node[state,below=of v] (z) {$Z$};
+\path[->] (u) edge node {$a$} (v) edge node[below left] {$b$} (z)
+ (v) edge[loop above] node {$b$} () edge[bend left=20] node {$a$} (w)
+ (w) edge[bend left=20] node {$b$} (v) edge node[below right] {$a$} (z)
+ (z) edge[loop below] node {$a,b$} ();
+\end{tikzpicture}\end{center}
+
+\subsubsection*{（4）等价上下文无关文法}
+开始符号为 $S$，可直接按重复块构造：
+\[
+\boxed{S\to aR,\qquad R\to bR\mid abR\mid\eps.}
+\]
+先生成前导 $a$，再重复生成 $b$ 或 $ab$；该右线性文法也属于上下文无关文法。
+
+\newpage
+\section{第四章（原题第 5--6 页）}
+\ans{4.1}
+\textbf{（1）原文法最左推导：}
+\[
+D\Rightarrow TL\Rightarrow int\ L\Rightarrow int\ L,id
+\Rightarrow int\ id,id.
+\]
+每一步都替换当前最左非终结符，第三步先用 $L\to L,id$。
+
+\textbf{（2）消除直接左递归：}
+\[
+D\to TL,\quad T\to int\mid char,\quad
+L\to id\ L',\quad L'\to ,id\ L'\mid\eps.
+\]
+
+\textbf{（3）FIRST、FOLLOW 集：}
+\begin{center}\begin{tabular}{ccc}\toprule
+非终结符 & FIRST & FOLLOW\\\midrule
+$D$ & $\{int,char\}$ & $\{\#\}$\\
+$T$ & $\{int,char\}$ & $\{id\}$\\
+$L$ & $\{id\}$ & $\{\#\}$\\
+$L'$ & $\{\texttt{,},\eps\}$ & $\{\#\}$\\\bottomrule
+\end{tabular}\end{center}
+由 $D\to TL$，$T$ 后面只能先出现 $id$，而 $L$ 继承 $D$ 的 FOLLOW。由 $L\to idL'$，$L'$ 再继承 $L$ 的 FOLLOW。注意以上是\textbf{消除左递归后的文法}，不能混用原文法中 $FOLLOW(L)$ 所含的逗号。
+
+\textbf{（4）LL(1) 分析表：}空格均为出错项。
+\begin{center}\small\begin{tabular}{c|ccccc}\toprule
+ & $int$ & $char$ & $id$ & \code{,} & $\#$\\\midrule
+$D$ & $D\to TL$ & $D\to TL$ & & & \\
+$T$ & $T\to int$ & $T\to char$ & & & \\
+$L$ & & & $L\to idL'$ & & \\
+$L'$ & & & & $L'\to ,idL'$ & $L'\to\eps$\\\bottomrule
+\end{tabular}\end{center}
+每个表项最多一个产生式，因此该改写后的文法是 LL(1) 文法。
+
+\textbf{（5）分析过程：}约定栈顶在\textbf{左侧}，匹配终结符时弹栈并读入下一个符号。
+\begin{center}\begin{tabular}{lll}\toprule
+分析栈 & 剩余输入 & 动作\\\midrule
+$D\ \#$ & $int\ id,id\ \#$ & $D\to TL$\\
+$T\ L\ \#$ & $int\ id,id\ \#$ & $T\to int$\\
+$int\ L\ \#$ & $int\ id,id\ \#$ & 匹配 $int$\\
+$L\ \#$ & $id,id\ \#$ & $L\to idL'$\\
+$id\ L'\ \#$ & $id,id\ \#$ & 匹配 $id$\\
+$L'\ \#$ & $,id\ \#$ & $L'\to ,idL'$\\
+$,\ id\ L'\ \#$ & $,id\ \#$ & 匹配逗号\\
+$id\ L'\ \#$ & $id\ \#$ & 匹配 $id$\\
+$L'\ \#$ & $\#$ & $L'\to\eps$\\
+$\#$ & $\#$ & 接受\\\bottomrule
+\end{tabular}\end{center}
+
+\ans{4.2}
+给产生式编号：$(0)\ S'\to S$，$(1)\ S\to S(S)$，$(2)\ S\to\eps$。空产生式的完整项目写作 $S\to\boldsymbol{\cdot}$。
+
+\textbf{（1）LR(0) 项目集规范族：}
+\[
+\begin{aligned}
+I_0={}&\{S'\to\cdot S,\ S\to\cdot S(S),\ S\to\cdot\},\\
+I_1={}&\{S'\to S\cdot,\ S\to S\cdot(S)\},\\
+I_2={}&\{S\to S(\cdot S),\ S\to\cdot S(S),\ S\to\cdot\},\\
+I_3={}&\{S\to S(S\cdot),\ S\to S\cdot(S)\},\\
+I_4={}&\{S\to S(S)\cdot\}.
+\end{aligned}
+\]
+所有非空 GOTO 为
+\[
+goto(I_0,S)=I_1,\quad goto(I_1,\texttt{(})=I_2,\quad
+goto(I_2,S)=I_3,\quad goto(I_3,\texttt{(})=I_2,\quad
+goto(I_3,\texttt{)})=I_4.
+\]
+\begin{center}\begin{tikzpicture}[>=Stealth,node distance=25mm,on grid,auto]
+\node[state,initial] (0) {$I_0$};\node[state,right=of 0] (1) {$I_1$};\node[state,right=of 1] (2) {$I_2$};\node[state,right=of 2] (3) {$I_3$};\node[state,right=of 3] (4) {$I_4$};
+\path[->] (0) edge node {$S$} (1) (1) edge node {(} (2)
+ (2) edge[bend left=18] node {$S$} (3)
+ (3) edge[bend left=18] node {(} (2) edge node {)} (4);
+\end{tikzpicture}\end{center}
+
+\textbf{（2）判断：该文法是 LR(0) 文法，因此也是 SLR(1) 文法。}
+$I_0,I_2$ 虽然包含 $S\to\cdot$，但同一状态中没有可移进\textbf{终结符}的项目；点后是 $S$ 的项目只产生 GOTO，不构成移进/归约冲突。$I_4$ 只有一个归约项目。$I_1$ 仅在结束符上接受，在左括号上移进，亦无冲突。
+
+为便于核对，LR(0) 表如下，$r_2$ 表示用 $S\to\eps$ 归约，$r_1$ 表示用 $S\to S(S)$ 归约：
+\begin{center}\begin{tabular}{c|ccc|c}\toprule
+状态 & ( & ) & $\#$ & GOTO $S$\\\midrule
+0 & $r_2$ & $r_2$ & $r_2$ & 1\\
+1 & $s_2$ & & acc & \\
+2 & $r_2$ & $r_2$ & $r_2$ & 3\\
+3 & $s_2$ & $s_4$ & & \\
+4 & $r_1$ & $r_1$ & $r_1$ & \\\bottomrule
+\end{tabular}\end{center}
+在 SLR(1) 中 $FOLLOW(S)=\{\texttt{(},\texttt{)},\#\}$，得到的归约项位置相同。
+
+\newpage
+\section{第五章（原题第 6 页）}
+\ans{5.1}
+给每个非终结符设置综合属性 $n$，表示其生成子串中终结符 $a$ 的个数。加开始产生式 $S_0\to A$，仅在全部识别完成后打印：
+\begin{center}\begin{tabular}{ll}\toprule
+产生式 & 语义规则\\\midrule
+$S_0\to A$ & $print(A.n)$\\
+$A\to Ba$ & $A.n:=B.n+1$\\
+$B\to dab$ & $B.n:=1$\\
+$B\to Cb$ & $B.n:=C.n$\\
+$C\to cB$ & $C.n:=B.n$\\
+$C\to Ac$ & $C.n:=A.n$\\\bottomrule
+\end{tabular}\end{center}
+非终结符属性按语法树实例区分，递归产生式不会造成同一个节点的循环依赖；所有规则均从子节点综合到父节点，属于 S 属性定义。不能把 $B\to dab$ 的常数误写为 0，因为终结符串 \code{dab} 中含一个 $a$。
+
+例如 $A\Rightarrow Ba\Rightarrow daba$，$B.n=1$，$A.n=2$，输出 2；另一例 $A\Rightarrow Ba\Rightarrow Cba\Rightarrow Acba\Rightarrow Bacba\Rightarrow dabacba$，共 3 个 $a$，属性也得到 3。
+
+\ans{5.2}
+使用综合属性 $val$ 和 $len$：分别表示当前非终结符生成的二进制串的数值与长度。若串为 $b\beta$，则
+\[
+value(b\beta)=b\,2^{|\beta|}+value(\beta).
+\]
+只新增 $S\to D$，不修改题目原有产生式，动作均位于右部末尾：
+\begin{center}\small\begin{tabular}{ll}\toprule
+带下标以区分节点的产生式 & 语义动作\\\midrule
+$S\to D$ & $print(D.val)$\\
+$D\to\eps$ & $D.val:=0;\quad D.len:=0$\\
+$D\to0D_1$ & $D.val:=D_1.val;\quad D.len:=D_1.len+1$\\
+$D\to1E$ & $D.val:=2^{E.len}+E.val;\quad D.len:=E.len+1$\\
+$E\to0F$ & $E.val:=F.val;\quad E.len:=F.len+1$\\
+$E\to1D$ & $E.val:=2^{D.len}+D.val;\quad E.len:=D.len+1$\\
+$F\to0E$ & $F.val:=E.val;\quad F.len:=E.len+1$\\
+$F\to1F_1$ & $F.val:=2^{F_1.len}+F_1.val;\quad F.len:=F_1.len+1$\\\bottomrule
+\end{tabular}\end{center}
+该翻译方案可在归约时自底向上计算。空串通过 $D\to\eps$ 得到并输出 0；前导零只增加长度，不改变数值。这里只对原文法接受的输入打印结果，语法错误的串不能当作成功翻译。
+
+\textbf{验算：}$D\Rightarrow1E\Rightarrow10F\Rightarrow100E\Rightarrow1001D\Rightarrow1001$。从最内层空串开始，各层 $(len,val)$ 依次为
+\[
+(0,0)\to(1,1)\to(2,1)\to(3,1)\to(4,9),
+\]
+所以输入 \code{1001} 输出 9。输入 \code{11} 由 $D\Rightarrow1E\Rightarrow11D\Rightarrow11$ 接受，输出 3。
+
+\newpage
+\section{第六章（原题第 6--9 页）}
+\ans{6.1}
+按原语句顺序生成\textbf{未优化}中间代码，保留每次出现的 $c*d$，避免混淆表达式求值和变量更新：
+\begin{lstlisting}
+t1 = c * d
+t2 = b + t1
+a = t2
+t3 = c * d
+t4 = b - t3
+b = t4
+t5 = a * b
+t6 = c * d
+t7 = t5 + t6
+d = t7
+\end{lstlisting}
+第三条源语句中 $a,b$ 已更新，$c*d$ 中的 $d$ 仍是更新前的值；只有最后一条赋值才更新 $d$。
+
+\textbf{四元式}采用 $(op,arg_1,arg_2,result)$，单目赋值的第二个参数记为 $-$：
+\begin{center}\begin{tabular}{rcccc}\toprule
+序号 & $op$ & $arg_1$ & $arg_2$ & $result$\\\midrule
+0 & * & c & d & t1\\
+1 & + & b & t1 & t2\\
+2 & := & t2 & $-$ & a\\
+3 & * & c & d & t3\\
+4 & - & b & t3 & t4\\
+5 & := & t4 & $-$ & b\\
+6 & * & a & b & t5\\
+7 & * & c & d & t6\\
+8 & + & t5 & t6 & t7\\
+9 & := & t7 & $-$ & d\\\bottomrule
+\end{tabular}\end{center}
+\textbf{三元式}采用 $(op,arg_1,arg_2)$。对赋值约定 $(\mathord{:=},\text{值},\text{目的变量})$；$(i)$ 为计算结果引用，不是变量名：
+\begin{center}\begin{tabular}{rccc}\toprule
+序号 & $op$ & $arg_1$ & $arg_2$\\\midrule
+0 & * & c & d\\
+1 & + & b & (0)\\
+2 & := & (1) & a\\
+3 & * & c & d\\
+4 & - & b & (3)\\
+5 & := & (4) & b\\
+6 & * & a & b\\
+7 & * & c & d\\
+8 & + & (6) & (7)\\
+9 & := & (8) & d\\\bottomrule
+\end{tabular}\end{center}
+不同教材对赋值三元式两个参数的排放可能相反，只要先声明约定并全篇一致即可。这里保留赋值操作，保证后续对 $a,b$ 的读取看到新值。
+
+\ans{6.2}
+\subsubsection*{（1）for 产生式的语义动作}
+题面为
+\[
+S\to for(S_1;E;S_2)S_3.
+\]
+$S_1$ 是初始化，$S_2$ 是递增，$S_3$ 是循环体。令 $S.next$ 为循环结束后首条代码的标号；再设 $S.test$、$S.body$、$S.step$ 分别为条件、循环体和递增入口。以下给出按\textbf{代码属性拼接}组织的语法制导翻译方案。动作在对应子节点被处理前设置继承属性，末尾再拼接代码：
+\begin{lstlisting}
+S -> for (
+  { S.test = newlabel;
+    S.body = newlabel;
+    S.step = newlabel;
+    S1.next = S.test; }
+  S1 ;
+  { E.true = S.body;
+    E.false = S.next; }
+  E ;
+  { S2.next = S.test; }
+  S2 )
+  { S3.next = S.step; }
+  S3
+  { S.code = S1.code
+          || gen(S.test ':') || E.code
+          || gen(S.body ':') || S3.code
+          || gen(S.step ':') || S2.code
+          || gen('goto' S.test); }
+\end{lstlisting}
+对赋值产生式保留题给规则，赋值结束自然落入下一段；$S_i.next$ 表示其后继标号，但赋值规则不强制生成额外跳转。对嵌套 for，内层条件的假出口使用继承的 $S_i.next$，由外层在恰当位置定义标号。整个程序的包装规则可写为
+\[
+S_0\to\{S.next:=newlabel\}\ S\
+\{S_0.code:=S.code\Vert gen(S.next\ \text{``:''})\}.
+\]
+这里 $S_0$ 仅表示外部启动/收尾约定，不是修改题目要求的 for 右部。
+
+\textbf{为什么要拼接而不能直接依源次序输出？}源程序里递增 $S_2$ 出现在循环体 $S_3$ 前，运行次序却必须是 $S_3$ 再 $S_2$。题目已有 $S.code$ 等属性，因此可先保存各部分代码，最终按实际控制流排列。上述 $gen$ 构造代码片段，$\Vert$ 连接片段。
+
+\subsubsection*{（2）具体三地址代码}
+给条件入口 $Ltest$、循环体入口 $Lbody$、递增入口 $Lstep$、退出入口 $Lexit$。短路表达式使用 $Lright$ 作为左侧 \code{a < b} 为假时的入口，$Land$ 作为 \code{c < d} 为真时的入口：
+\begin{lstlisting}
+t1 = 0
+a = t1
+Ltest:
+if a < b goto Lbody
+goto Lright
+Lright:
+if c < d goto Land
+goto Lexit
+Land:
+if e > f goto Lbody
+goto Lexit
+Lbody:
+t2 = 10
+b = t2
+Lstep:
+t3 = 1
+t4 = a + t3
+a = t4
+goto Ltest
+Lexit:
+\end{lstlisting}
+保留 $t1,t2,t3$ 是因为题给 $E\to num$ 明确要求先将常数赋给新临时变量。\code{a < b} 为真时跳过整个右部；否则先检查 \code{c < d}，只有它为真才检查 \code{e > f}。条件入口位于初始化之后，回边不会重新执行 \code{a = 0}。\code{\#} 为输入结束标记，不生成运算指令。
+
+\ans{6.3}
+采用题目允许的标记非终结符 $M,N$，给出真正按\textbf{单遍扫描、边分析边输出}组织的回填方案。每个关系表达式始终生成一条条件跳转和一条无条件跳转，不做跳转删除。
+
+\subsubsection*{标记、指令与属性约定}
+\begin{lstlisting}
+M -> epsilon
+    { M.inst = nextinst; }
+
+N -> epsilon
+    { N.nextlist = makelist(nextinst);
+      emit("goto _"); }
+\end{lstlisting}
+\code{emit} 输出指令并使 \code{nextinst} 加 1。\code{backpatch(p,i)} 将链表 $p$ 中指令的未知目标填为 $i$；\code{merge} 合并链表；空链表记为 \code{empty}。标记下标只用于区分同一产生式中不同的 $M,N$ 实例，没有增加其他非终结符种类。
+
+\subsubsection*{语句序列 $L$}
+\begin{lstlisting}
+L -> S
+    { L.nextlist = S.nextlist; }
+
+L -> L1 M S
+    { backpatch(L1.nextlist, M.inst);
+      L.nextlist = S.nextlist; }
+\end{lstlisting}
+前一个语句尚未确定的出口接到后一个语句的入口。若前一语句为普通赋值，则自然顺序落入下一条代码，其 \code{nextlist} 可以为空。
+
+\subsubsection*{语句 $S$}
+\begin{lstlisting}
+S -> A
+    { S.nextlist = empty; }
+
+S -> if ( B ) M1 L N M2 E endif
+    { backpatch(B.truelist, M1.inst);
+      backpatch(B.falselist, M2.inst);
+      S.nextlist = merge(L.nextlist,
+                         merge(N.nextlist, E.nextlist)); }
+\end{lstlisting}
+$A$ 与 $X$ 的常规赋值/表达式求值代码按题意由其既有翻译提供。$S\to A$ 默认赋值正常顺序完成，没有待回填的控制出口。
+
+\textbf{关键：}$N$ 必须置于 then 分支 $L$ 后、后续 $E$ 前。它生成“成功分支执行后跳过后续 else/elif”的无条件跳转；$M_2$ 放在该跳转之后，因此条件为假时不会错误执行这条跳出指令。
+
+\subsubsection*{后续分支 $E$}
+\begin{lstlisting}
+E -> epsilon
+    { E.nextlist = empty; }
+
+E -> else L
+    { E.nextlist = L.nextlist; }
+
+E -> elif ( B ) M1 L N M2 E1
+    { backpatch(B.truelist, M1.inst);
+      backpatch(B.falselist, M2.inst);
+      E.nextlist = merge(L.nextlist,
+                         merge(N.nextlist, E1.nextlist)); }
+\end{lstlisting}
+若 $E\to\eps$，前一条件的假出口已被填到 $M_2.inst$，它正好指向该条件结构之后的位置；该位置可以暂时尚未输出指令。如果后续还有语句，它就是下一语句的入口；如果整个输入结束，它就是结束位置。
+
+若 $E\to else\ L$，前一条件为假直接进入 else。若 $E\to elif\cdots$，前一条件为假进入下一次关系测试；当前分支为真则执行 $L$，再由 $N$ 跳过余下分支。$L$ 中可能存在嵌套条件语句，其待决出口也必须一并合并，不能只保留 $N.nextlist$。
+
+\subsubsection*{关系表达式 $B$ 与结束处理}
+\begin{lstlisting}
+B -> X1 R X2
+    { B.truelist = makelist(nextinst);
+      B.falselist = makelist(nextinst + 1);
+      emit("if " + X1.place + " " + R.op
+                 + " " + X2.place + " goto _");
+      emit("goto _"); }
+\end{lstlisting}
+关系测试动作在两个表达式的求值代码之后执行，因此 \code{nextinst} 指向测试指令本身。输入分析成功后，在驱动程序中执行
+\begin{lstlisting}
+backpatch(L.nextlist, nextinst);
+emit("halt");
+\end{lstlisting}
+这只是结束回填动作，没有新增文法非终结符。若程序需要接续其他代码，可把这些出口填到接续入口，省去 \code{halt}。
+
+\subsubsection*{小例子验算：保留所有跳转}
+取合法输入 \code{if(x<y) A1 elif(u<v) A2 else A3 endif}，其中每个 $A_i$ 暂按一条赋值指令计，起始编号为 0。以上方案得到：
+\begin{lstlisting}
+0: if x < y goto 2
+1: goto 4
+2: A1
+3: goto 9
+4: if u < v goto 6
+5: goto 8
+6: A2
+7: goto 9
+8: A3
+9: halt
+\end{lstlisting}
+第一个 $B$ 的真/假链分别回填为 2、4，第二个回填为 6、8。两条 $N$ 的出口 3、7 合并后回填为 9。无 else 的 \code{if(x<y) A1 endif} 仍输出两条关系跳转和一条 $N$ 跳转：
+\begin{lstlisting}
+0: if x < y goto 2
+1: goto 4
+2: A1
+3: goto 4
+4: halt
+\end{lstlisting}
+即使第 3 条指令目标是紧邻的第 4 条，也仍保留，满足题目“不省略跳转”的要求。所有动作只依赖已经分析的子树属性或当前指令编号，未知目标通过链表延后回填，因此支持单遍翻译。
+\end{document}

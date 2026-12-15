@@ -1,0 +1,41 @@
+{
+  "original_tasks": 307,
+  "audited_execution_blocks": 314,
+  "daily_pages": 24,
+  "blank_forms": 24,
+  "minutes": 10350,
+  "all_ids_dates_and_minutes_preserved": true,
+  "every_block_timing_sums": true,
+  "course_notes_checked": 31,
+  "categories": {
+    "词汇": 32,
+    "指定任务": 20,
+    "跟读": 30,
+    "课程笔记": 14,
+    "听力首练": 14,
+    "阅读首练": 15,
+    "回忆记录": 32,
+    "Ideas": 25,
+    "专业词汇": 25,
+    "句型": 25,
+    "Task1": 7,
+    "外教": 10,
+    "口语自练": 16,
+    "Task2": 5,
+    "定向复盘": 24,
+    "轻复习": 5,
+    "完整模考": 3,
+    "阶段检查": 2,
+    "考试准备": 3
+  },
+  "local_links_checked": 1025,
+  "broken_links": [],
+  "no_learning_completion_added": true,
+  "known_limits": [
+    "外教未预约",
+    "扫描PDF未全文OCR校验",
+    "音频仅核文件，未逐段听辨",
+    "执行持续性未验证"
+  ],
+  "git": "外层Git目录不可访问，未完成Git差异核对，未提交。"
+}

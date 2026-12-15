@@ -1,0 +1,16 @@
+{
+  "status": "structural_checks_passed",
+  "date": "2026-10-27",
+  "days": 32,
+  "unique_tasks": 258,
+  "course_first_pass": 31,
+  "original_tasks_mapped": 62,
+  "tutor_proposals": 10,
+  "tutor_actual_bookings_verified": 0,
+  "core_minutes": 9670,
+  "local_links_checked": 1171,
+  "broken_local_links": [],
+  "assessment": "not_real_world_or_semantic_acceptance",
+  "git_diff_verified": false,
+  "global_scheduler_integrated": false
+}

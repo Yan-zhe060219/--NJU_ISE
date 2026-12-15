@@ -1,0 +1,16 @@
+{
+  "run_date": "2026-09-21",
+  "automation_id": "agent-skill-tool-2",
+  "retrieval_window": {"from": "2026-09-14", "through": "2026-09-21", "kind": "incremental_since_2026-W38"},
+  "last_successful_search_date": "2026-09-21",
+  "search_exhaustive": false,
+  "sources": ["arXiv abstract and HTML full text", "OpenReview search used only as a lead"],
+  "queries": ["site:arxiv.org/abs/2609 skill LLM agents evaluation", "site:arxiv.org/abs/2609 tool retrieval agents", "LLM agent tool selection after:2026-09-14", "LLM agent tool use after:2026-09-14"],
+  "papers": [
+    {"id": "arxiv:2609.16268", "version": "v1", "title": "Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act", "date": "2026-09-14", "status": "arXiv preprint; no venue verified", "priority": "P1/P2", "selected": true, "reason": "direct paired evaluation of necessary versus cue-triggered tool selection", "fulltext": "arXiv HTML checked; PDF not yet archived", "reading": "abstract, §1-5.3, Table 1-2, §7"},
+    {"id": "arxiv:2609.19425", "version": "v1", "title": "Closed-World Resolution Against Tool Hallucination in LLM Agents", "date": "2026-09-16", "status": "arXiv preprint; no venue verified", "priority": "P2/P3", "selected": true, "reason": "directly treats generated call validity before execution and MCP failure surface", "fulltext": "arXiv HTML checked; PDF not yet archived", "reading": "abstract, §I-VI, §X"},
+    {"id": "arxiv:2609.15066", "version": "v1", "title": "Salesforce Koa: An Enterprise Language Model for Agentic Tool Use", "date": "2026-09-14", "status": "arXiv preprint; no venue verified", "priority": "P2", "selected": true, "reason": "workflow-specification-driven multi-turn tool-call training with execution-grounded reward", "fulltext": "arXiv HTML checked; PDF not yet archived", "reading": "abstract, §1-4, Table 1, Appendix A/C"},
+    {"id": "arxiv:2609.08327", "version": "v1", "title": "Tool Retrievers Are Underestimated: Annotation Expansion Reveals True Capability", "date": "2026-09-08", "selected": false, "reason": "already logged as W38 lead and predates incremental window; no important version update verified"}
+  ],
+  "token_usage": {"input": "未提供", "cached_input": "未提供", "output": "未提供", "reasoning": "未提供"}
+}

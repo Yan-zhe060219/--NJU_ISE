@@ -1,0 +1,30 @@
+{
+  "week": "2026-W44",
+  "automation_id": "agent-skill-tool-2",
+  "run_date": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "search_range": {"from": "2026-10-19T08:57:04+08:00", "to": "2026-10-26", "basis": "上次自动化运行时间与 W43 最后成功检索日期；按标识和版本排重"},
+  "last_successful_search_range": {"from": "2026-10-19T08:57:04+08:00", "to": "2026-10-26", "completed": true},
+  "search_exhaustive": false,
+  "queries": [
+    "site:arxiv.org/abs/2610 agent skill evaluation tool use October 20-23 2026",
+    "site:arxiv.org/abs/2610 tool retrieval LLM agents October 2026",
+    "arxiv October 20-23 2026 agent skills tool selection",
+    "arxiv 2610 skill retrieval agent October 2026"
+  ],
+  "sources_summary": "网页搜索只发现候选；入选的日期、版本、摘要与引言/方法/结果/局限来自 arXiv 官方摘要和完整 HTML，PDF 从 arXiv 官方站下载。未查付费数据库。",
+  "deduplication": {"checked_against": ["2026-W38", "2026-W39", "2026-W40", "2026-W41", "2026-W42", "2026-W43"], "keys": ["DOI", "arXiv ID", "title", "version"], "selected_duplicates_found": []},
+  "selected": [
+    {"id": "arXiv:2610.26995", "version": "v1", "date": "2026-10-19", "title": "SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents", "status": "arXiv 预印本；正式录用未核实", "priority": "P0/P1；优先读", "reason": "联合研究 Skill 选择、依赖组合、成功轨迹复用和执行反馈", "fulltext": "官方 PDF 已归档；2467011 字节，%PDF- 文件头已核验", "reading": "摘要、引言、方法概览、实验设置、表 1–2、局限推断；未精读或复现"},
+    {"id": "arXiv:2610.31483", "version": "v1", "date": "2026-10-22", "title": "Training Small Language Models for Transferable Tool Selection", "status": "arXiv 预印本；正式录用未核实", "priority": "P1；备选", "reason": "任务拆解、Tool 检索与选中形成可检验的单个流程", "fulltext": "官方 PDF 已归档；729823 字节，%PDF- 文件头已核验", "reading": "摘要、引言、方法、表 1、迁移结果、结论；未精读或复现"},
+    {"id": "arXiv:2610.30867", "version": "v1", "date": "2026-10-22", "title": "Separate Field Scoring Protects Unused Tools When Agents Pool Tool-Use Experience", "status": "arXiv 预印本；正式录用未核实", "priority": "P1；了解即可", "reason": "隔离共享经验对未见工具候选检索的偏差", "fulltext": "官方 PDF 已归档；285833 字节，%PDF- 文件头已核验", "reading": "摘要、引言、设置、RQ1–RQ2、附录 A/B、局限；未精读或复现"}
+  ],
+  "excluded": [
+    {"id": "arXiv:2610.25064", "title": "One Skill Takes Over: Clashing Agent Skills and a One-File Fix", "reason": "2026-10-18 首发，早于本轮增量窗口；虽是 P0 相关，但无重要版本更新，留作历史候选线索"},
+    {"id": "arXiv:2610.21267", "title": "TRACER: Trajectory-Aware Tool Retrieval for LLM Agents", "reason": "2026-10-15 首发，早于本轮窗口；未发现重要版本更新"},
+    {"id": "arXiv:2610.23707", "title": "Tool Recommendation for Multi-Step Agents: Finding Every Tool a Task Needs", "reason": "2026-10-16 首发，早于本轮窗口；未发现重要版本更新"},
+    {"id": "arXiv:2610.23554", "title": "SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents", "reason": "2026-10-16 首发，早于本轮窗口；未发现重要版本更新"},
+    {"id": "arXiv:2610.25777", "title": "Standing on the Shoulders of Giants: Enhancing LLM Agents for Automated Fact-Checking with Human Expert Skills", "reason": "2026-10-19 窗口内，但重点是单领域事实核查应用，调用/选路证据不如入选论文直接"}
+  ],
+  "usage_tokens": {"input": "未提供", "cached_input": "未提供", "output": "未提供", "reasoning": "未提供"}
+}

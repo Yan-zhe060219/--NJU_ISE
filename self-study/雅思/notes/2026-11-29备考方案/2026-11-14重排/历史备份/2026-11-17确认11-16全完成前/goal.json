@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "ielts-20d",
+  "title": "雅思",
+  "kind": "self-study",
+  "status": "materials_ready",
+  "created": "2026-10-11T16:15:25.305668+08:00",
+  "details": {
+    "exam_type": "Academic",
+    "start_date": "2026-10-28",
+    "actual_exam_date": "2026-11-29",
+    "latest_candidate_exam_date": "2026-11-29",
+    "exam_date_confirmation": "用户2026-10-27确认11/29苏州大学Academic机考；旧11/22期限取消；代理未登录核验回执",
+    "latest_candidate_confirmation_date": null,
+    "overall_target_min": 7,
+    "section_targets_min": {
+      "listening": 6.5,
+      "speaking": 6.5,
+      "reading": 6.5,
+      "writing": 6.5
+    },
+    "baseline": null,
+    "materials": "已登记；详见materials.json及MATERIALS.md",
+    "diagnostic_evidence": [],
+    "unknowns": [
+      "口试最终通知",
+      "当前四科独立表现",
+      "写作可靠反馈与周期",
+      "总投入可持续性",
+      "机构是否要求UKVI以及成绩提交期限",
+      "外教11/19晚准确时刻与课长；其余9次预约"
+    ],
+    "budget_basis": "用户同意先排普通日约8.5—9小时、周五6小时审阅；本版任务6335分钟，缓冲1405分钟。估时未实测，不保证每天完成。",
+    "material_selection": "原作业代表题＋C17/18/19保留卷模拟＋C20听力；具体见active_plan；课堂讲过不等于完成",
+    "baseline_policy": "能力未知；首轮练习可作诊断，用户可跳过；不推断分数或已知弱项",
+    "delivery": "Codex桌面版本地项目：学习；D:/Desktop/学习",
+    "current_stage": "11/17收到11/16两组口语反馈、两篇Task1初稿及5组听读原答；已保存AI批改与书中答案核对。C17L23/40、C13T3P1 9/10、C20T4P1 6/10、C10T2P3 Q27—31 2/5、C17R32/40（按聊天简写与原始拼写核对）。3项听力本人复盘待确认；未反馈其他任务不推断完成。11/19晚外教预约保留。",
+    "exam_completion_deadline": "2026-11-29",
+    "exam_location_preference": "苏州优先；南京大学苏州校区出发；可比较周边考点",
+    "campus": "南京大学苏州校区（苏州市太湖大道1520号）",
+    "daily_budget_min_minutes": 240,
+    "daily_budget_sustainable": false,
+    "tutor_speaking_sessions": 10,
+    "tutor_speaking_minutes_each": 30,
+    "tutor_sessions_booked": "partial_1_of_10_user_report",
+    "baseline_evidence": [],
+    "practice_status": "已提交11/16两篇Task1初稿及C17完整听读、C13T3P1、C20T4P1、C10T2P3 Q27—31原答；按书中答案核查，错因与本人复盘待确认；未验证考试条件或稳定水平。",
+    "handoff_path": "pending/交接-2026-10-27/README.md",
+    "legacy_plan_note": "10/31、11/8、11/20和11/22前期限均为历史未来安排，已被本轮11/29与32日计划取代；历史学习事实不改",
+    "exam_center": "苏州大学",
+    "exam_mode": "computer",
+    "speaking_requested_time": "2026-11-29T10:00:00+08:00",
+    "speaking_final_confirmed": false,
+    "speaking_status": "用户预订，考试方可能调整",
+    "written_session": null,
+    "registration_status": "用户2026-11-06明确自述已报名；不再安排报名/资源核对任务",
+    "historical_english_evidence": {
+      "CET6": 596,
+      "basis": "用户自述过去成绩；不能换算当前IELTS",
+      "current_level": "久未使用英语，有遗留基础；需词汇与语料输入"
+    },
+    "active_plan": "notes/2026-11-29备考方案/2026-11-14重排/README.md",
+    "active_plan_data": "notes/2026-11-29备考方案/2026-11-14重排/每日任务.json",
+    "daily_budget_requested_max_minutes": 540,
+    "plan_format_preference": "只列材料数量、题目答案样文音频位置、完成勾选和星词；不附加造句回译方法卡；听读结果由助手记录；每日20分钟自选听力仅打卡",
+    "review_plan_status": "in_use_adjust_from_reported_progress",
+    "plan_daily_caps": {
+      "normal_minutes": 540,
+      "friday_minutes": 360,
+      "includes_listening_and_buffer": true,
+      "excludes_breaks": true
+    },
+    "active_plan_version": "2026-11-17-reported-practice-feedback-v4",
+    "tutor_booking": {
+      "date": "2026-11-19",
+      "weekday": "Thursday",
+      "time_period": "evening",
+      "exact_start_time": null,
+      "timezone": "Asia/Shanghai",
+      "basis": "用户11/16明确报告已约",
+      "planned_minutes": 30,
+      "duration_confirmed": false,
+      "completed": false
+    },
+    "latest_practice_estimate": {
+      "date": "2026-11-17",
+      "basis": "11/16原始练习，非官方评分，考试条件未确认",
+      "listening": {
+        "raw": 23,
+        "total": 40,
+        "approx_band": 6.0
+      },
+      "academic_reading": {
+        "raw": 32,
+        "total": 40,
+        "approx_band": 7.0
+      },
+      "task1_only": {
+        "C11T3_center": 5.5,
+        "C11T3_range": [
+          5.0,
+          6.0
+        ],
+        "C9T1_range": [
+          5.0,
+          5.5
+        ]
+      },
+      "full_writing_band": null,
+      "speaking_band": null,
+      "overall_calculated_band": null,
+      "planning_reference_only": 6.0,
+      "note_path": "D:\\Desktop\\学习\\self-study\\雅思\\notes\\练习评估\\2026-11-17-当前分数估计.md"
+    }
+  }
+}

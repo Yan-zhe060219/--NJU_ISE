@@ -1,0 +1,9 @@
+{
+  "iris_saved_weights_metrics": "pass: 5 configurations, losses and accuracies recomputed without training",
+  "iris_epoch_histories": "pass: all 200 rows and final values",
+  "moons_saved_predictions_metrics": "pass: all 12 evaluation rows independently recomputed",
+  "template_source_hash": "unchanged",
+  "pdf": "19 pages; correct identity; no pending placeholders",
+  "extra_experiments": "none; no additional training or numerical-gradient experiments during validation",
+  "mlp_convergence": "both runs reached 2000 iterations; warnings retained and disclosed"
+}

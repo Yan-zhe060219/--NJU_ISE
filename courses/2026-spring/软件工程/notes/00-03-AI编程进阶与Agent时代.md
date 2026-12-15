@@ -117,7 +117,7 @@ Devin 案例的教训：AI 的宣传往往超前于现实（宣传 SWE-bench 13.
 
 **(1) Spec（规格说明）：** Agent 执行的是你描述的需求，不是你脑子里的需求。Spec 越精确，Agent 越可靠。这与需求工程的原则完全一致。
 
-> 📎 **Spec 的具体写法见 [02-05-需求文档化验证与冲突检测](02-05-需求文档化验证与冲突检测.md)**：好 Spec 的 6 大要素（Commands/Testing/Structure/Style/Git/Boundaries）、三层边界系统（Always Do/Ask First/Never Do）、Micro-Spec 迭代流程。00-03 讲 Why，02-05 讲 How。
+> 📎 **Spec 的具体写法见 [02-05-需求文档化验证与冲突检测](02-05-%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3%E5%8C%96%E9%AA%8C%E8%AF%81%E4%B8%8E%E5%86%B2%E7%AA%81%E6%A3%80%E6%B5%8B.md)**：好 Spec 的 6 大要素（Commands/Testing/Structure/Style/Git/Boundaries）、三层边界系统（Always Do/Ask First/Never Do）、Micro-Spec 迭代流程。00-03 讲 Why，02-05 讲 How。
 
 **(2) Skill（技能模块化）：** 将可复用的任务封装成 Skill，一次定义反复使用，防止 Agent 在多任务切换时"忘记上下文"。
 

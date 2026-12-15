@@ -1,0 +1,2374 @@
+[
+  {
+    "id": "note-写作6",
+    "title": "写作6课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "写作6",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-听力5",
+    "title": "听力5课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "听力5",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-口语6",
+    "title": "口语6课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "口语6",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-阅读6",
+    "title": "阅读6课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "阅读6",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-写作7",
+    "title": "写作7课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "写作7",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-听力6",
+    "title": "听力6课程笔记：整份",
+    "from": "2026-11-12",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "听力6",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "IDEAS-r1-9",
+    "title": "Ideas第1轮：第21—24页",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 21,
+      "last": 24
+    }
+  },
+  {
+    "id": "T2VOC-r1-9",
+    "title": "Task2专业词汇第1轮：第7—9页",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 7,
+      "last": 9
+    }
+  },
+  {
+    "id": "SENT2-r1-9",
+    "title": "句型2比较对照句型第1轮：第7—17页（含例句）",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 33,
+    "units": {
+      "material": "SENT2",
+      "round": 1,
+      "first": 7,
+      "last": 17
+    }
+  },
+  {
+    "id": "t1sample-9",
+    "title": "Task1样文资料：第1—4页",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "sp1-9",
+    "title": "Part1核心提分讲义：第7—8页",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "robb-9",
+    "title": "Robb口语题库：第19—24页（题目阅读）",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "voc-9",
+    "title": "必刷词汇：第376—500条（125条）",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 376,
+      "last": 500
+    }
+  },
+  {
+    "id": "syn-9",
+    "title": "同义替换：第5页（整页）",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 5,
+      "last": 5,
+      "round": 1
+    }
+  },
+  {
+    "id": "1029-06",
+    "title": "C5阅读：T1 Passage 1 Q4—7",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1028-06",
+    "title": "复盘C12 T5 Part1：Q3、6、8、9、10",
+    "from": "2026-11-12",
+    "to": "2026-11-15",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1028-07",
+    "title": "复盘C4 T4 Passage2 Q24—27（已有4/4原答）",
+    "from": "2026-11-12",
+    "to": "2026-11-14",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "note-口语7",
+    "title": "口语7课程笔记：整份",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "口语7",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-阅读7",
+    "title": "阅读7课程笔记：整份",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "阅读7",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-写作8",
+    "title": "写作8课程笔记：整份",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "写作8",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-听力7",
+    "title": "听力7课程笔记：整份",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "听力7",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-口语8",
+    "title": "口语8课程笔记：整份",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "口语8",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "IDEAS-r1-10",
+    "title": "Ideas第1轮：第25—28页",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 25,
+      "last": 28
+    }
+  },
+  {
+    "id": "T2VOC-r1-10",
+    "title": "Task2专业词汇第1轮：第10—11页",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 10,
+      "last": 11
+    }
+  },
+  {
+    "id": "SENT2-r1-10",
+    "title": "句型2比较对照句型第1轮：第18页（含例句）",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 3,
+    "units": {
+      "material": "SENT2",
+      "round": 1,
+      "first": 18,
+      "last": 18
+    }
+  },
+  {
+    "id": "SENT3-r1-10",
+    "title": "句型3批评驳斥句型第1轮：第1—9页（含例句）",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 27,
+    "units": {
+      "material": "SENT3",
+      "round": 1,
+      "first": 1,
+      "last": 9
+    }
+  },
+  {
+    "id": "t1sample-10",
+    "title": "Task1样文资料：第5—7页",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "sp1-10",
+    "title": "Part1核心提分讲义：第9—10页",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "robb-10",
+    "title": "Robb口语题库：第25—30页（题目阅读）",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "voc-10",
+    "title": "必刷词汇：第501—626条（126条）",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 501,
+      "last": 626
+    }
+  },
+  {
+    "id": "syn-10",
+    "title": "同义替换：第6页（整页）",
+    "from": "2026-11-13",
+    "to": "2026-11-16",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 6,
+      "last": 6,
+      "round": 1
+    }
+  },
+  {
+    "id": "1029-05",
+    "title": "C9 T3：Task1，1篇",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1030-06",
+    "title": "C10阅读：T1 Passage 1 Q6—13",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1031-07",
+    "title": "口语对练：How often do you go shopping?等3题",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "note-阅读8",
+    "title": "阅读8课程笔记：整份",
+    "from": "2026-11-14",
+    "to": "2026-11-14",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "阅读8",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "note-听力8",
+    "title": "听力8课程笔记：整份",
+    "from": "2026-11-14",
+    "to": "2026-11-15",
+    "estimated_minutes": 35,
+    "units": {
+      "material": "听力8",
+      "whole_file": true
+    }
+  },
+  {
+    "id": "IDEAS-r1-11",
+    "title": "Ideas第1轮：第29—32页",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 29,
+      "last": 32
+    }
+  },
+  {
+    "id": "T2VOC-r1-11",
+    "title": "Task2专业词汇第1轮：第12—13页",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 12,
+      "last": 13
+    }
+  },
+  {
+    "id": "SENT3-r1-11",
+    "title": "句型3批评驳斥句型第1轮：第10—19页（含例句）",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 30,
+    "units": {
+      "material": "SENT3",
+      "round": 1,
+      "first": 10,
+      "last": 19
+    }
+  },
+  {
+    "id": "SENT4-r1-11",
+    "title": "句型4推理分析句型第1轮：第1页（含例句）",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 3,
+    "units": {
+      "material": "SENT4",
+      "round": 1,
+      "first": 1,
+      "last": 1
+    }
+  },
+  {
+    "id": "sp1-11",
+    "title": "Part1核心提分讲义：第11—12页",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "robb-11",
+    "title": "Robb口语题库：第31—36页（题目阅读）",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 10,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r1-12",
+    "title": "Ideas第1轮：第33—36页",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 33,
+      "last": 36
+    }
+  },
+  {
+    "id": "T2VOC-r1-12",
+    "title": "Task2专业词汇第1轮：第14—15页",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 14,
+      "last": 15
+    }
+  },
+  {
+    "id": "SENT4-r1-12",
+    "title": "句型4推理分析句型第1轮：第2—11页（含例句）",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 30,
+    "units": {
+      "material": "SENT4",
+      "round": 1,
+      "first": 2,
+      "last": 11
+    }
+  },
+  {
+    "id": "sbook-12",
+    "title": "9—12月口语题库：第1—2页（题目阅读）",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-11",
+    "title": "必刷词汇：第627—751条（125条）",
+    "from": "2026-11-14",
+    "to": "2026-11-17",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 627,
+      "last": 751
+    }
+  },
+  {
+    "id": "syn-11",
+    "title": "同义替换：第7页（整页）",
+    "from": "2026-11-14",
+    "to": "2026-11-17",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 7,
+      "last": 7,
+      "round": 1
+    }
+  },
+  {
+    "id": "1030-05",
+    "title": "C17听力：T1 Part 1、2、3、4；核答与错题复盘",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 45,
+    "units": null
+  },
+  {
+    "id": "1031-05",
+    "title": "C14听力：T2 Part 3；核答与错题复盘",
+    "from": "2026-11-14",
+    "to": "2026-11-15",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1031-06",
+    "title": "C11 T3：Task1，1篇",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1101-08",
+    "title": "口语对练：What electronic device do you use most often?等3题",
+    "from": "2026-11-14",
+    "to": "2026-11-15",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1030-08",
+    "title": "外教第1次：基础问答，30分钟",
+    "from": "2026-11-14",
+    "to": "2026-11-16",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r1-13",
+    "title": "Ideas第1轮：第37—40页",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 37,
+      "last": 40
+    }
+  },
+  {
+    "id": "T2VOC-r1-13",
+    "title": "Task2专业词汇第1轮：第16—18页",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 16,
+      "last": 18
+    }
+  },
+  {
+    "id": "SENT4-r1-13",
+    "title": "句型4推理分析句型第1轮：第12—22页（含例句）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 33,
+    "units": {
+      "material": "SENT4",
+      "round": 1,
+      "first": 12,
+      "last": 22
+    }
+  },
+  {
+    "id": "sbook-13",
+    "title": "9—12月口语题库：第3—4页（题目阅读）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-12",
+    "title": "必刷词汇：第752—876条（125条）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 752,
+      "last": 876
+    }
+  },
+  {
+    "id": "syn-12",
+    "title": "同义替换：第8页（整页）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 8,
+      "last": 8,
+      "round": 1
+    }
+  },
+  {
+    "id": "voc-13",
+    "title": "必刷词汇：第877—1001条（125条）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 877,
+      "last": 1001
+    }
+  },
+  {
+    "id": "syn-13",
+    "title": "同义替换：第9页（整页）",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 9,
+      "last": 9,
+      "round": 1
+    }
+  },
+  {
+    "id": "1101-05",
+    "title": "C13听力：T3 Part 1；核答与错题复盘",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1101-06",
+    "title": "C20听力：T4 Part 1；核答与错题复盘",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1101-07",
+    "title": "C10阅读：T2 Passage 3 Q27—31",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1102-05",
+    "title": "C17阅读：T1 完整Reading Q1—40",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1102-06",
+    "title": "C9 T1：Task1，1篇",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1103-05",
+    "title": "Task2：网课取代传统教学，1篇",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1103-06",
+    "title": "C13听力：T1 Part 4；核答与错题复盘",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1104-05",
+    "title": "C6阅读：T1 Passage 2 Q18—22",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1103-07",
+    "title": "口语对练：What qualities should a good doctor have?等3题",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r1-14",
+    "title": "Ideas第1轮：第41—44页",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 41,
+      "last": 44
+    }
+  },
+  {
+    "id": "T2VOC-r1-14",
+    "title": "Task2专业词汇第1轮：第19—20页",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 19,
+      "last": 20
+    }
+  },
+  {
+    "id": "SENT4-r1-14",
+    "title": "句型4推理分析句型第1轮：第23页（含例句）",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 3,
+    "units": {
+      "material": "SENT4",
+      "round": 1,
+      "first": 23,
+      "last": 23
+    }
+  },
+  {
+    "id": "SENT5-r1-14",
+    "title": "句型5细节支持句型第1轮：第1—9页（含例句）",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 27,
+    "units": {
+      "material": "SENT5",
+      "round": 1,
+      "first": 1,
+      "last": 9
+    }
+  },
+  {
+    "id": "sbook-14",
+    "title": "9—12月口语题库：第5—6页（题目阅读）",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-14",
+    "title": "必刷词汇：第1002—1127条（126条）",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1002,
+      "last": 1127
+    }
+  },
+  {
+    "id": "syn-14",
+    "title": "同义替换：第10页（整页）",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 10,
+      "last": 10,
+      "round": 1
+    }
+  },
+  {
+    "id": "1105-05",
+    "title": "C19听力：T1 Part 1、2；核答与错题复盘",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1105-06",
+    "title": "Task2：学校选课与自主选课，1篇",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1106-05",
+    "title": "C10阅读：T1 Passage 1 Q1—5",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1106-06",
+    "title": "C10 T4：Task1，1篇",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1107-05",
+    "title": "C13听力：T2 Part 3；核答与错题复盘",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1104-06",
+    "title": "复盘C17 T1阅读错题",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1106-07",
+    "title": "修订网课Task2，1篇",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1104-08",
+    "title": "口语对练：Did you read much when you were a child?等3题",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1106-08",
+    "title": "口语对练：What can schools do to help students learn better?等3题",
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1102-07",
+    "title": "外教第2次：事实与经历，30分钟",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r1-15",
+    "title": "Ideas第1轮：第45—48页",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 45,
+      "last": 48
+    }
+  },
+  {
+    "id": "T2VOC-r1-15",
+    "title": "Task2专业词汇第1轮：第21—22页",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 21,
+      "last": 22
+    }
+  },
+  {
+    "id": "SENT5-r1-15",
+    "title": "句型5细节支持句型第1轮：第10—20页（含例句）",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 33,
+    "units": {
+      "material": "SENT5",
+      "round": 1,
+      "first": 10,
+      "last": 20
+    }
+  },
+  {
+    "id": "sbook-15",
+    "title": "9—12月口语题库：第7—8页（题目阅读）",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r1-16",
+    "title": "Ideas第1轮：第49—52页",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 1,
+      "first": 49,
+      "last": 52
+    }
+  },
+  {
+    "id": "T2VOC-r1-16",
+    "title": "Task2专业词汇第1轮：第23—25页",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 1,
+      "first": 23,
+      "last": 25
+    }
+  },
+  {
+    "id": "voc-15",
+    "title": "必刷词汇：第1128—1252条（125条）",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1128,
+      "last": 1252
+    }
+  },
+  {
+    "id": "syn-15",
+    "title": "同义替换：第11页（整页）",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 11,
+      "last": 11,
+      "round": 1
+    }
+  },
+  {
+    "id": "1107-06",
+    "title": "Task2：毕业生求职，1篇",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1108-05",
+    "title": "C6阅读：T1 Passage 1、2 Q1—7、Q14—17",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1109-05",
+    "title": "C20听力：T1 Part 1、2、3、4；核答与错题复盘",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 45,
+    "units": null
+  },
+  {
+    "id": "1109-06",
+    "title": "Task2：机械化利弊，1篇",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1108-07",
+    "title": "修订选课Task2，1篇",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1107-07",
+    "title": "口语对练：Describe a person who is good at learning languages.等3题",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1105-07",
+    "title": "外教第3次：解释原因，30分钟",
+    "from": "2026-11-17",
+    "to": "2026-11-18",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "SENT5-r1-16",
+    "title": "句型5细节支持句型第1轮：第21—23页（含例句）",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 9,
+    "units": {
+      "material": "SENT5",
+      "round": 1,
+      "first": 21,
+      "last": 23
+    }
+  },
+  {
+    "id": "SENT6-r1-16",
+    "title": "句型6承上启下第1轮：第1—8页（含例句）",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 24,
+    "units": {
+      "material": "SENT6",
+      "round": 1,
+      "first": 1,
+      "last": 8
+    }
+  },
+  {
+    "id": "sbook-16",
+    "title": "9—12月口语题库：第9—10页（题目阅读）",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-17",
+    "title": "Ideas第2轮：第10—13页",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 10,
+      "last": 13
+    }
+  },
+  {
+    "id": "T2VOC-r2-17",
+    "title": "Task2专业词汇第2轮：第1—2页",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 1,
+      "last": 2
+    }
+  },
+  {
+    "id": "SENT1-r2-17",
+    "title": "句型1开头句型第2轮：第1—11页（含例句）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 33,
+    "units": {
+      "material": "SENT1",
+      "round": 2,
+      "first": 1,
+      "last": 11
+    }
+  },
+  {
+    "id": "sbook-17",
+    "title": "9—12月口语题库：第11—12页（题目阅读）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-16",
+    "title": "必刷词汇：第1253—1377条（125条）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1253,
+      "last": 1377
+    }
+  },
+  {
+    "id": "syn-16",
+    "title": "同义替换：第12页（整页）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 12,
+      "last": 12,
+      "round": 1
+    }
+  },
+  {
+    "id": "voc-17",
+    "title": "必刷词汇：第1378—1502条（125条）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1378,
+      "last": 1502
+    }
+  },
+  {
+    "id": "syn-17",
+    "title": "同义替换：第13页（整页）",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 13,
+      "last": 13,
+      "round": 1
+    }
+  },
+  {
+    "id": "1110-05",
+    "title": "C17阅读：T3 完整Reading Q1—40",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1110-06",
+    "title": "C9 T4：Task1，1篇",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1111-04",
+    "title": "Task2：成绩鼓励学习，1篇",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1111-06",
+    "title": "C7阅读：T2 Passage 2 Q14—17",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1110-07",
+    "title": "修订求职Task2，1个主体段",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1109-07",
+    "title": "口语对练：Describe a place you have visited and liked.等3题",
+    "from": "2026-11-18",
+    "to": "2026-11-20",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-18",
+    "title": "Ideas第2轮：第14—17页",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 14,
+      "last": 17
+    }
+  },
+  {
+    "id": "T2VOC-r2-18",
+    "title": "Task2专业词汇第2轮：第3—5页",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 3,
+      "last": 5
+    }
+  },
+  {
+    "id": "SENT1-r2-18",
+    "title": "句型1开头句型第2轮：第12—23页（含例句）",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 36,
+    "units": {
+      "material": "SENT1",
+      "round": 2,
+      "first": 12,
+      "last": 23
+    }
+  },
+  {
+    "id": "sbook-18",
+    "title": "9—12月口语题库：第13—14页（题目阅读）",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-18",
+    "title": "必刷词汇：第1503—1628条（126条）",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1503,
+      "last": 1628
+    }
+  },
+  {
+    "id": "syn-18",
+    "title": "同义替换：第14页（整页）",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 14,
+      "last": 14,
+      "round": 1
+    }
+  },
+  {
+    "id": "1112-04",
+    "title": "C10 T2：Task1，1篇",
+    "from": "2026-11-19",
+    "to": "2026-11-22",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1112-05",
+    "title": "C8阅读：T1 Passage 2 Q14—19",
+    "from": "2026-11-19",
+    "to": "2026-11-22",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1113-04",
+    "title": "C17听力：T3 Part 1、2、3、4；核答与错题复盘",
+    "from": "2026-11-19",
+    "to": "2026-11-22",
+    "estimated_minutes": 45,
+    "units": null
+  },
+  {
+    "id": "1113-05",
+    "title": "C11 T2：Task1，1篇",
+    "from": "2026-11-19",
+    "to": "2026-11-23",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1111-05",
+    "title": "复盘C17 T3阅读错题＋C20 T1 Part3",
+    "from": "2026-11-19",
+    "to": "2026-11-20",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1112-06",
+    "title": "修订机械化Task2，1个主体段",
+    "from": "2026-11-19",
+    "to": "2026-11-20",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1113-06",
+    "title": "修订成绩Task2，1篇",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1112-07",
+    "title": "口语对练：Why do some people enjoy reading?等3题",
+    "from": "2026-11-19",
+    "to": "2026-11-22",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1108-08",
+    "title": "外教第4次：人物，30分钟",
+    "from": "2026-11-19",
+    "to": "2026-11-19",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-19",
+    "title": "Ideas第2轮：第18—21页",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 18,
+      "last": 21
+    }
+  },
+  {
+    "id": "T2VOC-r2-19",
+    "title": "Task2专业词汇第2轮：第6—7页",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 6,
+      "last": 7
+    }
+  },
+  {
+    "id": "SENT1-r2-19",
+    "title": "句型1开头句型第2轮：第24—25页（含例句）",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "estimated_minutes": 6,
+    "units": {
+      "material": "SENT1",
+      "round": 2,
+      "first": 24,
+      "last": 25
+    }
+  },
+  {
+    "id": "SENT2-r2-19",
+    "title": "句型2比较对照句型第2轮：第1—9页（含例句）",
+    "from": "2026-11-20",
+    "to": "2026-11-22",
+    "estimated_minutes": 27,
+    "units": {
+      "material": "SENT2",
+      "round": 2,
+      "first": 1,
+      "last": 9
+    }
+  },
+  {
+    "id": "sbook-19",
+    "title": "9—12月口语题库：第15—17页（题目阅读）",
+    "from": "2026-11-20",
+    "to": "2026-11-22",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-19",
+    "title": "必刷词汇：第1629—1753条（125条）",
+    "from": "2026-11-20",
+    "to": "2026-11-22",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1629,
+      "last": 1753
+    }
+  },
+  {
+    "id": "syn-19",
+    "title": "同义替换：总表第15页（整页）",
+    "from": "2026-11-20",
+    "to": "2026-11-22",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 15,
+      "last": 15,
+      "round": 1
+    }
+  },
+  {
+    "id": "1114-04",
+    "title": "完整模考：C17 T2听力40题＋阅读40题＋写作2篇",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "estimated_minutes": 165,
+    "units": null
+  },
+  {
+    "id": "1116-04",
+    "title": "C20听力：T2 Part 1、2、3、4；核答与错题复盘",
+    "from": "2026-11-20",
+    "to": "2026-11-23",
+    "estimated_minutes": 45,
+    "units": null
+  },
+  {
+    "id": "1116-05",
+    "title": "C9 T2＋C10 T3 Task1：各1份概述/分组；选1图写1个主体段",
+    "from": "2026-11-20",
+    "to": "2026-11-23",
+    "estimated_minutes": 35,
+    "units": null
+  },
+  {
+    "id": "1116-06",
+    "title": "C10阅读：T3 Passage 1、2 Q11—13、Q19—22",
+    "from": "2026-11-20",
+    "to": "2026-11-22",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1111-07",
+    "title": "外教第5次：地点与物品，30分钟",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-20",
+    "title": "Ideas第2轮：第22—26页",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 22,
+      "last": 26
+    }
+  },
+  {
+    "id": "T2VOC-r2-20",
+    "title": "Task2专业词汇第2轮：第8—10页",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 8,
+      "last": 10
+    }
+  },
+  {
+    "id": "SENT2-r2-20",
+    "title": "句型2比较对照句型第2轮：第10—18页（含例句）",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 27,
+    "units": {
+      "material": "SENT2",
+      "round": 2,
+      "first": 10,
+      "last": 18
+    }
+  },
+  {
+    "id": "SENT3-r2-20",
+    "title": "句型3批评驳斥句型第2轮：第1—3页（含例句）",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 9,
+    "units": {
+      "material": "SENT3",
+      "round": 2,
+      "first": 1,
+      "last": 3
+    }
+  },
+  {
+    "id": "sbook-20",
+    "title": "9—12月口语题库：第18—19页（题目阅读）",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-20",
+    "title": "必刷词汇：第1754—1878条（125条）",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1754,
+      "last": 1878
+    }
+  },
+  {
+    "id": "syn-20",
+    "title": "同义替换：总表第16页（整页）",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 16,
+      "last": 16,
+      "round": 1
+    }
+  },
+  {
+    "id": "1117-04",
+    "title": "C17阅读：T4 完整Reading Q1—40",
+    "from": "2026-11-21",
+    "to": "2026-11-27",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1117-05",
+    "title": "C11 T1 Task1：概述＋1个主体段",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1118-04",
+    "title": "C13听力：T4 Part 3；核答与错题复盘",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1118-05",
+    "title": "C13听力：T2 Part 4；核答与错题复盘",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1115-04",
+    "title": "复盘C17 T2听读错题",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1115-05",
+    "title": "C17 T2作文反馈＋Task2重写1段",
+    "from": "2026-11-21",
+    "to": "2026-11-22",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1117-06",
+    "title": "复盘C20 T2 Part3、4错题",
+    "from": "2026-11-21",
+    "to": "2026-11-24",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1113-07",
+    "title": "口语对练：What do you study or do for work?等4题",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-21",
+    "title": "Ideas第2轮：第27—30页",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 27,
+      "last": 30
+    }
+  },
+  {
+    "id": "T2VOC-r2-21",
+    "title": "Task2专业词汇第2轮：第11—12页",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 11,
+      "last": 12
+    }
+  },
+  {
+    "id": "SENT3-r2-21",
+    "title": "句型3批评驳斥句型第2轮：第4—15页（含例句）",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 36,
+    "units": {
+      "material": "SENT3",
+      "round": 2,
+      "first": 4,
+      "last": 15
+    }
+  },
+  {
+    "id": "sbook-21",
+    "title": "9—12月口语题库：第20—21页（题目阅读）",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-22",
+    "title": "Ideas第2轮：第31—34页",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 31,
+      "last": 34
+    }
+  },
+  {
+    "id": "T2VOC-r2-22",
+    "title": "Task2专业词汇第2轮：第13—15页",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 13,
+      "last": 15
+    }
+  },
+  {
+    "id": "SENT3-r2-22",
+    "title": "句型3批评驳斥句型第2轮：第16—19页（含例句）",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "SENT3",
+      "round": 2,
+      "first": 16,
+      "last": 19
+    }
+  },
+  {
+    "id": "SENT4-r2-22",
+    "title": "句型4推理分析句型第2轮：第1—7页（含例句）",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 21,
+    "units": {
+      "material": "SENT4",
+      "round": 2,
+      "first": 1,
+      "last": 7
+    }
+  },
+  {
+    "id": "sbook-22",
+    "title": "9—12月口语题库：第22—23页（题目阅读）",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-21",
+    "title": "必刷词汇：第1879—2003条（125条）",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 1879,
+      "last": 2003
+    }
+  },
+  {
+    "id": "syn-21",
+    "title": "同义替换：总表第17页（整页）",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 17,
+      "last": 17,
+      "round": 1
+    }
+  },
+  {
+    "id": "voc-22",
+    "title": "必刷词汇：第2004—2129条（126条）",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 2004,
+      "last": 2129
+    }
+  },
+  {
+    "id": "syn-22",
+    "title": "同义替换：总表第18页（整页）",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 10,
+    "units": {
+      "material": "SYN",
+      "first": 18,
+      "last": 18,
+      "round": 1
+    }
+  },
+  {
+    "id": "1119-04",
+    "title": "C6阅读：T2 Passage 1、3 Q6—10、Q32—40",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "estimated_minutes": 15,
+    "units": null
+  },
+  {
+    "id": "1118-06",
+    "title": "重写5篇课程Task2中反馈最弱的1篇",
+    "from": "2026-11-22",
+    "to": "2026-11-21",
+    "estimated_minutes": 50,
+    "units": null
+  },
+  {
+    "id": "1118-07",
+    "title": "复盘C17 T4阅读：最多8道错题",
+    "from": "2026-11-22",
+    "to": "2026-11-28",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1115-06",
+    "title": "口语对练：What do you enjoy about your studies?等3题",
+    "from": "2026-11-22",
+    "to": "2026-11-24",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1116-07",
+    "title": "口语对练：Describe a gift you received.等2题",
+    "from": "2026-11-22",
+    "to": "2026-11-26",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1114-06",
+    "title": "外教第6次：完整口语模拟，30分钟",
+    "from": "2026-11-22",
+    "to": "2026-11-22",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-23",
+    "title": "Ideas第2轮：第35—39页",
+    "from": "2026-11-23",
+    "to": "2026-11-24",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 35,
+      "last": 39
+    }
+  },
+  {
+    "id": "T2VOC-r2-23",
+    "title": "Task2专业词汇第2轮：第16—17页",
+    "from": "2026-11-23",
+    "to": "2026-11-24",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 16,
+      "last": 17
+    }
+  },
+  {
+    "id": "SENT4-r2-23",
+    "title": "句型4推理分析句型第2轮：第8—19页（含例句）",
+    "from": "2026-11-23",
+    "to": "2026-11-24",
+    "estimated_minutes": 36,
+    "units": {
+      "material": "SENT4",
+      "round": 2,
+      "first": 8,
+      "last": 19
+    }
+  },
+  {
+    "id": "sbook-23",
+    "title": "9—12月口语题库：第24—25页（题目阅读）",
+    "from": "2026-11-23",
+    "to": "2026-11-24",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-23",
+    "title": "必刷词汇：第2130—2254条（125条）",
+    "from": "2026-11-23",
+    "to": "2026-11-25",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 2130,
+      "last": 2254
+    }
+  },
+  {
+    "id": "syn-23",
+    "title": "同义替换复习：第2—4页",
+    "from": "2026-11-23",
+    "to": "2026-11-25",
+    "estimated_minutes": 15,
+    "units": {
+      "material": "SYN",
+      "first": 2,
+      "last": 4,
+      "round": 2
+    }
+  },
+  {
+    "id": "1120-04",
+    "title": "完整模考：C18 T2听力40题＋阅读40题＋写作2篇",
+    "from": "2026-11-23",
+    "to": "2026-11-24",
+    "estimated_minutes": 165,
+    "units": null
+  },
+  {
+    "id": "1122-04",
+    "title": "C17 T4：Task1＋Task2，各1篇",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1117-07",
+    "title": "外教第7次：Part3比较与建议，30分钟",
+    "from": "2026-11-23",
+    "to": "2026-11-23",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-24",
+    "title": "Ideas第2轮：第40—43页",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 40,
+      "last": 43
+    }
+  },
+  {
+    "id": "T2VOC-r2-24",
+    "title": "Task2专业词汇第2轮：第18—20页",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 18,
+      "last": 20
+    }
+  },
+  {
+    "id": "SENT4-r2-24",
+    "title": "句型4推理分析句型第2轮：第20—23页（含例句）",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "SENT4",
+      "round": 2,
+      "first": 20,
+      "last": 23
+    }
+  },
+  {
+    "id": "SENT5-r2-24",
+    "title": "句型5细节支持句型第2轮：第1—7页（含例句）",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 21,
+    "units": {
+      "material": "SENT5",
+      "round": 2,
+      "first": 1,
+      "last": 7
+    }
+  },
+  {
+    "id": "sbook-24",
+    "title": "9—12月口语题库：第26—27页（题目阅读）",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-24",
+    "title": "必刷词汇：第2255—2379条（125条）",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 2255,
+      "last": 2379
+    }
+  },
+  {
+    "id": "syn-24",
+    "title": "同义替换复习：第5—7页",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 15,
+    "units": {
+      "material": "SYN",
+      "first": 5,
+      "last": 7,
+      "round": 2
+    }
+  },
+  {
+    "id": "1123-04",
+    "title": "C20听力：T3 Part 1、2、3、4；核答与错题复盘",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 45,
+    "units": null
+  },
+  {
+    "id": "1123-05",
+    "title": "C18阅读：T1 完整Reading Q1—40",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1121-04",
+    "title": "复盘C18 T2听读错题",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1121-05",
+    "title": "修订C18 T2作文，2篇",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1122-05",
+    "title": "复做C18 T2听读最难6题",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1123-06",
+    "title": "C17 T4作文反馈＋重写1段",
+    "from": "2026-11-24",
+    "to": "2026-11-24",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1119-07",
+    "title": "口语对练：How is studying alone different from studying with others?等3题",
+    "from": "2026-11-24",
+    "to": "2026-11-26",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1121-06",
+    "title": "口语对练：What do you like about your hometown?等3题",
+    "from": "2026-11-24",
+    "to": "2026-11-27",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-25",
+    "title": "Ideas第2轮：第44—47页",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 44,
+      "last": 47
+    }
+  },
+  {
+    "id": "T2VOC-r2-25",
+    "title": "Task2专业词汇第2轮：第21—22页",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 21,
+      "last": 22
+    }
+  },
+  {
+    "id": "SENT5-r2-25",
+    "title": "句型5细节支持句型第2轮：第8—19页（含例句）",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 36,
+    "units": {
+      "material": "SENT5",
+      "round": 2,
+      "first": 8,
+      "last": 19
+    }
+  },
+  {
+    "id": "sbook-25",
+    "title": "9—12月口语题库：第28—29页（题目阅读）",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "IDEAS-r2-26",
+    "title": "Ideas第2轮：第48—52页",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 22,
+    "units": {
+      "material": "IDEAS",
+      "round": 2,
+      "first": 48,
+      "last": 52
+    }
+  },
+  {
+    "id": "T2VOC-r2-26",
+    "title": "Task2专业词汇第2轮：第23—25页",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "T2VOC",
+      "round": 2,
+      "first": 23,
+      "last": 25
+    }
+  },
+  {
+    "id": "SENT5-r2-26",
+    "title": "句型5细节支持句型第2轮：第20—23页（含例句）",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 12,
+    "units": {
+      "material": "SENT5",
+      "round": 2,
+      "first": 20,
+      "last": 23
+    }
+  },
+  {
+    "id": "voc-25",
+    "title": "必刷词汇：第2380—2504条（125条）",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 2380,
+      "last": 2504
+    }
+  },
+  {
+    "id": "syn-25",
+    "title": "同义替换复习：第8—10页",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 15,
+    "units": {
+      "material": "SYN",
+      "first": 8,
+      "last": 10,
+      "round": 2
+    }
+  },
+  {
+    "id": "1125-04",
+    "title": "完整模考：C19 T2听力40题＋阅读40题＋写作2篇",
+    "from": "2026-11-25",
+    "to": "2026-11-26",
+    "estimated_minutes": 165,
+    "units": null
+  },
+  {
+    "id": "1120-06",
+    "title": "外教第8次：完整口语模拟，30分钟",
+    "from": "2026-11-25",
+    "to": "2026-11-24",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1123-07",
+    "title": "外教第9次：换题练习，30分钟",
+    "from": "2026-11-25",
+    "to": "2026-11-25",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "SENT6-r2-26",
+    "title": "句型6承上启下第2轮：第1—8页（含例句）",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 24,
+    "units": {
+      "material": "SENT6",
+      "round": 2,
+      "first": 1,
+      "last": 8
+    }
+  },
+  {
+    "id": "sbook-26",
+    "title": "9—12月口语题库：第30—32页（题目阅读）",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 8,
+    "units": null
+  },
+  {
+    "id": "voc-26",
+    "title": "必刷词汇：第2505—2630条（126条）",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 25,
+    "units": {
+      "material": "VOC",
+      "first": 2505,
+      "last": 2630
+    }
+  },
+  {
+    "id": "voc-appendix",
+    "title": "必刷词汇：构词法附录",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 5,
+    "units": null
+  },
+  {
+    "id": "syn-26",
+    "title": "同义替换复习：第11—14页",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 15,
+    "units": {
+      "material": "SYN",
+      "first": 11,
+      "last": 14,
+      "round": 2
+    }
+  },
+  {
+    "id": "1124-04",
+    "title": "复盘C20 T3听力＋C18 T1阅读错题",
+    "from": "2026-11-26",
+    "to": "2026-11-26",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1124-05",
+    "title": "重写已写Task1中最弱的1篇",
+    "from": "2026-11-26",
+    "to": "2026-11-25",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1126-04",
+    "title": "复盘C19 T2听读错题",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 60,
+    "units": null
+  },
+  {
+    "id": "1126-05",
+    "title": "C19 T2作文反馈＋重写1段",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1122-06",
+    "title": "口语对练：Describe a person you admire.等3题",
+    "from": "2026-11-26",
+    "to": "2026-11-27",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1126-07",
+    "title": "外教第10次：最后口语反馈，30分钟",
+    "from": "2026-11-26",
+    "to": "2026-11-26",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1127-04",
+    "title": "回看第10次外教反馈＋最后模考作文反馈",
+    "from": "2026-11-27",
+    "to": "2026-11-28",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1127-05",
+    "title": "听读轻复习：各5道旧错题",
+    "from": "2026-11-27",
+    "to": "2026-11-28",
+    "estimated_minutes": 30,
+    "units": null
+  },
+  {
+    "id": "1124-06",
+    "title": "口语对练：Why did you choose your subject?等3题",
+    "from": "2026-11-27",
+    "to": "2026-11-28",
+    "estimated_minutes": 20,
+    "units": null
+  },
+  {
+    "id": "1128-04",
+    "title": "轻量热身：熟悉听力2分钟＋P1两题",
+    "from": "2026-11-28",
+    "to": "2026-11-28",
+    "estimated_minutes": 5,
+    "units": null
+  },
+  {
+    "id": "1127-06",
+    "title": "口语对练：What do you study?等5题",
+    "from": "2026-11-28",
+    "to": "2026-11-28",
+    "estimated_minutes": 20,
+    "units": null
+  }
+]

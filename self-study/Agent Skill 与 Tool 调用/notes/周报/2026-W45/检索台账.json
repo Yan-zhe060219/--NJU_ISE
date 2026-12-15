@@ -1,0 +1,107 @@
+{
+  "week": "2026-W45",
+  "automation_id": "agent-skill-tool-2",
+  "run_time": "2026-11-03T20:31:05+08:00",
+  "timezone": "Asia/Shanghai",
+  "search_range": {
+    "from": "2026-10-26",
+    "to": "2026-11-03T20:31:05+08:00",
+    "basis": "W44 最后成功检索范围的 to 日期；边界日期重叠并按稳定标识/版本去重"
+  },
+  "last_successful_search_range": {
+    "from": "2026-10-26",
+    "to": "2026-11-03T20:31:05+08:00",
+    "completed": true
+  },
+  "search_exhaustive": false,
+  "queries": [
+    "site:arxiv.org/abs/2610 skill agent tool after:2026-10-25",
+    "site:arxiv.org/abs/2610 tool selection agent after:2026-10-25",
+    "site:arxiv.org/abs/2611 agent skills tool evaluation",
+    "arxiv 2610 agent skill evaluation retrieval October 28 2026",
+    "arxiv 2610 tool selection agent October 29 2026"
+  ],
+  "sources_summary": "网页搜索作候选线索；入选论文的版本、日期、摘要、引言、方法、结果、限制均核对 arXiv 官方摘要和完整 HTML；PDF 从 arXiv 官方地址下载。未作数据库穷尽检索。",
+  "deduplication": {
+    "checked_against": [
+      "2026-W38",
+      "2026-W39",
+      "2026-W40",
+      "2026-W41",
+      "2026-W42",
+      "2026-W43",
+      "2026-W44"
+    ],
+    "keys": [
+      "DOI",
+      "arXiv ID",
+      "title",
+      "version"
+    ],
+    "selected_duplicates_found": []
+  },
+  "selected": [
+    {
+      "id": "arXiv:2610.35082",
+      "version": "v1",
+      "date": "2026-10-26",
+      "title": "CoSA: The Conflict of Skills Attack in Real-World LLM Agent Ecosystems",
+      "directory": "CoSA - The Conflict of Skills Attack in Real-World LLM Agent Ecosystems",
+      "priority": "P0；优先读",
+      "reason": "Skill 组合后的执行依赖与策略违规，直接覆盖选择、采用和后果",
+      "reading": "摘要、§1、§3.3-3.4、§4.1-4.2、表2、§6；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；788465 字节，%PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2610.35434",
+      "version": "v1",
+      "date": "2026-10-26",
+      "title": "Skill∞: Recursive Self-Improvement for Agent Skill Optimization",
+      "directory": "Skill infinity - Recursive Self-Improvement for Agent Skill Optimization",
+      "priority": "P0；备选",
+      "reason": "原生发现、加载、优化与评测两级 Skill",
+      "reading": "摘要、§1、§3.1-3.5、§4.1-4.3、表1、Limitations；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；473727 字节，%PDF- 文件头已核验"
+    },
+    {
+      "id": "arXiv:2610.40975",
+      "version": "v1",
+      "date": "2026-10-29",
+      "title": "Does Showing Agents the Privilege of Their Tools Reduce Over-Privileged Tool Selection?",
+      "directory": "Does Showing Agents the Privilege of Their Tools Reduce Over-Privileged Tool Selection",
+      "priority": "P1/P2；了解即可",
+      "reason": "同题比较权限信息对 Tool 选择和失败后升级的影响",
+      "reading": "摘要、§1、§3.5-3.6、§4、表4、§6；未精读或复现",
+      "status": "arXiv 预印本；正式录用未核实",
+      "fulltext": "官方 PDF 已归档；401667 字节，%PDF- 文件头已核验"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "arXiv:2610.32336",
+      "version": "v1",
+      "title": "SkillRep: Characterizing and Understanding the Representation Design Space of Agent Skill Retrieval",
+      "reason": "2026-10-23 首发，早于本轮增量窗口；未见重要更新，留作历史候选线索"
+    },
+    {
+      "id": "arXiv:2610.36570",
+      "version": "v1",
+      "title": "CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents",
+      "reason": "P3 执行前风险分流，受控模拟；较本轮三篇离 Skill/Tool 动态发现和选择主线更远。会议录用仅见作者 arXiv 自报，未核实官方状态"
+    },
+    {
+      "id": "arXiv:2610.37648",
+      "version": "v1",
+      "title": "Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis",
+      "reason": "重心是合成环境与训练规模规律，对动态调用决策的直接证据有限"
+    }
+  ],
+  "usage_tokens": {
+    "input": "未提供",
+    "cached_input": "未提供",
+    "output": "未提供",
+    "reasoning": "未提供"
+  }
+}

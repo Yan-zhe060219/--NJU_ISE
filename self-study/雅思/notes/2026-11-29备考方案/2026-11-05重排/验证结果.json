@@ -1,0 +1,23 @@
+{
+  "original_ids": 307,
+  "original_minutes": 10390,
+  "credit_estimate_minutes": 40,
+  "remaining_minutes": 10350,
+  "today_minutes": 410,
+  "maximum_day_minutes": 470,
+  "budget_slack_minutes": 190,
+  "zero_unscheduled": true,
+  "dependency_checks_passed": true,
+  "mocks_unsplit": true,
+  "real_tutor_blocks": 10,
+  "links_checked": 856,
+  "broken_links": [],
+  "resources_exist": true,
+  "git_review": "无法访问外层仓库，未完成Git差异核对；未提交",
+  "limitations": [
+    "规划不是学习完成证据",
+    "估时不是用户实耗",
+    "外教尚未预约",
+    "每日投入持续性未验证"
+  ]
+}
